@@ -323,6 +323,32 @@ vía API con el scope actual del token — falta `write_scripts`).
   original" y "no imitación": desde el 2026-11-16 no se usan. Falta que
   Bautista lo cambie en el panel.
 
+## Lista de precios de perfumes enteros (propuesta, sin cargar)
+
+- Bautista compró 38 frascos (12 perfumes, US$ 3.335,50) y pidió una lista de
+  precios (2026-11-29): costo = US$ de la nota × 1.700 + $5.000 de envío por
+  unidad, más un margen, teniendo en cuenta tres páginas de referencia:
+  perfumeriasrouge.com, esenzzia.com.ar y laperfumeriasf.com.ar.
+- `precios/lista_enteros.py` tiene los costos, lo relevado en las tres páginas
+  ese día y la regla; imprime la lista. `precios/relevar/` tiene los scripts
+  con los que se leyeron las páginas (ver su `LEEME.md`).
+- Cómo cobra cada referencia, porque cambia qué precio se compara: Esenzzia
+  descuenta 20% por transferencia (25% efectivo en showroom); La Perfumería SF
+  cobra solo por transferencia, así que su precio publicado ya es el final y
+  es casi siempre la más barata; Rouge publica precio con tarjeta. La tienda
+  de Bautista descuenta 10% por transferencia.
+- Regla usada: por transferencia quedar ~4% abajo de la referencia más barata
+  (sellada, mismo tamaño, con stock) sin bajar de un 25% de ganancia sobre el
+  costo; precio de lista = eso / 0,90, terminado en 4.900 o 9.900. Sauvage
+  Elixir, Creed Aventus, Arabians Tonka y Amber Oud no tienen esa referencia y
+  llevan precio puesto a mano (motivo en el archivo).
+- Es una propuesta: no se cargó ningún precio en la tienda. Falta que Bautista
+  confirme tamaños (Sauvage Elixir, Arabians Tonka, Amber Oud "marrom"), si
+  los Arabians Tonka son sellados o testers, y que apruebe la lista.
+- En la tienda hay 11 "Perfumes Enteros" sin publicar con precios de junio,
+  que hoy quedan arriba de La Perfumería SF. La promoción 4x3 aplica a todo el
+  catálogo: no publicar frascos enteros mientras esté activa sin avisarle.
+
 ## Fotografía de producto
 
 Estilo de imagen principal establecido en este proyecto (ver
