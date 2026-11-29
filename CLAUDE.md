@@ -346,6 +346,15 @@ vía API con el scope actual del token — falta `write_scripts`).
   distancia de Esenzzia que queda en promedio en los demás (19% abajo por
   transferencia). Arabians Tonka y Amber Oud llevan precio puesto a mano
   (motivo en el archivo).
+- **Costos de Mercado Pago de su cuenta** (capturas que mandó el 2026-11-29,
+  Checkout, "tasas especiales"): cobro 4,07% con crédito, débito o dinero en
+  cuenta, a 10 días; por ofrecer cuotas sin interés se suma 5,60% (2 cuotas),
+  7,50% (3) u 11,80% (6); no hay cuotas sin interés con American Express. No
+  incluyen IVA ni retenciones, y no se sabe si Bautista es monotributista (el
+  IVA sería costo) o responsable inscripto. Están cargados en
+  `precios/lista_enteros.py`. Sobre el precio de lista: 1 pago deja 6,6% más
+  que la transferencia, 3 cuotas 1,7% menos y 6 cuotas 6,5% menos (10,2% menos
+  con IVA). O sea: el 10% entre lista y transferencia no cubre las 6 cuotas.
 - Es una propuesta: no se cargó ningún precio en la tienda. Falta que Bautista
   confirme tamaños (Sauvage Elixir, Arabians Tonka, Amber Oud "marrom"), si
   los Arabians Tonka son sellados o testers, y que apruebe la lista.

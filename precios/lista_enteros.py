@@ -30,6 +30,12 @@ DESC_ESZ = 0.20     # descuento por transferencia de Esenzzia
 BAJO = 0.04
 PISO = 0.25
 
+# Costos de Mercado Pago (Checkout) de la cuenta de Bautista, según sus capturas del 2026-11-29
+# ("tasas especiales", acreditación a 10 días). Se cobran sobre lo que paga el cliente.
+MP_COBRO = 0.0407                               # crédito, débito y dinero en cuenta
+MP_CUOTAS = {2: 0.0560, 3: 0.0750, 6: 0.1180}   # cuotas sin interés: se suma al cobro
+IVA = 0.21                                      # esos porcentajes no incluyen IVA ni retenciones
+
 # esz = (precio publicado, tiene stock). lpsf = precio publicado del frasco sellado, o None si no lo vende.
 PERFUMES = [
     dict(nombre="Valentino Uomo Born In Roma Intense 100 ml", unid=7, usd=103.00,
@@ -96,6 +102,12 @@ def precio_lista(objetivo_transf, costo):
     return redondear(objetivo_transf / (1 - DESC_TRANSF)), False
 
 
+def costo_mp(cuotas=1, con_iva=False):
+    """Parte de la venta que se queda Mercado Pago según las cuotas sin interés que elija el cliente."""
+    c = MP_COBRO + (MP_CUOTAS[cuotas] if cuotas > 1 else 0)
+    return c * (1 + IVA) if con_iva else c
+
+
 def calcular_todos():
     res = {}
     # 1) con referencia sellada y con stock
@@ -157,6 +169,27 @@ if __name__ == "__main__":
         tot["costo"] += c["costo"] * p["unid"]
         tot["lista"] += c["lista"] * p["unid"]
         tot["transf"] += c["transf"] * p["unid"]
+    print("\nSI PAGA CON TARJETA POR MERCADO PAGO (sobre el precio de lista)")
+    for cuotas in (1, 3, 6):
+        print("  {} -> costo {:.2f}% (con IVA {:.2f}%): queda {:.1f}% del precio de lista, {:+.1f}% contra transferencia (con IVA {:+.1f}%)".format(
+            "1 pago  " if cuotas == 1 else "{} cuotas".format(cuotas), costo_mp(cuotas) * 100, costo_mp(cuotas, True) * 100,
+            (1 - costo_mp(cuotas)) * 100, ((1 - costo_mp(cuotas)) / (1 - DESC_TRANSF) - 1) * 100,
+            ((1 - costo_mp(cuotas, True)) / (1 - DESC_TRANSF) - 1) * 100))
+    print("  En 6 cuotas, perfume por perfume:")
+    t6 = dict(neto=0, neto_iva=0)
+    for p in PERFUMES:
+        c = res[p["nombre"]]
+        neto = c["lista"] * (1 - costo_mp(6))
+        neto_iva = c["lista"] * (1 - costo_mp(6, True))
+        igual = redondear(c["transf"] / (1 - costo_mp(6)))
+        igual_iva = redondear(c["transf"] / (1 - costo_mp(6, True)))
+        print("  {:<46} lista {:<9} queda {:<9} gana {:<8} | con IVA queda {:<9} gana {:<8} | lista para que rinda como transferencia {} (con IVA {})".format(
+            p["nombre"], pesos(c["lista"]), pesos(neto), pesos(neto - c["costo"]), pesos(neto_iva), pesos(neto_iva - c["costo"]),
+            pesos(igual), pesos(igual_iva)))
+        t6["neto"] += neto * p["unid"]
+        t6["neto_iva"] += neto_iva * p["unid"]
+    print("  Todo en 6 cuotas: quedan {} (ganancia {}); con IVA {} (ganancia {})".format(
+        pesos(t6["neto"]), pesos(t6["neto"] - tot["costo"]), pesos(t6["neto_iva"]), pesos(t6["neto_iva"] - tot["costo"])))
     print("\nTOTAL {} unidades | costo {} | todo a precio de lista {} (ganancia {}, {:.0f}%) | todo por transferencia {} (ganancia {}, {:.0f}%)".format(
         tot["unid"], pesos(tot["costo"]), pesos(tot["lista"]), pesos(tot["lista"] - tot["costo"]),
         (tot["lista"] / tot["costo"] - 1) * 100, pesos(tot["transf"]), pesos(tot["transf"] - tot["costo"]),
