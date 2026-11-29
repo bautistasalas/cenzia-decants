@@ -157,6 +157,21 @@ Mecanismo de despliegue: el editor de temas de Tienda Nube solo tiene campo de
 que pegarlo manualmente ahí cada vez que cambia (no hay forma de automatizarlo
 vía API con el scope actual del token — falta `write_scripts`).
 
+- El archivo que Bautista pega entero es `styles/theme-custom-css-full.css`.
+  Antes de pasarle una versión nueva, correr
+  `python3 scripts/compare-theme-css.py`: baja una página pública, saca el CSS
+  personalizado que está en vivo y lo compara regla por regla con el archivo.
+  Así se ve si lo que hay en la tienda es otra versión (pasó: el parche del
+  menú estaba en el repo y nunca estuvo en vivo) y, después de que él pegue,
+  si quedó aplicado.
+- **Carteles de pago de la ficha (2026-11-29):** Bautista puso un widget de
+  medios de pago con los logos (lo inyecta una app, no está en el HTML ni en
+  las descripciones) y pidió sacar los dos carteles que hacía el CSS:
+  "🔒 Trabajamos con Pago Nube — pago 100% seguro" y "💳 Visa · Mastercard ·
+  American Express · Pago Nube". Ya no están en el archivo; no volver a
+  agregarlos. Falta que él pegue el archivo en el panel: hasta entonces se
+  siguen viendo en la tienda.
+
 ## Descripciones de producto Cenzia Privé
 
 - Plantillas: `product-descriptions/extractos.html` (23 individuales) y
@@ -367,12 +382,11 @@ resolver luz/sombra/realismo final.
   mano. Un link de tipo categoría con `data.id` "0" es "Todas": despliega
   todas las categorías raíz adentro de esa pestaña (así estaba "Decants" el
   2026-11-16, y por eso mostraba Cenzia Privé adentro aunque en el árbol las
-  dos líneas son raíz). Mientras Bautista no lo cambie en el panel, el último
-  bloque de `styles/theme-custom-css-full.css` ("MENÚ: las dos líneas como
-  pestañas principales") lo resuelve a la vista en celular y computadora; se
-  desactiva solo cuando la pestaña deje de apuntar a /productos/. Ojo si se
-  toca ese bloque: el tema le pone `pointer-events: none` al desplegable al
-  salir el mouse y eso se hereda a las pestañas subidas con `display: contents`.
+  dos líneas son raíz). Bautista ya lo armó bien desde el panel: al
+  2026-11-29 el menú es Inicio · Cenzia Privé · Decants Original · Nuestro
+  WhatsApp. El parche de CSS que lo resolvía a la vista ("MENÚ: las dos líneas
+  como pestañas principales") nunca estuvo pegado en la tienda y se sacó del
+  archivo ese día; si hiciera falta de nuevo, está en el historial de git.
 - **Ver la tienda en vivo desde el entorno cloud:** usar
   `https://www.cenziadecants.com` (con `www`). El dominio sin `www` falla en el
   handshake TLS desde el sandbox.
