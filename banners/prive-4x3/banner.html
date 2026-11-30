@@ -82,6 +82,16 @@
 // ?f=celular arma la versión de celular; ?promo=0 saca el aviso del 4x3
 const q = new URLSearchParams(location.search);
 if (q.get('promo') === '0') document.documentElement.classList.add('sin-promo');
+// ?ext=<fechas> cambia "Llevás 4, pagás 3" por el aviso de extensión, p. ej. ?ext=Del lunes 30 al jueves 3
+//   (&extt=<título> cambia el título, que por defecto es "Extendemos el Black Friday")
+if (q.get('ext')) {
+  document.documentElement.classList.add('ext');
+  const sub = document.querySelector('.sub');
+  sub.classList.add('ext');
+  sub.innerHTML = '<b></b><span></span>';
+  sub.querySelector('b').textContent = q.get('extt') || 'Extendemos el Black Friday';
+  sub.querySelector('span').textContent = q.get('ext');
+}
 if (q.get('f') === 'celular') document.documentElement.classList.add('celular');
 </script>
 </body>

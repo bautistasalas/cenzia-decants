@@ -57,3 +57,14 @@ body{font-family:"Poppins",system-ui,sans-serif;color:var(--navy);-webkit-font-s
 
 /* aviso de promoción apagado: banner.html?promo=0 */
 .sin-promo .promo{display:none !important}
+
+/* ---------- extensión de la promoción: banner.html?ext=<fechas> ----------
+   El renglón "Llevás 4, pagás 3" pasa a ser dos: el anuncio de la extensión y las fechas. */
+.sub.ext{display:flex;flex-direction:column;justify-content:center;white-space:nowrap}
+.sub.ext b{font-family:"Poppins",system-ui,sans-serif;font-weight:700;color:var(--navy);letter-spacing:-.008em;line-height:1.14}
+.sub.ext span{line-height:1.25}
+.sub.ext b{font-size:31px}
+.sub.ext span{font-size:24px;margin-top:4px}
+.celular .sub.ext b{font-size:54px}
+.celular .sub.ext span{font-size:42px;margin-top:8px}
+.ext .txt{z-index:1}   /* el aviso es más largo y puede pasar por arriba de la esquina vacía de la foto */

@@ -4,6 +4,8 @@
 //   {carpeta}-computadora.png  1920 x 736
 //   {carpeta}-celular.png      1920 x 1440  (celular, 4:3)
 // Con --sin-promo saca el aviso del 4x3 y los nombra {carpeta}-sin-promo-{formato}.png.
+// Con --extension "Del lunes 30 al jueves 3" pone el aviso de extensión con esas fechas en lugar de
+// "Llevás 4, pagás 3" y los nombra {carpeta}-extension-{formato}.png.
 // Por cada formato imprime dónde quedó cada bloque y avisa ("fuera") si algún texto se sale del banner
 // o ("pisa") si el texto se mete debajo de la foto.
 const { chromium } = require('playwright');
@@ -18,16 +20,20 @@ const FORMATOS = [
 (async () => {
   const args = process.argv.slice(2);
   const sinPromo = args.includes('--sin-promo');
+  // --extension "Del lunes 30 al jueves 3": cambia "Llevás 4, pagás 3" por el aviso de extensión con esas fechas
+  let extension = null;
+  const iExt = args.indexOf('--extension');
+  if (iExt >= 0) extension = args.splice(iExt, 2)[1];
   const files = args.filter(a => !a.startsWith('--'));
   const outDir = path.join(__dirname, 'out');
   fs.mkdirSync(outDir, { recursive: true });
   const browser = await chromium.launch();
   for (const f of files) {
-    const base = path.basename(path.dirname(path.resolve(f))) + (sinPromo ? '-sin-promo' : '');
+    const base = path.basename(path.dirname(path.resolve(f))) + (sinPromo ? '-sin-promo' : extension ? '-extension' : '');
     for (const fmt of FORMATOS) {
       const ctx = await browser.newContext({ viewport: { width: fmt.width, height: fmt.height }, deviceScaleFactor: 1 });
       const page = await ctx.newPage();
-      const query = [fmt.query, sinPromo ? 'promo=0' : ''].filter(Boolean).join('&');
+      const query = [fmt.query, sinPromo ? 'promo=0' : '', extension ? 'ext=' + encodeURIComponent(extension) : ''].filter(Boolean).join('&');
       await page.goto('file://' + path.resolve(f) + (query ? '?' + query : ''));
       await page.evaluate(() => document.fonts.ready);
       await page.waitForLoadState('networkidle');

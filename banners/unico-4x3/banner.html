@@ -19,6 +19,10 @@
 .bot{position:absolute;display:block;mix-blend-mode:multiply}
 .bot{left:1372px;top:10px;height:726px}
 .celular .bot{left:1128px;top:58px;height:1336px}
+/* con el aviso de extensión (?ext=) en celular hay dos renglones debajo de la pastilla: se ajusta el resto para que entre */
+.celular.ext .promo{margin-bottom:34px}
+.celular.ext .h1{font-size:180px;margin-bottom:44px}
+.celular.ext .f{padding:20px 10px 16px}
 </style>
 </head>
 <body>
@@ -55,6 +59,16 @@
 // ?promo=0 saca el aviso del 4x3 (para cuando termine la promoción)
 const q = new URLSearchParams(location.search);
 if (q.get('promo') === '0') document.documentElement.classList.add('sin-promo');
+// ?ext=<fechas> cambia "Llevás 4, pagás 3" por el aviso de extensión, p. ej. ?ext=Del lunes 30 al jueves 3
+//   (&extt=<título> cambia el título, que por defecto es "Extendemos el Black Friday")
+if (q.get('ext')) {
+  document.documentElement.classList.add('ext');
+  const sub = document.querySelector('.sub');
+  sub.classList.add('ext');
+  sub.innerHTML = '<b></b><span></span>';
+  sub.querySelector('b').textContent = q.get('extt') || 'Extendemos el Black Friday';
+  sub.querySelector('span').textContent = q.get('ext');
+}
 if (q.get('f') === 'celular') {
   document.documentElement.classList.add('celular');
   document.querySelector('.h1 .l1').insertAdjacentHTML('afterend', '<br>');

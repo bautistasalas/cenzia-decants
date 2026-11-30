@@ -298,7 +298,13 @@ vía API con el scope actual del token — falta `write_scripts`).
   `cd banners && node render.js unico-4x3/banner.html prive-4x3/banner.html`.
   En el HTML, `?f=celular` arma la versión de celular y `?promo=0` saca el
   aviso del 4x3 (`node render.js ... --sin-promo`), para cuando termine la
-  promoción.
+  promoción. `?ext=<fechas>` (`node render.js ... --extension "Del lunes 30
+  al jueves 3"`) cambia el renglón "Llevás 4, pagás 3" por dos: "Extendemos
+  el Black Friday" y las fechas; salen como `{carpeta}-extension-{formato}.png`.
+- **Extensión de Black Friday (pedido de Bautista, 2026-11-30):** los cuatro
+  banners con "Extendemos el Black Friday · Del lunes 30 al jueves 3" al lado
+  de la pastilla del 4x3 (en el de decants para celular va debajo). El viernes
+  4 de diciembre ya no corresponde: pasarle los `--sin-promo`.
 - `unico-4x3/` (pedido de Bautista, 2026-11-24): el banner "Único en el país"
   que ya estaba en la tienda, rehecho con la tipografía y el color de la marca
   y con el aviso "4x3 en toda la web". El frasco es el de ese mismo banner
