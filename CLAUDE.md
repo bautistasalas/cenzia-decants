@@ -345,20 +345,23 @@ vía API con el scope actual del token — falta `write_scripts`).
   cobra solo por transferencia, así que su precio publicado ya es el final y
   es siempre la más barata. La tienda de Bautista descuenta 10% por
   transferencia.
-- **Regla vigente (pedido de Bautista del 2026-12-01: "tirate más a los
-  precios de Esenzzia y a que podemos venderlos a 6 cuotas"):** la referencia
-  es Esenzzia, tenga o no stock. Por transferencia se queda 4% abajo del
-  precio por transferencia de Esenzzia; precio de lista = eso / 0,90,
-  terminado en 4.900 o 9.900, que da ~14% abajo de la lista de Esenzzia. El
-  precio de lista es el que se cobra en 6 cuotas sin interés, así que la
-  ganancia que se mira es la que queda después del costo de Mercado Pago;
-  piso de 25% de ganancia en 6 cuotas. La Perfumería SF queda solo como dato:
-  con esta regla Bautista deja de ser el más barato (por transferencia queda
-  entre 4% y 38% arriba de ellos; los más alejados son Acqua di Giò Profondo,
-  Stronger With You Intensely y Arabians Tonka) y se le avisó.
-- Regla anterior (2026-11-29, queda en el archivo como "antes"): por
-  transferencia 4% abajo de la referencia más barata con stock, que casi
-  siempre era La Perfumería SF.
+- **Regla vigente (2026-12-01).** Bautista pidió primero "tirate más a los
+  precios de Esenzzia y a que podemos venderlos a 6 cuotas" y, al ver esa
+  lista, "las ganancias en general son muy bajas, necesito que sean mayores.
+  Si no ofrezcamos mejor hasta 3 cuotas". Quedó así: la referencia es
+  Esenzzia, tenga o no stock; por transferencia, el mismo precio que Esenzzia;
+  precio de lista = eso / 0,90, terminado en 4.900 o 9.900 (~11% abajo de la
+  lista de Esenzzia); hasta 3 cuotas sin interés, las mismas que da Esenzzia.
+  La ganancia que se mira es la que queda después del costo de las 3 cuotas
+  (11,57%). Es el techo: más arriba queda más caro que Esenzzia por
+  transferencia, y se le dijo. La Perfumería SF queda solo como dato (por
+  transferencia Bautista queda entre 6% y 43% arriba de ellos).
+- A Bautista le importa la ganancia en pesos por frasco, no el porcentaje. El
+  Sauvage EDP es el que menos deja porque lo compró caro (US$ 113): se le
+  marcó que ese frasco rinde mucho más fraccionado en decants.
+- Versiones anteriores, guardadas en el archivo como `antes` y `antes6`:
+  2026-11-29, 4% abajo de la más barata con stock (casi siempre La Perfumería
+  SF); 2026-12-01, 4% abajo de Esenzzia cobrando en 6 cuotas.
 - **Costos de Mercado Pago de su cuenta** (capturas que mandó el 2026-11-29,
   Checkout, "tasas especiales"): cobro 4,07% con crédito, débito o dinero en
   cuenta, a 10 días; por ofrecer cuotas sin interés se suma 5,60% (2 cuotas),
