@@ -190,6 +190,19 @@ if __name__ == "__main__":
         t6["neto_iva"] += neto_iva * p["unid"]
     print("  Todo en 6 cuotas: quedan {} (ganancia {}); con IVA {} (ganancia {})".format(
         pesos(t6["neto"]), pesos(t6["neto"] - tot["costo"]), pesos(t6["neto_iva"]), pesos(t6["neto_iva"] - tot["costo"])))
+    print("\nPRECIO POR FORMA DE PAGO para que quede lo mismo que por transferencia (entre paréntesis, si el IVA es costo)")
+    print("  {:<46} {:<12} {:<22} {:<22} {:<22} {:<22}".format("", "transf.", "1 pago", "2 cuotas", "3 cuotas", "6 cuotas"))
+    for p in PERFUMES:
+        c = res[p["nombre"]]
+        cols = ["{} ({})".format(pesos(redondear(c["transf"] / (1 - costo_mp(n)))), pesos(redondear(c["transf"] / (1 - costo_mp(n, True)))))
+                for n in (1, 2, 3, 6)]
+        print("  {:<46} {:<12} {:<22} {:<22} {:<22} {:<22}".format(p["nombre"], pesos(c["transf"]), *cols))
+    print("  Con el precio de lista de hoy, ganancia según cómo paguen (entre paréntesis, si el IVA es costo):")
+    for p in PERFUMES:
+        c = res[p["nombre"]]
+        cols = ["{} ({})".format(pesos(c["lista"] * (1 - costo_mp(n)) - c["costo"]), pesos(c["lista"] * (1 - costo_mp(n, True)) - c["costo"]))
+                for n in (1, 2, 3, 6)]
+        print("  {:<46} {:<12} {:<22} {:<22} {:<22} {:<22}".format(p["nombre"], pesos(c["gan_transf"]), *cols))
     print("\nTOTAL {} unidades | costo {} | todo a precio de lista {} (ganancia {}, {:.0f}%) | todo por transferencia {} (ganancia {}, {:.0f}%)".format(
         tot["unid"], pesos(tot["costo"]), pesos(tot["lista"]), pesos(tot["lista"] - tot["costo"]),
         (tot["lista"] / tot["costo"] - 1) * 100, pesos(tot["transf"]), pesos(tot["transf"] - tot["costo"]),

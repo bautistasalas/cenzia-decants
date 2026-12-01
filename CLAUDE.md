@@ -360,7 +360,10 @@ vía API con el scope actual del token — falta `write_scripts`).
   IVA sería costo) o responsable inscripto. Están cargados en
   `precios/lista_enteros.py`. Sobre el precio de lista: 1 pago deja 6,6% más
   que la transferencia, 3 cuotas 1,7% menos y 6 cuotas 6,5% menos (10,2% menos
-  con IVA). O sea: el 10% entre lista y transferencia no cubre las 6 cuotas.
+  con IVA). O sea: el 10% entre lista y transferencia no cubre las 6 cuotas;
+  cubre justo hasta 2 (9,67%). El script también imprime el precio por forma
+  de pago para que quede lo mismo que por transferencia (pedido del
+  2026-12-01): 3 cuotas es la lista + ~$5.000 y 6 cuotas la lista + ~7%.
 - Es una propuesta: no se cargó ningún precio en la tienda. Falta que Bautista
   confirme tamaños (Sauvage Elixir, Arabians Tonka, Amber Oud "marrom"), si
   los Arabians Tonka son sellados o testers, y que apruebe la lista.
