@@ -68,3 +68,24 @@ body{font-family:"Poppins",system-ui,sans-serif;color:var(--navy);-webkit-font-s
 .celular .sub.ext b{font-size:54px}
 .celular .sub.ext span{font-size:42px;margin-top:8px}
 .ext .txt{z-index:1}   /* el aviso es más largo y puede pasar por arriba de la esquina vacía de la foto */
+
+/* ---------- banners sin promoción (diciembre 2026): etiqueta de la línea, bajada, botón y aclaración ---------- */
+.eyebrow{display:flex;align-items:center;font-weight:600;text-transform:uppercase;letter-spacing:.2em;color:var(--navy);white-space:nowrap}
+.eyebrow i{display:block;flex:none;background:var(--navy)}
+.bajada{font-family:"Manrope",system-ui,sans-serif;font-weight:600;line-height:1.3;white-space:nowrap}
+.bajada b{font-weight:800}
+.cta{display:inline-flex;align-items:center;align-self:flex-start;background:var(--navy);color:#fff;border-radius:999px;font-weight:600;line-height:1;white-space:nowrap}
+.cta svg{display:block;fill:none;stroke:#fff;stroke-linecap:round;stroke-linejoin:round}
+.aclara{font-family:"Manrope",system-ui,sans-serif;font-weight:500;color:#7a8694}
+/* computadora */
+.eyebrow{font-size:20px;margin-bottom:22px}
+.eyebrow i{width:46px;height:2px;margin-right:18px}
+.bajada{font-size:28px}
+.cta{height:66px;padding:0 30px 0 36px;gap:14px;font-size:23px;margin-top:40px}
+.cta svg{width:26px;height:26px;stroke-width:2.4}
+/* celular */
+.celular .eyebrow{font-size:38px;margin-bottom:30px}
+.celular .eyebrow i{width:84px;height:3px;margin-right:28px}
+.celular .bajada{font-size:50px}
+.celular .cta{height:124px;padding:0 56px 0 66px;gap:26px;font-size:46px;margin-top:52px}
+.celular .cta svg{width:48px;height:48px;stroke-width:2.4}

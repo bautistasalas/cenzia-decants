@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Banner Decants Originales</title>
+<!-- Banner del carrusel de la portada para Decants Originales, sin promoción (pedido de Bautista, 2026-12-04:
+     "ya terminó la oferta de Black Friday"). Reemplaza al de "Único en el país + 4x3". Dos formatos:
+       banner.html              -> computadora, 1920 x 736
+       banner.html?f=celular    -> celular, 1920 x 1440 (4:3)
+     Se generan con:  cd banners && node render.js decants/banner.html
+     La foto (assets/decants-grupo.png) la arma decants/grupo.py: los dos decants Premium Black adelante y
+     Erba Pura, Le Male Elixir y Good Girl atrás (los tres tienen decant en la tienda).
+     "Único en el país" es la frase del banner que ya tenía Bautista: habla del decant Premium Black, por eso la
+     etiqueta de arriba nombra el envase y no "decants originales" (que leído junto daría otra cosa).
+     Las atomizaciones salen de la segunda foto de cada decant en la tienda: 120 el de 5 ml y 240 el de 10 ml. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../base.css">
+<style>
+.grupo{position:absolute;display:block}
+
+/* computadora */
+.txt{width:920px}
+.h1{font-size:100px;margin-bottom:14px}
+.bajada{margin-bottom:38px}
+.feats{width:900px}
+.f svg{width:62px;height:62px;margin-bottom:12px}
+.f span{font-size:22px;line-height:1.34}
+.grupo{left:1098px;top:64px;height:640px}
+
+/* celular: el texto arriba a todo el ancho; abajo, las cuatro ventajas con el botón y la foto */
+.celular .txt{width:1660px;justify-content:flex-start;padding-top:118px}
+.celular .h1{font-size:176px;margin-bottom:10px}
+.celular .bajada{margin-bottom:56px}
+.celular .feats{width:800px}
+.celular .f{padding:24px 8px 20px}
+.celular .f svg{width:94px;height:94px;margin-bottom:16px}
+.celular .f span{font-size:44px;line-height:1.28}
+.celular .grupo{left:968px;top:604px;height:770px}
+</style>
+</head>
+<body>
+<div class="banner">
+  <div class="txt">
+    <div class="eyebrow"><i></i>Decant Premium Black</div>
+    <div class="h1">Único en el país</div>
+    <div class="bajada">Perfumes <b>originales</b> en 5 y 10 ml</div>
+    <div class="feats">
+      <div class="f">
+        <svg viewBox="0 0 48 48"><path d="M24 4.5 39 10v12.5C39 32.6 32.6 39.9 24 43.5 15.4 39.9 9 32.6 9 22.5V10z"/><path d="m17 23.6 5 5L31.5 18.5"/></svg>
+        <span>Resistente<br>a caídas</span>
+      </div>
+      <div class="f">
+        <svg viewBox="0 0 48 48"><rect x="6.5" y="22" width="17" height="21.5" rx="3"/><path d="M10.5 22v-5h9v5"/><rect x="9" y="9" width="12" height="8" rx="2"/><path d="M21 13h3.5"/><circle class="p" cx="29.5" cy="13" r="1.75"/><circle class="p" cx="34.5" cy="9" r="1.75"/><circle class="p" cx="34.5" cy="17" r="1.75"/><circle class="p" cx="39.5" cy="5" r="1.75"/><circle class="p" cx="39.5" cy="13" r="1.75"/><circle class="p" cx="39.5" cy="21" r="1.75"/></svg>
+        <span>Hasta 240<br>atomizaciones</span>
+      </div>
+      <div class="f">
+        <svg viewBox="0 0 48 48"><path d="M13.5 41c-5-4.5-5-8.5 0-13s5-8.5 0-13"/><path d="M24 36c-5-4.5-5-8.5 0-13s5-8.5 0-13"/><path d="M34.5 41c-5-4.5-5-8.5 0-13s5-8.5 0-13"/></svg>
+        <span>No pierde<br>aroma</span>
+      </div>
+      <div class="f">
+        <svg viewBox="0 0 48 48"><rect x="6" y="15" width="36" height="27" rx="4.5"/><path d="M17.5 15v-4.5A2.5 2.5 0 0 1 20 8h8a2.5 2.5 0 0 1 2.5 2.5V15"/><path d="M15 21.5v14M33 21.5v14M21.5 28.5h5"/></svg>
+        <span>Ideal para<br>viajar</span>
+      </div>
+    </div>
+    <div class="cta"><span>Ver decants</span><svg viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6"/></svg></div>
+  </div>
+  <img class="grupo" src="../assets/decants-grupo.png" alt="">
+</div>
+<script>
+// ?f=celular arma la versión de celular
+if (new URLSearchParams(location.search).get('f') === 'celular') document.documentElement.classList.add('celular');
+</script>
+</body>
+</html>

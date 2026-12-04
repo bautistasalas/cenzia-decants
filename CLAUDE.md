@@ -303,8 +303,9 @@ vía API con el scope actual del token — falta `write_scripts`).
   el Black Friday" y las fechas; salen como `{carpeta}-extension-{formato}.png`.
 - **Extensión de Black Friday (pedido de Bautista, 2026-11-30):** los cuatro
   banners con "Extendemos el Black Friday · Del lunes 30 al jueves 3" al lado
-  de la pastilla del 4x3 (en el de decants para celular va debajo). El viernes
-  4 de diciembre ya no corresponde: pasarle los `--sin-promo`.
+  de la pastilla del 4x3 (en el de decants para celular va debajo). Ya no
+  corresponden: el 2026-12-04 se reemplazaron por los banners sin promoción
+  (ver abajo).
 - `unico-4x3/` (pedido de Bautista, 2026-11-24): el banner "Único en el país"
   que ya estaba en la tienda, rehecho con la tipografía y el color de la marca
   y con el aviso "4x3 en toda la web". El frasco es el de ese mismo banner
@@ -328,6 +329,30 @@ vía API con el scope actual del token — falta `write_scripts`).
   La Fórmula Más Fiel del País"), que dice "Extractos", "Misma esencia que el
   original" y "no imitación": desde el 2026-11-16 no se usan. Falta que
   Bautista lo cambie en el panel.
+- **Banners sin promoción (pedido de Bautista, 2026-12-04: "ya terminó la
+  oferta de Black Friday... podés hacer lo que ya estaba y mejorarlo, o crear
+  uno nuevo"):** `decants/banner.html` y `prive/banner.html`
+  (`node render.js decants/banner.html prive/banner.html` → `out/decants-*.png`
+  y `out/prive-*.png`). Sobre los anteriores suman una etiqueta arriba, una
+  bajada y un botón dibujado ("Ver decants" / "Ver Cenzia Privé"); el link de
+  cada slide lo pone Bautista en el panel (`/decants-originales/` y
+  `/extracto/`). Sin precios a propósito: él los cambia desde el panel y el
+  banner queda viejo (el de "Extractos Cenzia" siguió cargado semanas).
+- La foto del de decants la arma `decants/grupo.py` → `assets/decants-grupo.png`:
+  los dos decants Premium Black (5 y 10 ml, recortados de la segunda foto de
+  cualquier decant de la tienda → `assets/decant-premium-5ml.png` y
+  `decant-premium-10ml.png`) adelante de Erba Pura, Le Male Elixir y Good Girl
+  (los tres tienen decant en la tienda).
+- "Único en el país" habla del envase Premium Black: la etiqueta de arriba dice
+  "Decant Premium Black" y no "Decants originales", porque juntas se leerían
+  como "los únicos decants originales del país". Las atomizaciones salen de esa
+  misma foto de la tienda (120 el de 5 ml, 240 el de 10 ml): "Hasta 240
+  atomizaciones" reemplaza al "120 atomizaciones" del banner viejo.
+- Carrusel en vivo al 2026-12-04, antes de cargar los nuevos: computadora =
+  Privé con extensión, Único con extensión y la foto de la caja de cartón
+  ("10%OFF transferencia · 3 cuotas sin interés · Envío gratis +$100.000");
+  celular = los mismos más el viejo "Extractos Cenzia". El de la caja dice 3
+  cuotas y la barra de arriba de la tienda dice 6.
 
 ## Lista de precios de perfumes enteros (propuesta, sin cargar)
 
