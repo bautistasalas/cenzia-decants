@@ -384,12 +384,22 @@ vía API con el scope actual del token — falta `write_scripts`).
   Mensajes automatizados → ese mail → Configurar e-mail → Editar código (el
   HTML y también la versión en texto plano).
 - Usa solo las variables que ya traía la plantilla original de Tienda Nube; no
-  inventar otras (la lista de las disponibles está en ese mismo panel).
-  Muestra solo lo que corresponde a cada pedido: decants por la variante
-  (5ML/10ML), Cenzia Privé por el nombre ("Cenzia Privé"), transferencia por
-  el medio de pago. Tiempos de entrega tomados de `chatbot/memoria-ia.txt`
-  (Privé: despacho 1 a 2 días hábiles + 3 a 5 del correo; decants: 3 a 6 días
-  hábiles).
+  inventar otras (la lista de las disponibles está en ese mismo panel). El
+  bloque "Qué te va a llegar" muestra solo lo que corresponde a cada pedido:
+  decants por la variante (5ML/10ML), Cenzia Privé por el nombre ("Cenzia
+  Privé").
+- **"Qué sigue" es igual para todos los pedidos** (pedido de Bautista,
+  2026-12-05: "uno general para los dos"): el mismo texto para decants y
+  Cenzia Privé y para cualquier medio de pago. Despacho en 1 a 2 días hábiles
+  desde que se confirma el pago, más 3 a 5 del correo. El pago va en dos
+  renglones: con tarjeta, Mercado Pago o Pago Nube se confirma en el momento
+  de la compra; con transferencia, "en general en pocas horas". El texto de
+  Tienda Nube decía "hasta 72 hs hábiles" y Bautista lo pidió sacar: el
+  cliente que ya pagó con tarjeta no tiene que leer que el pago está
+  pendiente. Lo respaldan los pedidos del 1/11 al 5/12: las 153 compras
+  pagadas con tarjeta, Mercado Pago o Pago Nube quedaron confirmadas en el
+  momento, y de 42 transferencias confirmadas, 28 lo fueron en menos de una
+  hora, 37 en menos de 6 y 2 tardaron más de un día.
 - `cd emails && npm install && node probar.js` la prueba con twig.js y tres
   pedidos inventados (`ejemplos.json`) y saca capturas a `out/`. Twig borra el
   salto de línea que sigue a cada `{% %}`: en el .txt los renglones en blanco

@@ -46,7 +46,6 @@
     {% if 'PREMIUM' in variante or 'PREMIUM' in nombre %}{% set hay_black = true %}{% endif %}
   {% endif %}
 {% endfor %}
-{% set es_transferencia = order.paymentMethod and ('ransferencia' in order.paymentMethod or 'epósito' in order.paymentMethod) %}
 
 <table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%" style="background-color:#f3f4f6;">
 <tr><td align="center" style="padding:24px 12px;">
@@ -68,7 +67,7 @@
       <div style="font-family:'Manrope', Arial, Helvetica, sans-serif; font-size:12px; font-weight:700; letter-spacing:2px; color:#7a8694;">PEDIDO #{{ order.id }}</div>
       <h1 class="h1" style="margin:8px 0 12px; font-family:'Poppins', Arial, Helvetica, sans-serif; font-size:28px; line-height:1.2; font-weight:700; color:#0d161f;">¡Gracias por tu compra!</h1>
       <p style="margin:0; font-family:'Manrope', Arial, Helvetica, sans-serif; font-size:15px; line-height:1.6; color:#4f5a66;">
-        Recibimos tu pedido. Apenas se confirme el pago lo preparamos, y te vamos a avisar por email en cada paso hasta que lo tengas en tus manos.
+        Recibimos tu pedido. Te vamos a avisar por email en cada paso, hasta que lo tengas en tus manos.
       </p>
     </td>
   </tr>
@@ -95,14 +94,8 @@
           </td>
           <td valign="top" style="padding:3px 0 18px; font-family:'Manrope', Arial, Helvetica, sans-serif;">
             <div style="font-size:15px; font-weight:700; color:#0d161f;">Confirmación del pago</div>
-            <div style="font-size:14px; line-height:1.55; color:#4f5a66;">
-              {% if es_transferencia %}
-                Elegiste {{ order.paymentMethod }}: el pedido se confirma cuando se acredita la transferencia, y eso puede demorar hasta 72 hs hábiles.
-              {% else %}
-                Con tarjeta suele confirmarse al instante. Con otros medios de pago puede demorar hasta 72 hs hábiles.
-              {% endif %}
-              Te avisamos por email apenas se confirme.
-            </div>
+            <div style="font-size:14px; line-height:1.55; color:#4f5a66;"><b style="color:#0d161f;">Con tarjeta, Mercado Pago o Pago Nube:</b> se confirma en el momento de la compra. No tenés que hacer nada más.</div>
+            <div style="font-size:14px; line-height:1.55; color:#4f5a66; margin-top:6px;"><b style="color:#0d161f;">Con transferencia:</b> la confirmamos apenas se acredita, en general en pocas horas, y te avisamos por email.</div>
           </td>
         </tr>
 
@@ -112,17 +105,7 @@
           </td>
           <td valign="top" style="padding:3px 0 18px; font-family:'Manrope', Arial, Helvetica, sans-serif;">
             <div style="font-size:15px; font-weight:700; color:#0d161f;">Preparamos tu pedido</div>
-            <div style="font-size:14px; line-height:1.55; color:#4f5a66;">
-              {% if hay_prive %}
-                Las Esencias Privé las despachamos en 1 a 2 días hábiles desde que se acredita el pago; después el correo demora entre 3 y 5 días hábiles.
-              {% endif %}
-              {% if hay_decant %}
-                {% if hay_prive %}<br />{% endif %}Los decants tienen una entrega estimada de 3 a 6 días hábiles, según tu zona.
-              {% endif %}
-              {% if not hay_prive and not hay_decant %}
-                Lo preparamos y lo despachamos lo antes posible desde que se acredita el pago.
-              {% endif %}
-            </div>
+            <div style="font-size:14px; line-height:1.55; color:#4f5a66;">{% if order.shipping_pickup_type == 'pickup' %}Lo preparamos en 1 a 2 días hábiles desde que se confirma el pago.{% else %}Lo despachamos en 1 a 2 días hábiles desde que se confirma el pago. Después, el correo tarda entre 3 y 5 días hábiles, según tu zona.{% endif %}</div>
           </td>
         </tr>
 

@@ -12,17 +12,18 @@
 {%- if 'PREMIUM' in variante or 'PREMIUM' in nombre -%}{%- set hay_black = true -%}{%- endif -%}
 {%- endif -%}
 {%- endfor -%}
-{%- set es_transferencia = order.paymentMethod and ('ransferencia' in order.paymentMethod or 'epósito' in order.paymentMethod) -%}
 ¡Gracias por tu compra!
 Pedido #{{ order.id }}
 
-Recibimos tu pedido. Apenas se confirme el pago lo preparamos, y te vamos a avisar por email en cada paso hasta que lo tengas en tus manos.
+Recibimos tu pedido. Te vamos a avisar por email en cada paso, hasta que lo tengas en tus manos.
 
 QUÉ SIGUE
 
 1. Pedido recibido. Este email es tu comprobante: guardalo por cualquier consulta.
-2. Confirmación del pago. {% if es_transferencia %}Elegiste {{ order.paymentMethod }}: el pedido se confirma cuando se acredita la transferencia, y eso puede demorar hasta 72 hs hábiles.{% else %}Con tarjeta suele confirmarse al instante. Con otros medios de pago puede demorar hasta 72 hs hábiles.{% endif %} Te avisamos por email apenas se confirme.
-3. Preparamos tu pedido.{% if hay_prive %} Las Esencias Privé las despachamos en 1 a 2 días hábiles desde que se acredita el pago; después el correo demora entre 3 y 5 días hábiles.{% endif %}{% if hay_decant %} Los decants tienen una entrega estimada de 3 a 6 días hábiles, según tu zona.{% endif %}{% if not hay_prive and not hay_decant %} Lo preparamos y lo despachamos lo antes posible desde que se acredita el pago.{% endif %}
+2. Confirmación del pago.
+   - Con tarjeta, Mercado Pago o Pago Nube: se confirma en el momento de la compra. No tenés que hacer nada más.
+   - Con transferencia: la confirmamos apenas se acredita, en general en pocas horas, y te avisamos por email.
+3. Preparamos tu pedido. {% if order.shipping_pickup_type == 'pickup' %}Lo preparamos en 1 a 2 días hábiles desde que se confirma el pago.{% else %}Lo despachamos en 1 a 2 días hábiles desde que se confirma el pago. Después, el correo tarda entre 3 y 5 días hábiles, según tu zona.{% endif %}
 
 {% if order.shipping_pickup_type == 'pickup' %}4. Listo para retirar. Te mandamos un email cuando puedas pasar a buscarlo.{% else %}4. En camino, con seguimiento. Cuando lo despachemos te llega otro email con el número de seguimiento, para que sigas el envío en la web del correo.{% endif %}
 
