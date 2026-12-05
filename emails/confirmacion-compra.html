@@ -31,19 +31,19 @@
   Recibimos tu pedido #{{ order.id }}. Te contamos qué sigue hasta que te llegue.
 </div>
 
-{# Qué hay en el pedido, para mostrar solo la información que corresponde #}
+{# Qué hay en el pedido, para mostrar solo la información que corresponde.
+   Tienda Nube arma la vista previa con Nunjucks y la plantilla original está en Twig: usar solo lo que entienden
+   los dos (nada de "a ? b : c") y antes de buscar con "in" adentro de un texto, fijarse que el texto exista. #}
 {% set hay_prive = false %}
 {% set hay_decant = false %}
 {% set hay_black = false %}
 {# Decants (sueltos o combos de decants): su variante dice 5ML o 10ML. Cenzia Privé: el nombre dice "Cenzia Privé". #}
 {% for item in order.items %}
-  {% set nombre = item.name ? item.name : '' %}
-  {% set variante = item.variationName ? item.variationName : '' %}
-  {% if 'Cenzia Priv' in nombre %}
+  {% if item.name and 'Cenzia Priv' in item.name %}
     {% set hay_prive = true %}
-  {% elseif '5ML' in variante or '10ML' in variante or '(5ML' in nombre or '(10ML' in nombre %}
+  {% elseif (item.variationName and ('5ML' in item.variationName or '10ML' in item.variationName)) or (item.name and ('(5ML' in item.name or '(10ML' in item.name)) %}
     {% set hay_decant = true %}
-    {% if 'PREMIUM' in variante or 'PREMIUM' in nombre %}{% set hay_black = true %}{% endif %}
+    {% if (item.variationName and 'PREMIUM' in item.variationName) or (item.name and 'PREMIUM' in item.name) %}{% set hay_black = true %}{% endif %}
   {% endif %}
 {% endfor %}
 
@@ -140,7 +140,7 @@
         <tr>
           <td valign="top" style="padding:10px 12px 10px 0; border-bottom:1px solid #ececec; font-family:'Manrope', Arial, Helvetica, sans-serif; font-size:14px; line-height:1.45; color:#0d161f;">
             <strong>{{ item.name }}</strong>{% if item.is_gift %} <span style="color:#7a8694;">(Regalo)</span>{% endif %}
-            {% if item.variationName and item.variationName not in item.name %}<br /><span style="font-size:13px; color:#7a8694;">{{ item.variationName }}</span>{% endif %}
+            {% if item.variationName and item.name and item.variationName not in item.name %}<br /><span style="font-size:13px; color:#7a8694;">{{ item.variationName }}</span>{% endif %}
             <br /><span style="font-size:13px; color:#7a8694;">Cantidad: {{ item.quantity }}</span>
             {% if item.is_kit %}
               {% for component in item.components %}

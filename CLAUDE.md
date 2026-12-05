@@ -400,10 +400,24 @@ vía API con el scope actual del token — falta `write_scripts`).
   pagadas con tarjeta, Mercado Pago o Pago Nube quedaron confirmadas en el
   momento, y de 42 transferencias confirmadas, 28 lo fueron en menos de una
   hora, 37 en menos de 6 y 2 tardaron más de un día.
-- `cd emails && npm install && node probar.js` la prueba con twig.js y tres
-  pedidos inventados (`ejemplos.json`) y saca capturas a `out/`. Twig borra el
-  salto de línea que sigue a cada `{% %}`: en el .txt los renglones en blanco
-  de más están a propósito.
+- **La vista previa del panel usa Nunjucks, no Twig.** El 2026-12-05, al pegar
+  el .txt, dio "Template Error: (unknown path) [Line 6, Column 30] expected
+  block end in set statement", que es un error de Nunjucks: venía de un
+  `a ? b : c`, que Nunjucks no entiende (el HTML tenía lo mismo). La
+  plantilla original de Tienda Nube está escrita en Twig, así que las dos
+  tienen que andar en los dos motores: nada de `? :`; antes de buscar con
+  `in` adentro de un texto, fijarse que el texto exista (en Nunjucks, `in`
+  sobre un valor vacío corta con error); y en el .txt ningún renglón termina
+  con una etiqueta sin `-%}`, porque Twig se come el salto de línea que sigue
+  a una etiqueta y Nunjucks no. Con `-%}` se van también los renglones en
+  blanco que vienen después: el de cada bloque va al final del bloque.
+- `cd emails && npm install && node probar.js` prueba las dos plantillas con
+  twig.js, con Nunjucks tal cual y con Nunjucks con `trimBlocks` y
+  `lstripBlocks` (no se sabe cómo lo tiene configurado Tienda Nube), con los
+  tres pedidos inventados de `ejemplos.json` más uno vacío y uno mínimo, como
+  los que puede usar la vista previa. Exige que el .txt salga idéntico en los
+  tres motores y el .html con el mismo texto visible, y saca capturas a
+  `out/`.
 - El logo del encabezado es la URL del logo del tema: si cambia el logo, hay
   que cambiarla.
 
