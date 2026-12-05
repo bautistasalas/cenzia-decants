@@ -354,6 +354,28 @@ vía API con el scope actual del token — falta `write_scripts`).
   celular = los mismos más el viejo "Extractos Cenzia". El de la caja dice 3
   cuotas y la barra de arriba de la tienda dice 6.
 
+## Mails automáticos de Tienda Nube
+
+- Carpeta `emails/`: `confirmacion-compra.html` y `confirmacion-compra.txt`,
+  el mail "Gracias por tu compra" rehecho con la marca (pedido de Bautista,
+  2026-12-05: el que venía por defecto no explicaba qué le llega al cliente ni
+  cómo seguir el pedido). Se pegan a mano en el panel: Configuración →
+  Mensajes automatizados → ese mail → Configurar e-mail → Editar código (el
+  HTML y también la versión en texto plano).
+- Usa solo las variables que ya traía la plantilla original de Tienda Nube; no
+  inventar otras (la lista de las disponibles está en ese mismo panel).
+  Muestra solo lo que corresponde a cada pedido: decants por la variante
+  (5ML/10ML), Cenzia Privé por el nombre ("Cenzia Privé"), transferencia por
+  el medio de pago. Tiempos de entrega tomados de `chatbot/memoria-ia.txt`
+  (Privé: despacho 1 a 2 días hábiles + 3 a 5 del correo; decants: 3 a 6 días
+  hábiles).
+- `cd emails && npm install && node probar.js` la prueba con twig.js y tres
+  pedidos inventados (`ejemplos.json`) y saca capturas a `out/`. Twig borra el
+  salto de línea que sigue a cada `{% %}`: en el .txt los renglones en blanco
+  de más están a propósito.
+- El logo del encabezado es la URL del logo del tema: si cambia el logo, hay
+  que cambiarla.
+
 ## Lista de precios de perfumes enteros (propuesta, sin cargar)
 
 - Bautista compró 38 frascos (12 perfumes, US$ 3.335,50) y pidió una lista de

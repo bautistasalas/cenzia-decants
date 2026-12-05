@@ -1,0 +1,7 @@
+{
+  "name": "cenzia-emails",
+  "private": true,
+  "description": "Prueba local de los mails automáticos de Tienda Nube (plantillas Twig) con datos de ejemplo",
+  "scripts": { "probar": "node probar.js" },
+  "dependencies": { "twig": "1.17.1" }
+}

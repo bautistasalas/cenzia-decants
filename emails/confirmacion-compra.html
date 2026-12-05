@@ -1,0 +1,322 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="https://www.w3.org/1999/xhtml" lang="es">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="x-apple-disable-message-reformatting" />
+<title>Recibimos tu pedido</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Manrope:wght@500;600;700&display=swap" rel="stylesheet" />
+<style type="text/css">
+  /* Cenzia Decants · mail de confirmación de compra. Los estilos importantes van en línea; esto es lo que los
+     clientes de correo que sí leen <style> usan para el celular. */
+  body, table, td, a { -webkit-text-size-adjust:100%; -ms-text-size-adjust:100%; }
+  table, td { mso-table-lspace:0pt; mso-table-rspace:0pt; }
+  img { -ms-interpolation-mode:bicubic; border:0; outline:none; text-decoration:none; }
+  table { border-collapse:collapse !important; }
+  body { margin:0 !important; padding:0 !important; width:100% !important; }
+  a[x-apple-data-detectors] { color:inherit !important; text-decoration:none !important; }
+  @media only screen and (max-width: 480px) {
+    .contenedor { width:100% !important; }
+    .pad { padding-left:20px !important; padding-right:20px !important; }
+    .h1 { font-size:24px !important; }
+    .col-precio { width:38% !important; }
+    .boton a { display:block !important; }
+  }
+</style>
+</head>
+<body style="margin:0; padding:0; background-color:#f3f4f6;">
+
+<!-- texto que se ve en la bandeja de entrada, al lado del asunto -->
+<div style="display:none; max-height:0; overflow:hidden; mso-hide:all; font-size:1px; line-height:1px; color:#f3f4f6;">
+  Recibimos tu pedido #{{ order.id }}. Te contamos qué sigue hasta que te llegue.
+</div>
+
+{# Qué hay en el pedido, para mostrar solo la información que corresponde #}
+{% set hay_prive = false %}
+{% set hay_decant = false %}
+{% set hay_black = false %}
+{# Decants (sueltos o combos de decants): su variante dice 5ML o 10ML. Cenzia Privé: el nombre dice "Cenzia Privé". #}
+{% for item in order.items %}
+  {% set nombre = item.name ? item.name : '' %}
+  {% set variante = item.variationName ? item.variationName : '' %}
+  {% if 'Cenzia Priv' in nombre %}
+    {% set hay_prive = true %}
+  {% elseif '5ML' in variante or '10ML' in variante or '(5ML' in nombre or '(10ML' in nombre %}
+    {% set hay_decant = true %}
+    {% if 'PREMIUM' in variante or 'PREMIUM' in nombre %}{% set hay_black = true %}{% endif %}
+  {% endif %}
+{% endfor %}
+{% set es_transferencia = order.paymentMethod and ('ransferencia' in order.paymentMethod or 'epósito' in order.paymentMethod) %}
+
+<table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%" style="background-color:#f3f4f6;">
+<tr><td align="center" style="padding:24px 12px;">
+
+<!--[if (gte mso 9)|(IE)]><table role="presentation" align="center" border="0" cellspacing="0" cellpadding="0" width="600"><tr><td><![endif]-->
+<table role="presentation" class="contenedor" border="0" cellpadding="0" cellspacing="0" width="600" style="width:600px; max-width:600px;">
+
+  <!-- ENCABEZADO -->
+  <tr>
+    <td align="center" style="background-color:#0d161f; border-radius:14px 14px 0 0; padding:26px 20px 22px;">
+      <img src="https://acdn-us.mitiendanube.com/stores/006/474/513/themes/common/logo-2569880582495896781-1776794253-83d91a75b7d635fe2e86f1fc593cc5901776794253.png" width="64" height="64" alt="" style="display:block; width:64px; height:64px; margin:0 auto 6px;" />
+      <div style="font-family:'Poppins', Arial, Helvetica, sans-serif; font-size:13px; font-weight:700; letter-spacing:4px; color:#ffffff;">CENZIA DECANTS</div>
+    </td>
+  </tr>
+
+  <!-- SALUDO -->
+  <tr>
+    <td class="pad" style="background-color:#ffffff; padding:34px 40px 8px;">
+      <div style="font-family:'Manrope', Arial, Helvetica, sans-serif; font-size:12px; font-weight:700; letter-spacing:2px; color:#7a8694;">PEDIDO #{{ order.id }}</div>
+      <h1 class="h1" style="margin:8px 0 12px; font-family:'Poppins', Arial, Helvetica, sans-serif; font-size:28px; line-height:1.2; font-weight:700; color:#0d161f;">¡Gracias por tu compra!</h1>
+      <p style="margin:0; font-family:'Manrope', Arial, Helvetica, sans-serif; font-size:15px; line-height:1.6; color:#4f5a66;">
+        Recibimos tu pedido. Apenas se confirme el pago lo preparamos, y te vamos a avisar por email en cada paso hasta que lo tengas en tus manos.
+      </p>
+    </td>
+  </tr>
+
+  <!-- QUÉ SIGUE -->
+  <tr>
+    <td class="pad" style="background-color:#ffffff; padding:26px 40px 6px;">
+      <div style="font-family:'Poppins', Arial, Helvetica, sans-serif; font-size:16px; font-weight:700; color:#0d161f; margin-bottom:14px;">Qué sigue</div>
+      <table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%">
+
+        <tr>
+          <td width="40" valign="top" style="padding:0 0 18px;">
+            <div style="width:28px; height:28px; line-height:28px; border-radius:14px; background-color:#0d161f; color:#ffffff; text-align:center; font-family:Arial, Helvetica, sans-serif; font-size:14px; font-weight:700;">&#10003;</div>
+          </td>
+          <td valign="top" style="padding:3px 0 18px; font-family:'Manrope', Arial, Helvetica, sans-serif;">
+            <div style="font-size:15px; font-weight:700; color:#0d161f;">Pedido recibido</div>
+            <div style="font-size:14px; line-height:1.55; color:#4f5a66;">Listo. Este email es tu comprobante: guardalo por cualquier consulta.</div>
+          </td>
+        </tr>
+
+        <tr>
+          <td width="40" valign="top" style="padding:0 0 18px;">
+            <div style="width:26px; height:26px; line-height:26px; border-radius:14px; border:1px solid #0d161f; color:#0d161f; text-align:center; font-family:Arial, Helvetica, sans-serif; font-size:13px; font-weight:700;">2</div>
+          </td>
+          <td valign="top" style="padding:3px 0 18px; font-family:'Manrope', Arial, Helvetica, sans-serif;">
+            <div style="font-size:15px; font-weight:700; color:#0d161f;">Confirmación del pago</div>
+            <div style="font-size:14px; line-height:1.55; color:#4f5a66;">
+              {% if es_transferencia %}
+                Elegiste {{ order.paymentMethod }}: el pedido se confirma cuando se acredita la transferencia, y eso puede demorar hasta 72 hs hábiles.
+              {% else %}
+                Con tarjeta suele confirmarse al instante. Con otros medios de pago puede demorar hasta 72 hs hábiles.
+              {% endif %}
+              Te avisamos por email apenas se confirme.
+            </div>
+          </td>
+        </tr>
+
+        <tr>
+          <td width="40" valign="top" style="padding:0 0 18px;">
+            <div style="width:26px; height:26px; line-height:26px; border-radius:14px; border:1px solid #0d161f; color:#0d161f; text-align:center; font-family:Arial, Helvetica, sans-serif; font-size:13px; font-weight:700;">3</div>
+          </td>
+          <td valign="top" style="padding:3px 0 18px; font-family:'Manrope', Arial, Helvetica, sans-serif;">
+            <div style="font-size:15px; font-weight:700; color:#0d161f;">Preparamos tu pedido</div>
+            <div style="font-size:14px; line-height:1.55; color:#4f5a66;">
+              {% if hay_prive %}
+                Las Esencias Privé las despachamos en 1 a 2 días hábiles desde que se acredita el pago; después el correo demora entre 3 y 5 días hábiles.
+              {% endif %}
+              {% if hay_decant %}
+                {% if hay_prive %}<br />{% endif %}Los decants tienen una entrega estimada de 3 a 6 días hábiles, según tu zona.
+              {% endif %}
+              {% if not hay_prive and not hay_decant %}
+                Lo preparamos y lo despachamos lo antes posible desde que se acredita el pago.
+              {% endif %}
+            </div>
+          </td>
+        </tr>
+
+        <tr>
+          <td width="40" valign="top" style="padding:0 0 22px;">
+            <div style="width:26px; height:26px; line-height:26px; border-radius:14px; border:1px solid #0d161f; color:#0d161f; text-align:center; font-family:Arial, Helvetica, sans-serif; font-size:13px; font-weight:700;">4</div>
+          </td>
+          <td valign="top" style="padding:3px 0 22px; font-family:'Manrope', Arial, Helvetica, sans-serif;">
+            {% if order.shipping_pickup_type == 'pickup' %}
+              <div style="font-size:15px; font-weight:700; color:#0d161f;">Listo para retirar</div>
+              <div style="font-size:14px; line-height:1.55; color:#4f5a66;">Te mandamos un email cuando puedas pasar a buscarlo.</div>
+            {% else %}
+              <div style="font-size:15px; font-weight:700; color:#0d161f;">En camino, con seguimiento</div>
+              <div style="font-size:14px; line-height:1.55; color:#4f5a66;">Cuando lo despachemos te llega otro email con el número de seguimiento, para que sigas el envío en la web del correo.</div>
+            {% endif %}
+          </td>
+        </tr>
+
+      </table>
+    </td>
+  </tr>
+
+  <!-- TU PEDIDO -->
+  <tr>
+    <td class="pad" style="background-color:#ffffff; padding:6px 40px 10px;">
+      <table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-top:1px solid #ececec;">
+        <tr>
+          <td colspan="2" style="padding:22px 0 8px; font-family:'Poppins', Arial, Helvetica, sans-serif; font-size:16px; font-weight:700; color:#0d161f;">Tu pedido</td>
+        </tr>
+
+        {% for item in order.items %}
+        <tr>
+          <td valign="top" style="padding:10px 12px 10px 0; border-bottom:1px solid #ececec; font-family:'Manrope', Arial, Helvetica, sans-serif; font-size:14px; line-height:1.45; color:#0d161f;">
+            <strong>{{ item.name }}</strong>{% if item.is_gift %} <span style="color:#7a8694;">(Regalo)</span>{% endif %}
+            {% if item.variationName and item.variationName not in item.name %}<br /><span style="font-size:13px; color:#7a8694;">{{ item.variationName }}</span>{% endif %}
+            <br /><span style="font-size:13px; color:#7a8694;">Cantidad: {{ item.quantity }}</span>
+            {% if item.is_kit %}
+              {% for component in item.components %}
+                <br /><span style="font-size:12px; color:#7a8694;">&middot; {{ component.name }} {{ component.variationName }} x {{ component.total_quantity }}</span>
+              {% endfor %}
+            {% endif %}
+          </td>
+          <td class="col-precio" width="30%" align="right" valign="top" style="padding:10px 0; border-bottom:1px solid #ececec; font-family:'Manrope', Arial, Helvetica, sans-serif; font-size:14px; font-weight:700; color:#0d161f; white-space:nowrap;">
+            {{ item.priceFormat }}<br /><span style="font-size:12px; font-weight:500; color:#7a8694;">c/u</span>
+          </td>
+        </tr>
+        {% endfor %}
+
+        {% for promotion in order.promotional_discount.promotions_applied %}
+        <tr>
+          <td style="padding:10px 12px 0 0; font-family:'Manrope', Arial, Helvetica, sans-serif; font-size:14px; color:#4f5a66;">
+            {% if promotion.discount_script_type == "NAtX%off" %}
+              {{ promotion.selected_threshold.discount_decimal_percentage * 100 }}% OFF {% if promotion.scope_value_name %}en <strong>{{ promotion.scope_value_name }}</strong>{% endif %} comprando {{ promotion.selected_threshold.quantity }} o más
+            {% else %}
+              {% if promotion.discount_script_type == "CrossSelling" %}Descuento{% elseif promotion.discount_script_type in ["2x1", "3x2", "4x3"] %}Promo <strong>{{ promotion.discount_script_type }}</strong>{% elseif promotion.discount_script_type == "%off" %}Descuento <strong>{{ promotion.percentage_off }}% OFF</strong>{% elseif promotion.coupon_activated %}Descuento del cupón{% elseif promotion.is_cart_discount %}{% if promotion.cart_discount.is_percentage %}Descuento <strong>{{ promotion.cart_discount.value | round }}% OFF</strong>{% else %}Descuento{% endif %}{% else %}Descuento{% endif %} {% if promotion.scope_value_name and not promotion.is_cart_discount %}en <strong>{{ promotion.scope_value_name }}</strong>{% endif %}
+            {% endif %}
+          </td>
+          <td align="right" style="padding:10px 0 0; font-family:'Manrope', Arial, Helvetica, sans-serif; font-size:14px; font-weight:700; color:#0d161f; white-space:nowrap;">-{{ promotion.total_discount_amount_short }}</td>
+        </tr>
+        {% endfor %}
+
+        {% if order.discountCoupon > 0 %}
+        <tr>
+          <td style="padding:10px 12px 0 0; font-family:'Manrope', Arial, Helvetica, sans-serif; font-size:14px; color:#4f5a66;">Cupón <strong>{{ order.coupon }}</strong></td>
+          <td align="right" style="padding:10px 0 0; font-family:'Manrope', Arial, Helvetica, sans-serif; font-size:14px; font-weight:700; color:#0d161f; white-space:nowrap;">{{ order.discountCouponFormat }}</td>
+        </tr>
+        {% endif %}
+
+        {% if order.discountGateway > 0 %}
+        <tr>
+          <td style="padding:10px 12px 0 0; font-family:'Manrope', Arial, Helvetica, sans-serif; font-size:14px; color:#4f5a66;">Descuento por <strong>{{ order.paymentMethod }}</strong></td>
+          <td align="right" style="padding:10px 0 0; font-family:'Manrope', Arial, Helvetica, sans-serif; font-size:14px; font-weight:700; color:#0d161f; white-space:nowrap;">{{ order.discountGatewayFormat }}</td>
+        </tr>
+        {% endif %}
+
+        {% if order.shipping_pickup_type != 'non-shippable' %}
+        <tr>
+          <td style="padding:10px 12px 0 0; font-family:'Manrope', Arial, Helvetica, sans-serif; font-size:14px; color:#4f5a66;">{% if order.shipping_pickup_type == 'ship' %}Envío{% else %}Entrega{% endif %}</td>
+          <td align="right" style="padding:10px 0 0; font-family:'Manrope', Arial, Helvetica, sans-serif; font-size:14px; font-weight:700; color:#0d161f; white-space:nowrap;">{% if order.show_shipping_price %}{% if order.shipping == 0 %}Gratis{% else %}{{ order.shippingFormat }}{% endif %}{% else %}A convenir{% endif %}</td>
+        </tr>
+        {% endif %}
+
+        <tr>
+          <td style="padding:16px 12px 4px 0; font-family:'Poppins', Arial, Helvetica, sans-serif; font-size:17px; font-weight:700; color:#0d161f;">Total</td>
+          <td align="right" style="padding:16px 0 4px; font-family:'Poppins', Arial, Helvetica, sans-serif; font-size:17px; font-weight:700; color:#0d161f; white-space:nowrap;">{{ order.totalFormat }}</td>
+        </tr>
+        {% if order.paymentMethod %}
+        <tr>
+          <td colspan="2" style="padding:0 0 6px; font-family:'Manrope', Arial, Helvetica, sans-serif; font-size:13px; color:#7a8694;">Medio de pago: {{ order.paymentMethod }}</td>
+        </tr>
+        {% endif %}
+      </table>
+    </td>
+  </tr>
+
+  <!-- QUÉ TE VA A LLEGAR -->
+  {% if hay_prive or hay_decant %}
+  <tr>
+    <td class="pad" style="background-color:#ffffff; padding:16px 40px 6px;">
+      <table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%" style="background-color:#f6f7f8; border-radius:12px;">
+        <tr>
+          <td style="padding:20px 22px 6px; font-family:'Poppins', Arial, Helvetica, sans-serif; font-size:16px; font-weight:700; color:#0d161f;">Qué te va a llegar</td>
+        </tr>
+        {% if hay_decant %}
+        <tr>
+          <td style="padding:6px 22px 12px; font-family:'Manrope', Arial, Helvetica, sans-serif; font-size:14px; line-height:1.6; color:#4f5a66;">
+            <strong style="color:#0d161f;">Decants originales.</strong> Es el perfume original de la marca, fraccionado en frascos de 5 o 10 ml con atomizador, listos para usar y para llevar.
+            {% if hay_black %}Los Premium Black van en nuestro frasco negro de mejor terminación: el de 5 ml rinde unas 120 atomizaciones y el de 10 ml unas 240.{% endif %}
+          </td>
+        </tr>
+        {% endif %}
+        {% if hay_prive %}
+        <tr>
+          <td style="padding:6px 22px 12px; font-family:'Manrope', Arial, Helvetica, sans-serif; font-size:14px; line-height:1.6; color:#4f5a66;">
+            <strong style="color:#0d161f;">Cenzia Privé.</strong> Cada Esencia Privé viene en su frasco de 60 ml y dura entre 8 y 10 horas en piel. Si elegiste un combo, te llegan todas las fragancias del combo, cada una en su frasco.
+            <br /><span style="font-size:12px; color:#7a8694;">Son inspiraciones de nuestra línea propia: no son los perfumes originales ni productos oficiales de las marcas.</span>
+          </td>
+        </tr>
+        {% endif %}
+        <tr>
+          <td style="padding:2px 22px 20px; font-family:'Manrope', Arial, Helvetica, sans-serif; font-size:13px; line-height:1.55; color:#7a8694;">
+            Para que tu perfume dure más, guardalo en un lugar fresco, lejos del sol y del calor.
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+  {% endif %}
+
+  <!-- ENVÍO O RETIRO -->
+  {% if order.shipping_pickup_type != 'non-shippable' %}
+  <tr>
+    <td class="pad" style="background-color:#ffffff; padding:18px 40px 6px; font-family:'Manrope', Arial, Helvetica, sans-serif; font-size:14px; line-height:1.6; color:#4f5a66;">
+      {% if order.shipping_pickup_type == 'ship' %}
+        <div style="font-family:'Poppins', Arial, Helvetica, sans-serif; font-size:16px; font-weight:700; color:#0d161f; margin-bottom:6px;">Lo enviamos a</div>
+        {{ order.shipping_address }}{% if order.shipping_floor %}, piso {{ order.shipping_floor }}{% endif %}<br />
+        {% if order.shipping_locality %}{{ order.shipping_locality }}, {% endif %}{{ order.shipping_city }} ({{ order.shipping_zipcode }})<br />
+        {{ order.shipping_province }}, {{ order.shipping_country }}
+        {% if order.shipping_option %}<br /><span style="color:#7a8694;">Envío elegido: {{ order.shipping_option }}</span>{% endif %}
+        <br /><span style="font-size:13px; color:#7a8694;">Si algún dato está mal, escribinos cuanto antes para corregirlo antes del despacho.</span>
+      {% elseif order.shipping_pickup_type == 'pickup' and order.shipping_extra.store_branch %}
+        <div style="font-family:'Poppins', Arial, Helvetica, sans-serif; font-size:16px; font-weight:700; color:#0d161f; margin-bottom:6px;">Lo retirás en</div>
+        {{ order.shipping_extra.store_branch.name }} / {{ order.shipping_extra.store_branch.extra }}
+      {% elseif order.shipping_option %}
+        <div style="font-family:'Poppins', Arial, Helvetica, sans-serif; font-size:16px; font-weight:700; color:#0d161f; margin-bottom:6px;">Entrega</div>
+        {{ order.shipping_option }}
+      {% endif %}
+    </td>
+  </tr>
+  {% endif %}
+
+  <!-- BOTÓN -->
+  {% if order.statusPageUrl %}
+  <tr>
+    <td class="pad boton" align="center" style="background-color:#ffffff; padding:22px 40px 30px;">
+      <!--[if mso]>
+      <v:roundrect xmlns:v="urn:schemas-microsoft-com:vml" xmlns:w="urn:schemas-microsoft-com:office:word" href="{{ order.statusPageUrl }}" style="height:48px;v-text-anchor:middle;width:300px;" arcsize="50%" stroke="f" fillcolor="#0d161f">
+        <w:anchorlock/>
+        <center style="color:#ffffff;font-family:Arial,sans-serif;font-size:15px;font-weight:bold;">Seguí el estado de tu pedido</center>
+      </v:roundrect>
+      <![endif]-->
+      <!--[if !mso]><!-->
+      <a href="{{ order.statusPageUrl }}" target="_blank" style="display:inline-block; background-color:#0d161f; color:#ffffff; font-family:'Poppins', Arial, Helvetica, sans-serif; font-size:15px; font-weight:600; line-height:48px; padding:0 34px; border-radius:24px; text-decoration:none; mso-hide:all;">Seguí el estado de tu pedido &rarr;</a>
+      <!--<![endif]-->
+    </td>
+  </tr>
+  {% endif %}
+
+  <!-- AYUDA -->
+  <tr>
+    <td class="pad" style="background-color:#ffffff; border-top:1px solid #ececec; padding:24px 40px 30px; border-radius:0 0 14px 14px; font-family:'Manrope', Arial, Helvetica, sans-serif; font-size:14px; line-height:1.6; color:#4f5a66;">
+      <div style="font-family:'Poppins', Arial, Helvetica, sans-serif; font-size:16px; font-weight:700; color:#0d161f; margin-bottom:6px;">¿Tenés alguna duda?</div>
+      Escribinos con tu número de pedido y te respondemos:
+      <br /><a href="https://wa.me/5493402485423?text=Hola%21%20Tengo%20una%20consulta%20sobre%20mi%20pedido%20%23{{ order.id }}" target="_blank" style="color:#0d161f; font-weight:700; text-decoration:underline;">WhatsApp +54 3402 48-5423</a>
+      &nbsp;&middot;&nbsp; <a href="mailto:cenziadecants@gmail.com?subject=Pedido%20%23{{ order.id }}" style="color:#0d161f; font-weight:700; text-decoration:underline;">cenziadecants@gmail.com</a>
+      <br /><span style="font-size:13px; color:#7a8694;">Si algo llega mal (poco contenido o un producto distinto al que pediste), mandanos fotos con tu número de pedido y lo resolvemos.</span>
+      <p style="margin:18px 0 0;">Saludos,<br /><strong style="color:#0d161f;">{{ store_name }}</strong></p>
+    </td>
+  </tr>
+
+  <!-- PIE -->
+  <tr>
+    <td align="center" style="padding:20px 20px 8px; font-family:'Manrope', Arial, Helvetica, sans-serif; font-size:12px; line-height:1.6; color:#9aa3ad;">
+      <a href="https://www.cenziadecants.com" target="_blank" style="color:#7a8694; text-decoration:none; font-weight:700;">cenziadecants.com</a>
+      &nbsp;&middot;&nbsp; <a href="https://instagram.com/cenziadecants" target="_blank" style="color:#7a8694; text-decoration:none; font-weight:700;">@cenziadecants</a>
+      <br />Arroyo Seco, Santa Fe · Envíos a todo el país
+      <br /><br />Si no hiciste esta compra o estabas probando nuestro sitio, por favor ignorá este email.
+    </td>
+  </tr>
+
+</table>
+<!--[if (gte mso 9)|(IE)]></td></tr></table><![endif]-->
+
+</td></tr>
+</table>
+</body>
+</html>

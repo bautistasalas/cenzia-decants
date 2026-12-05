@@ -1,0 +1,56 @@
+{
+  "_nota": "Pedidos de ejemplo (datos inventados) para probar la plantilla con un motor Twig. Las claves son las mismas que usa la plantilla original de Tienda Nube.",
+  "decants-tarjeta": {
+    "store_name": "Cenzia Decants",
+    "order": {
+      "id": 2853,
+      "items": [
+        {"name": "MYSLF EDP - YvesSaintLaurent", "variationName": "5ML PREMIUM BLACK", "quantity": 1, "priceFormat": "$33.000", "is_kit": false, "is_gift": false},
+        {"name": "Arabians Tonka - Montale", "variationName": "5ML PREMIUM BLACK", "quantity": 1, "priceFormat": "$34.000", "is_kit": false, "is_gift": false},
+        {"name": "The Most Wanted Intense - Azzaro", "variationName": "5ML PREMIUM BLACK", "quantity": 1, "priceFormat": "$30.000", "is_kit": false, "is_gift": false},
+        {"name": "Le Male Elixir - JPG", "variationName": "5ML PREMIUM BLACK", "quantity": 1, "priceFormat": "$29.000", "is_kit": false, "is_gift": false}
+      ],
+      "promotional_discount": {"promotions_applied": [{"discount_script_type": "4x3", "total_discount_amount_short": "$29.000", "scope_value_name": null, "is_cart_discount": false, "coupon_activated": false}]},
+      "shipping_pickup_type": "ship", "show_shipping_price": true, "shipping": 9864.42, "shippingFormat": "$9.864,42",
+      "discountCoupon": 0, "discountGateway": 0, "paymentMethod": "Pago Nube", "totalFormat": "$106.864,42",
+      "shipping_address": "Calle Falsa 123", "shipping_floor": "", "shipping_locality": "Centro", "shipping_city": "Rosario",
+      "shipping_zipcode": "2000", "shipping_country": "Argentina", "shipping_province": "Santa Fe",
+      "shipping_option": "Envío Nube - Correo Argentino Clásico a domicilio",
+      "statusPageUrl": "https://www.cenziadecants.com/"
+    }
+  },
+  "prive-transferencia": {
+    "store_name": "Cenzia Decants",
+    "order": {
+      "id": 2854,
+      "items": [
+        {"name": "Combo Black - Cenzia Privé", "variationName": "", "quantity": 1, "priceFormat": "$124.900", "is_kit": false, "is_gift": false},
+        {"name": "Born In Roma Intense de Valentino - Inspiración Cenzia Privé", "variationName": "", "quantity": 1, "priceFormat": "$35.000", "is_kit": false, "is_gift": false}
+      ],
+      "promotional_discount": {"promotions_applied": []},
+      "shipping_pickup_type": "ship", "show_shipping_price": true, "shipping": 0, "shippingFormat": "$0",
+      "discountCoupon": 0, "discountGateway": 15990, "discountGatewayFormat": "-$15.990", "paymentMethod": "Transferencia o depósito bancario", "totalFormat": "$143.910",
+      "shipping_address": "Av. Siempreviva 742", "shipping_floor": "3B", "shipping_locality": "", "shipping_city": "Córdoba",
+      "shipping_zipcode": "5000", "shipping_country": "Argentina", "shipping_province": "Córdoba",
+      "shipping_option": "Envío Nube - Andreani a domicilio",
+      "statusPageUrl": "https://www.cenziadecants.com/"
+    }
+  },
+  "mixto-retiro": {
+    "store_name": "Cenzia Decants",
+    "order": {
+      "id": 2855,
+      "items": [
+        {"name": "Erba Pura de Xerjoff - Inspiración Cenzia Privé", "variationName": "", "quantity": 1, "priceFormat": "$35.000", "is_kit": false, "is_gift": false},
+        {"name": "Sauvage EDP - Dior (10ML)", "variationName": "10ML", "quantity": 2, "priceFormat": "$57.000", "is_kit": false, "is_gift": false},
+        {"name": "Decant sorpresa", "variationName": "", "quantity": 1, "priceFormat": "$0", "is_kit": false, "is_gift": true}
+      ],
+      "promotional_discount": {"promotions_applied": [{"discount_script_type": "%off", "percentage_off": 10, "total_discount_amount_short": "$14.900", "scope_value_name": "Decants Originales", "is_cart_discount": false, "coupon_activated": false}]},
+      "shipping_pickup_type": "pickup", "show_shipping_price": true, "shipping": 0, "shippingFormat": "$0",
+      "discountCoupon": 5000, "coupon": "BIENVENIDA", "discountCouponFormat": "-$5.000", "discountGateway": 0, "paymentMethod": "Mercado Pago", "totalFormat": "$129.100",
+      "shipping_extra": {"store_branch": {"name": "Retiro en Arroyo Seco", "extra": "Coordinamos por WhatsApp"}},
+      "shipping_option": "Retiro en persona",
+      "statusPageUrl": "https://www.cenziadecants.com/"
+    }
+  }
+}

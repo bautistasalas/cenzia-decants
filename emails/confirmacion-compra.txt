@@ -1,0 +1,99 @@
+{#- Versión en texto plano del mail de confirmación de compra (Tienda Nube la manda a quien no ve HTML). Mismo contenido que confirmacion-compra.html. Ojo al editar: Twig borra el salto de línea que sigue a cada {% ... %}, por eso hay renglones en blanco de más. -#}
+{%- set hay_prive = false -%}
+{%- set hay_decant = false -%}
+{%- set hay_black = false -%}
+{%- for item in order.items -%}
+{%- set nombre = item.name ? item.name : '' -%}
+{%- set variante = item.variationName ? item.variationName : '' -%}
+{%- if 'Cenzia Priv' in nombre -%}
+{%- set hay_prive = true -%}
+{%- elseif '5ML' in variante or '10ML' in variante or '(5ML' in nombre or '(10ML' in nombre -%}
+{%- set hay_decant = true -%}
+{%- if 'PREMIUM' in variante or 'PREMIUM' in nombre -%}{%- set hay_black = true -%}{%- endif -%}
+{%- endif -%}
+{%- endfor -%}
+{%- set es_transferencia = order.paymentMethod and ('ransferencia' in order.paymentMethod or 'epósito' in order.paymentMethod) -%}
+¡Gracias por tu compra!
+Pedido #{{ order.id }}
+
+Recibimos tu pedido. Apenas se confirme el pago lo preparamos, y te vamos a avisar por email en cada paso hasta que lo tengas en tus manos.
+
+QUÉ SIGUE
+
+1. Pedido recibido. Este email es tu comprobante: guardalo por cualquier consulta.
+2. Confirmación del pago. {% if es_transferencia %}Elegiste {{ order.paymentMethod }}: el pedido se confirma cuando se acredita la transferencia, y eso puede demorar hasta 72 hs hábiles.{% else %}Con tarjeta suele confirmarse al instante. Con otros medios de pago puede demorar hasta 72 hs hábiles.{% endif %} Te avisamos por email apenas se confirme.
+3. Preparamos tu pedido.{% if hay_prive %} Las Esencias Privé las despachamos en 1 a 2 días hábiles desde que se acredita el pago; después el correo demora entre 3 y 5 días hábiles.{% endif %}{% if hay_decant %} Los decants tienen una entrega estimada de 3 a 6 días hábiles, según tu zona.{% endif %}{% if not hay_prive and not hay_decant %} Lo preparamos y lo despachamos lo antes posible desde que se acredita el pago.{% endif %}
+
+{% if order.shipping_pickup_type == 'pickup' %}4. Listo para retirar. Te mandamos un email cuando puedas pasar a buscarlo.{% else %}4. En camino, con seguimiento. Cuando lo despachemos te llega otro email con el número de seguimiento, para que sigas el envío en la web del correo.{% endif %}
+
+
+TU PEDIDO
+{% for item in order.items %}
+- {{ item.name }}{% if item.is_gift %} (Regalo){% endif %}{% if item.variationName and item.variationName not in item.name %} - {{ item.variationName }}{% endif %} x {{ item.quantity }}: {{ item.priceFormat }} c/u
+{% if item.is_kit %}{% for component in item.components %}
+    · {{ component.name }} {{ component.variationName }} x {{ component.total_quantity }}
+{% endfor %}{% endif %}
+{% endfor %}
+{% for promotion in order.promotional_discount.promotions_applied %}
+{% if promotion.discount_script_type == "NAtX%off" %}{{ promotion.selected_threshold.discount_decimal_percentage * 100 }}% OFF{% if promotion.scope_value_name %} en {{ promotion.scope_value_name }}{% endif %} comprando {{ promotion.selected_threshold.quantity }} o más{% elseif promotion.discount_script_type in ["2x1", "3x2", "4x3"] %}Promo {{ promotion.discount_script_type }}{% elseif promotion.discount_script_type == "%off" %}Descuento {{ promotion.percentage_off }}% OFF{% if promotion.scope_value_name and not promotion.is_cart_discount %} en {{ promotion.scope_value_name }}{% endif %}{% elseif promotion.coupon_activated %}Descuento del cupón{% else %}Descuento{% if promotion.scope_value_name and not promotion.is_cart_discount %} en {{ promotion.scope_value_name }}{% endif %}{% endif %}: -{{ promotion.total_discount_amount_short }}
+{% endfor %}
+{% if order.discountCoupon > 0 %}
+Cupón {{ order.coupon }}: {{ order.discountCouponFormat }}
+{% endif %}
+{% if order.discountGateway > 0 %}
+Descuento por {{ order.paymentMethod }}: {{ order.discountGatewayFormat }}
+{% endif %}
+{% if order.shipping_pickup_type != 'non-shippable' %}
+{% if order.shipping_pickup_type == 'ship' %}Envío{% else %}Entrega{% endif %}: {% if order.show_shipping_price %}{% if order.shipping == 0 %}Gratis{% else %}{{ order.shippingFormat }}{% endif %}{% else %}A convenir{% endif %}
+
+{% endif %}
+TOTAL: {{ order.totalFormat }}
+{% if order.paymentMethod %}
+Medio de pago: {{ order.paymentMethod }}
+{% endif %}
+{% if hay_prive or hay_decant %}
+
+QUÉ TE VA A LLEGAR
+{% if hay_decant %}
+Decants originales: es el perfume original de la marca, fraccionado en frascos de 5 o 10 ml con atomizador, listos para usar y para llevar.{% if hay_black %} Los Premium Black van en nuestro frasco negro de mejor terminación: el de 5 ml rinde unas 120 atomizaciones y el de 10 ml unas 240.{% endif %}
+
+{% endif %}
+{% if hay_prive %}
+Cenzia Privé: cada Esencia Privé viene en su frasco de 60 ml y dura entre 8 y 10 horas en piel. Si elegiste un combo, te llegan todas las fragancias del combo, cada una en su frasco. (Son inspiraciones de nuestra línea propia: no son los perfumes originales ni productos oficiales de las marcas.)
+{% endif %}
+Para que tu perfume dure más, guardalo en un lugar fresco, lejos del sol y del calor.
+{% endif %}
+{% if order.shipping_pickup_type == 'ship' %}
+
+LO ENVIAMOS A
+{{ order.shipping_address }}{% if order.shipping_floor %}, piso {{ order.shipping_floor }}{% endif %}
+
+{% if order.shipping_locality %}{{ order.shipping_locality }}, {% endif %}{{ order.shipping_city }} ({{ order.shipping_zipcode }})
+{{ order.shipping_province }}, {{ order.shipping_country }}
+{% if order.shipping_option %}
+Envío elegido: {{ order.shipping_option }}
+{% endif %}
+Si algún dato está mal, escribinos cuanto antes para corregirlo antes del despacho.
+{% elseif order.shipping_pickup_type == 'pickup' and order.shipping_extra.store_branch %}
+
+LO RETIRÁS EN
+{{ order.shipping_extra.store_branch.name }} / {{ order.shipping_extra.store_branch.extra }}
+{% elseif order.shipping_option %}
+
+ENTREGA
+{{ order.shipping_option }}
+{% endif %}
+{% if order.statusPageUrl %}
+
+Seguí el estado de tu pedido: {{ order.statusPageUrl }}
+{% endif %}
+
+¿TENÉS ALGUNA DUDA?
+Escribinos con tu número de pedido: WhatsApp +54 3402 48-5423 (https://wa.me/5493402485423) o cenziadecants@gmail.com
+Si algo llega mal (poco contenido o un producto distinto al que pediste), mandanos fotos con tu número de pedido y lo resolvemos.
+
+Saludos,
+{{ store_name }}
+
+cenziadecants.com · @cenziadecants · Arroyo Seco, Santa Fe
+Si no hiciste esta compra o estabas probando nuestro sitio, por favor ignorá este email.
