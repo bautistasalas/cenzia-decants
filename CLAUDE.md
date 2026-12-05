@@ -195,6 +195,27 @@ vía API con el scope actual del token — falta `write_scripts`).
   iniciativa propia. Dos de esas reseñas mencionan la demora "por la
   preventa"; al sacar el cartel no se tocaron.
 
+## Stock y reposición de Cenzia Privé
+
+- Lo que Bautista encargó de las Esencias Privé está en
+  `scripts/data/pedido_laboratorio.py`: la lista que pasó el 2026-12-05
+  ("todos estos son los que yo pedí"), 667 frascos de 21 fragancias. No
+  incluye Donna Born In Roma Intense ni Club de Nuit Intense Man. Si encarga
+  otra tanda, se suma ahí como una tanda nueva.
+- `python3 scripts/ventas-prive.py` compara lo encargado con lo vendido
+  (pedidos pagados desde el 2026-11-04, combos abiertos en sus fragancias, con
+  la composición vieja de Caballero e Intenso para los pedidos de antes del
+  16/11) y sugiere cuánto pedir para un mes, en dos ritmos.
+- Al 2026-12-05: 539 frascos vendidos. Preventa (4 al 19/11) 167; del 20 al
+  24/11, 9; Black Friday y extensión (25/11 al 4/12) 363. Las 6 fragancias del
+  Combo Black (Arabians Tonka, Born In Roma Intense, Stronger With You
+  Intensely, Erba Pura, Le Male Elixir y Ombré Leather) son el 86% de lo
+  vendido. Faltaban 56 frascos para empaquetar pedidos ya pagados (Ombré
+  Leather 20, Erba Pura 19, Born In Roma Intense 7, Arabians Tonka 5, Le Male
+  Elixir 5). Las femeninas casi no se venden (24 de 81 encargadas).
+- Ombré Leather figura con 32 despachados y 30 encargados: tenía alguno más
+  de otro lado (a confirmar con Bautista).
+
 ## Placas de galería (una por perfume)
 
 - Carpeta `placas/`: `placas.json` (textos por perfume), `card.html` (diseño,
