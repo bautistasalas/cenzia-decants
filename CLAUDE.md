@@ -420,6 +420,14 @@ vía API con el scope actual del token — falta `write_scripts`).
   `out/`.
 - El logo del encabezado es la URL del logo del tema: si cambia el logo, hay
   que cambiarla.
+- `emails/perfit/` (2026-12-08): dos avisos de demora con el mismo diseño, para
+  mandar por Perfit el martes 8 a las 10. A los pedidos pagados sin
+  empaquetar: proveedor atrasado + dos feriados, despacho "del viernes 11 al
+  martes 15". A los empaquetados sin despachar: "mañana, miércoles 9". Los arma
+  `build.py`. La API pública de Perfit no crea ni programa campañas (solo
+  listas y contactos): las listas salen de la API de la tienda (pedidos
+  `status=open`, `payment_status=paid`, `shipping_status` `unpacked` o
+  `unshipped`, email y primer nombre) y no se versionan.
 
 ## Lista de precios de perfumes enteros (propuesta, sin cargar)
 
