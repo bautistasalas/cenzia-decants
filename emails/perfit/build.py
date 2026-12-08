@@ -16,14 +16,14 @@ WA = 'https://wa.me/5493402485423?text=Hola%21%20Tengo%20una%20consulta%20sobre%
 MAILS = {
     'demora-por-empaquetar': dict(
         titulo='Tu pedido viene demorado',
-        preheader='Te pedimos disculpas: el viernes 11 y el lunes 14 despachamos todos los pedidos pendientes.',
+        preheader='Te pedimos disculpas: el viernes 11 y el martes 15 despachamos todos los pedidos pendientes.',
         etiqueta='AVISO SOBRE TU PEDIDO',
         h1='Perdón por la demora',
         antes=['Te escribimos para pedirte disculpas: tu pedido está tardando más de lo que esperábamos.',
                'Teníamos un pedido pendiente con nuestro proveedor que se atrasó la semana pasada, y con los dos '
                'feriados de esta semana la demora se hizo más larga.'],
         caja_arriba='Ya lo estamos resolviendo. Despachamos todos los pedidos pendientes',
-        caja_fecha='Viernes 11 y lunes 14',
+        caja_fecha='Viernes 11 y martes 15',
         caja_abajo='de diciembre, el tuyo incluido',
         despues=['Cuando salga, te llega un email con el número de seguimiento para que lo sigas en la web del correo.',
                  'Gracias por la paciencia y por confiar en nosotros.'],
