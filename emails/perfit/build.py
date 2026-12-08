@@ -4,7 +4,7 @@ confirmación de compra (../confirmacion-compra.html): encabezado navy con el lo
 
     python3 build.py   -> demora-por-empaquetar.html y demora-empaquetados.html
 
-Se mandan el miércoles 9 de diciembre a las 10: por eso el de los empaquetados dice "hoy".
+Se mandan el martes 8 de diciembre: por eso el de los empaquetados dice "mañana, miércoles 9".
 No usan variables de Perfit (el saludo es "Hola," para todos)."""
 import os
 
@@ -29,15 +29,15 @@ MAILS = {
                  'Gracias por la paciencia y por confiar en nosotros.'],
     ),
     'demora-empaquetados': dict(
-        titulo='Tu pedido sale hoy',
-        preheader='Perdón por la demora: tu pedido ya está empaquetado y hoy lo despachamos.',
+        titulo='Tu pedido sale mañana',
+        preheader='Perdón por la demora: tu pedido ya está empaquetado y mañana miércoles lo despachamos.',
         etiqueta='AVISO SOBRE TU PEDIDO',
-        h1='Tu pedido sale hoy',
+        h1='Tu pedido sale mañana',
         antes=['Te pedimos disculpas por la demora con tu pedido: con los feriados de esta semana se nos atrasaron '
                'los envíos.',
                'La buena noticia es que ya está empaquetado y listo para salir.'],
         caja_arriba='Lo despachamos',
-        caja_fecha='Hoy, miércoles 9',
+        caja_fecha='Mañana, miércoles 9',
         caja_abajo='de diciembre',
         despues=['Cuando salga, te llega un email con el número de seguimiento para que lo sigas en la web del correo.',
                  'Gracias por la paciencia y por elegirnos.'],
