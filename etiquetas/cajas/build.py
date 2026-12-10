@@ -39,6 +39,11 @@ ETIQUETAS = [
         (11, [("Born In Roma Intense", "Valentino")]),
         (12, [("Born In Roma Intense", "Valentino")]),
     ],
+    [
+        (13, [("Born In Roma Intense", "Valentino")]),
+        (14, [("Erba Pura", "Xerjoff")]),
+        (15, [("Erba Pura", "Xerjoff")]),
+    ],
 ]
 
 CUT = ('<div class="cut"><svg viewBox="0 0 24 24"><circle cx="6.5" cy="6.5" r="3.2" fill="none" stroke="#000" stroke-width="2.2"/>'
