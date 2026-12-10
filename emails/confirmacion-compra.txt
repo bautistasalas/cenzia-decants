@@ -24,7 +24,7 @@ QUÉ SIGUE
 
 1. Pedido recibido. Este email es tu comprobante: guardalo por cualquier consulta.
 2. Confirmación del pago.
-   - Con tarjeta, Mercado Pago o Pago Nube: se confirma en el momento de la compra. No tenés que hacer nada más.
+   - Con tarjeta o Pago Nube: se confirma en el momento de la compra. No tenés que hacer nada más.
    - Con transferencia: la confirmamos apenas se acredita, en general en pocas horas, y te avisamos por email.
 {% if order.shipping_pickup_type == 'pickup' -%}
 3. Preparamos tu pedido. Lo preparamos en 1 a 2 días hábiles desde que se confirma el pago.

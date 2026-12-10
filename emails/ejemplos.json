@@ -47,7 +47,7 @@
       ],
       "promotional_discount": {"promotions_applied": [{"discount_script_type": "%off", "percentage_off": 10, "total_discount_amount_short": "$14.900", "scope_value_name": "Decants Originales", "is_cart_discount": false, "coupon_activated": false}]},
       "shipping_pickup_type": "pickup", "show_shipping_price": true, "shipping": 0, "shippingFormat": "$0",
-      "discountCoupon": 5000, "coupon": "BIENVENIDA", "discountCouponFormat": "-$5.000", "discountGateway": 0, "paymentMethod": "Mercado Pago", "totalFormat": "$129.100",
+      "discountCoupon": 5000, "coupon": "BIENVENIDA", "discountCouponFormat": "-$5.000", "discountGateway": 0, "paymentMethod": "Pago Nube", "totalFormat": "$129.100",
       "shipping_extra": {"store_branch": {"name": "Retiro en Arroyo Seco", "extra": "Coordinamos por WhatsApp"}},
       "shipping_option": "Retiro en persona",
       "statusPageUrl": "https://www.cenziadecants.com/"

@@ -164,6 +164,13 @@ vía API con el scope actual del token — falta `write_scripts`).
   Así se ve si lo que hay en la tienda es otra versión (pasó: el parche del
   menú estaba en el repo y nunca estuvo en vivo) y, después de que él pegue,
   si quedó aplicado.
+- **Medios de pago (2026-12-10):** Bautista dejó de cobrar con Mercado Pago y
+  volvió a Pago Nube. El cuadro "Medios de pago" de las fichas (logos de
+  Visa, Mastercard, Amex, Mercado Pago, transferencia, Naranja X, Pago Nube y
+  Cabal, más "3 y 6 cuotas sin interés") lo pone la app Wigy en el lugar del
+  Nube SDK `after_product_detail_shipping_options`: no está en el HTML ni en
+  las descripciones, y se cambia desde la configuración de la app. Los costos
+  de `precios/lista_enteros.py` son los de Mercado Pago y ya no corresponden.
 - **Carteles de pago de la ficha (2026-11-29):** Bautista puso un widget de
   medios de pago con los logos (lo inyecta una app, no está en el HTML ni en
   las descripciones) y pidió sacar los dos carteles que hacía el CSS:
@@ -392,8 +399,9 @@ vía API con el scope actual del token — falta `write_scripts`).
   2026-12-05: "uno general para los dos"): el mismo texto para decants y
   Cenzia Privé y para cualquier medio de pago. Despacho en 1 a 2 días hábiles
   desde que se confirma el pago, más 3 a 5 del correo. El pago va en dos
-  renglones: con tarjeta, Mercado Pago o Pago Nube se confirma en el momento
-  de la compra; con transferencia, "en general en pocas horas". El texto de
+  renglones: con tarjeta o Pago Nube se confirma en el momento de la compra
+  (decía "tarjeta, Mercado Pago o Pago Nube" hasta el 2026-12-10, cuando
+  Bautista dejó de cobrar con Mercado Pago); con transferencia, "en general en pocas horas". El texto de
   Tienda Nube decía "hasta 72 hs hábiles" y Bautista lo pidió sacar: el
   cliente que ya pagó con tarjeta no tiene que leer que el pago está
   pendiente. Lo respaldan los pedidos del 1/11 al 5/12: las 153 compras
