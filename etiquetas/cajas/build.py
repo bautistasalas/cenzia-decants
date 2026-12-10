@@ -24,6 +24,11 @@ ETIQUETAS = [
              ("Scandal Pour Homme", "Jean Paul Gaultier")]),
         (3, [("Aventus", "Creed"), ("Armani Code", "Giorgio Armani"), ("Man In Black", "Bvlgari")]),
     ],
+    [
+        (4, [("Man In Black", "Bvlgari"), ("Eros", "Versace"), ("Liquid Brun", "French Avenue"), ("Mandarin Sky", "Armaf")]),
+        (5, [("Arabians Tonka", "Montale")]),
+        (6, [("Arabians Tonka", "Montale")]),
+    ],
 ]
 
 CUT = ('<div class="cut"><svg viewBox="0 0 24 24"><circle cx="6.5" cy="6.5" r="3.2" fill="none" stroke="#000" stroke-width="2.2"/>'
@@ -91,7 +96,7 @@ li .m{{font-weight:500;font-size:8.5pt;line-height:1}}
 .filas-4 li{{height:8.2mm;padding-top:2.4mm}} .filas-4 li .n{{font-size:12.5pt}}
 .filas-3 li{{height:10.6mm;padding-top:3.3mm}} .filas-3 li .n{{font-size:13.5pt}}
 .filas-2 li{{height:14mm;padding-top:4.6mm}} .filas-2 li .n{{font-size:14pt}}
-.filas-1 li{{height:14mm;padding-top:4.6mm}} .filas-1 li .n{{font-size:14pt}}
+.filas-1 li{{height:30mm;padding-top:11mm}} .filas-1 li .n{{font-size:21pt}} .filas-1 li .m{{font-size:11pt}}
 </style>
 </head>
 <body>
