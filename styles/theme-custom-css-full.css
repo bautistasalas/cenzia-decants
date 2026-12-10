@@ -751,3 +751,12 @@ input.btn-add-to-cart.btn.btn-primary.btn-big {
 [data-store="product-price-380863745"] .js-offer-label::after {
 	content: "Ahorrás $60.100";
 }
+
+/* ============================================================
+   MEDIOS DE PAGO (Wigy): sin el logo de Mercado Pago
+   Desde el 2026-12-10 la tienda cobra solo con Pago Nube y transferencia.
+   El cuadro lo pone la app Wigy; lo correcto es sacar el logo desde la app,
+   esto lo esconde mientras tanto.
+   ============================================================ */
+/* Wigy le pone a sus imágenes "display:block !important" con el id del lugar; el id repetido le gana. */
+#nube-sdk-slot-after_product_detail_shipping_options#nube-sdk-slot-after_product_detail_shipping_options#nube-sdk-slot-after_product_detail_shipping_options .nube-box:has(> img[alt="Mercado Pago"]) { display: none !important; }
