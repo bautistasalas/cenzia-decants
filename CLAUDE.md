@@ -173,6 +173,14 @@ vía API con el scope actual del token — falta `write_scripts`).
   de `precios/lista_enteros.py` son los de Mercado Pago y ya no corresponden.
   Cuotas sin interés con Pago Nube (Bautista, 2026-12-10): 3 cuotas sin
   mínimo y 6 cuotas desde $160.000 de compra.
+  **Pendiente (lo hace Bautista desde su casa, pedido del 2026-12-10):** la
+  barra de arriba de la tienda pasa a decir "3 cuotas sin interés · 6 desde
+  $160.000"; en Wigy, sacar el logo de Mercado Pago y cambiar el "3 y 6
+  cuotas sin interés" por lo mismo. Cuando pregunte, recordárselo.
+  El 2026-12-10 le pidió a Tienda Nube por WhatsApp que bajen las tasas de
+  Pago Nube, usando como referencia la propuesta de Mercado Pago por
+  exclusividad (procesamiento 5,00% a 0 días; cuotas: 2 x 2,00%, 3 x 3,50%,
+  6 x 7,20%, 9 x 10,60%, 12 x 13,70%; sin IVA, por 3 meses).
 - **Carteles de pago de la ficha (2026-11-29):** Bautista puso un widget de
   medios de pago con los logos (lo inyecta una app, no está en el HTML ni en
   las descripciones) y pidió sacar los dos carteles que hacía el CSS:
