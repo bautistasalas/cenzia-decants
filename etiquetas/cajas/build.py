@@ -55,6 +55,11 @@ ETIQUETAS = [
         (21, [("Mandarin Sky", "Armaf"), ("212 VIP Black", "Carolina Herrera"), ("9PM Night Out", "Afnan"), ("Asad Elixir", "Lattafa"),
               ("Erba Pura", "Xerjoff")]),
     ],
+    [
+        (22, [("Club de Nuit Intense Man", "Armaf"), ("Baccarat Rouge 540", "Maison Francis Kurkdjian")]),
+        (23, [("Club de Nuit Intense Man", "Armaf"), ("Naxos", "Xerjoff"), ("Aventus", "Creed")]),
+        (24, [("Le Male Elixir", "Jean Paul Gaultier")]),
+    ],
 ]
 
 CUT = ('<div class="cut"><svg viewBox="0 0 24 24"><circle cx="6.5" cy="6.5" r="3.2" fill="none" stroke="#000" stroke-width="2.2"/>'
