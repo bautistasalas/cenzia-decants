@@ -536,9 +536,9 @@ resolver luz/sombra/realismo final.
   etiqueta), `gracias-compra/` (el mismo diseño con mensaje general, para
   cualquier compra) y `logos/` (hoja de 4 logos para recortar).
 - Los dos stickers de gracias imprimen el cupón `5OFFVIRTUAL` (5% en la
-  próxima compra). Al 2026-11-22 ese cupón no existe en la tienda
-  (`GET /coupons?q=5OFFVIRTUAL` vuelve vacío): hay que crearlo antes de
-  repartirlos. No crearlo sin que Bautista diga las condiciones.
+  próxima compra). Al 2026-11-22 no existía; al 2026-12-10 ya está creado
+  (lo creó Bautista): 5%, sin vencimiento, sin mínimo, sin límite por
+  cliente, se combina con otros descuentos y no incluye el envío. Usado 1 vez.
 
 ## Integraciones técnicas
 
