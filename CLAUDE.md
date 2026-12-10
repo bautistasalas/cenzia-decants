@@ -171,6 +171,8 @@ vía API con el scope actual del token — falta `write_scripts`).
   Nube SDK `after_product_detail_shipping_options`: no está en el HTML ni en
   las descripciones, y se cambia desde la configuración de la app. Los costos
   de `precios/lista_enteros.py` son los de Mercado Pago y ya no corresponden.
+  Cuotas sin interés con Pago Nube (Bautista, 2026-12-10): 3 cuotas sin
+  mínimo y 6 cuotas desde $160.000 de compra.
 - **Carteles de pago de la ficha (2026-11-29):** Bautista puso un widget de
   medios de pago con los logos (lo inyecta una app, no está en el HTML ni en
   las descripciones) y pidió sacar los dos carteles que hacía el CSS:
