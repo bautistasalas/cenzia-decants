@@ -49,6 +49,12 @@ ETIQUETAS = [
         (17, [("The Most Wanted Intense", "Azzaro"), ("Stronger With You Intensely", "Emporio Armani")]),
         (18, [("Stronger With You Intensely", "Emporio Armani"), ("Born In Roma Intense", "Valentino")]),
     ],
+    [
+        (19, [("Stronger With You Intensely", "Emporio Armani")]),
+        (20, [("Fame", "Rabanne"), ("212 VIP Rosé", "Carolina Herrera"), ("L'Interdit", "Givenchy"), ("Libre", "Yves Saint Laurent")]),
+        (21, [("Mandarin Sky", "Armaf"), ("212 VIP Black", "Carolina Herrera"), ("9PM Night Out", "Afnan"), ("Asad Elixir", "Lattafa"),
+              ("Erba Pura", "Xerjoff")]),
+    ],
 ]
 
 CUT = ('<div class="cut"><svg viewBox="0 0 24 24"><circle cx="6.5" cy="6.5" r="3.2" fill="none" stroke="#000" stroke-width="2.2"/>'
