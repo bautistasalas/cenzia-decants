@@ -44,6 +44,10 @@ ETIQUETAS = [
         (14, [("Erba Pura", "Xerjoff")]),
         (15, [("Erba Pura", "Xerjoff")]),
     ],
+    [
+        (16, [("Stronger With You Intensely", "Emporio Armani")]),
+        (17, [("The Most Wanted Intense", "Azzaro"), ("Stronger With You Intensely", "Emporio Armani")]),
+    ],
 ]
 
 CUT = ('<div class="cut"><svg viewBox="0 0 24 24"><circle cx="6.5" cy="6.5" r="3.2" fill="none" stroke="#000" stroke-width="2.2"/>'
@@ -53,7 +57,7 @@ CUT = ('<div class="cut"><svg viewBox="0 0 24 24"><circle cx="6.5" cy="6.5" r="3
 
 def caja(num, perfumes, clase):
     filas = "\n".join(
-        f'    <li><span class="n">{html.escape(p)}</span><span class="m">{html.escape(m)}</span></li>' for p, m in perfumes)
+        f'    <li{" class=\"largo\"" if len(p) >= 22 else ""}><span class="n">{html.escape(p)}</span><span class="m">{html.escape(m)}</span></li>' for p, m in perfumes)
     return f"""<div class="st {clase} filas-{len(perfumes)}">
   <div class="head">
     <div class="brand"><img src="../assets/isotipo-negro.png" alt=""><div class="w">CENZIA<small>PRIVÉ · STOCK</small></div></div>
@@ -110,8 +114,9 @@ li .m{{font-weight:500;font-size:8.5pt;line-height:1}}
 .filas-5 li{{height:6.2mm;padding-top:1.5mm}} .filas-5 li .n{{font-size:11.5pt}}
 .filas-4 li{{height:8.2mm;padding-top:2.4mm}} .filas-4 li .n{{font-size:12.5pt}}
 .filas-3 li{{height:10.6mm;padding-top:3.3mm}} .filas-3 li .n{{font-size:13.5pt}}
-.filas-2 li{{height:14mm;padding-top:4.6mm}} .filas-2 li .n{{font-size:14pt}}
+.filas-2 li{{display:block;height:16mm;padding-top:3mm}} .filas-2 li .n{{display:block;font-size:14pt}} .filas-2 li .m{{display:block;margin-top:1.6mm}}
 .filas-1 li{{display:block;height:30mm;padding-top:7.5mm;text-align:center}} .filas-1 li .n{{display:block;font-size:21pt}} .filas-1 li .m{{display:block;font-size:11pt;margin-top:2.2mm}}
+.filas-1 li.largo .n{{font-size:16pt}}
 </style>
 </head>
 <body>
