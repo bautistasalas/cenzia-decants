@@ -47,6 +47,7 @@ ETIQUETAS = [
     [
         (16, [("Stronger With You Intensely", "Emporio Armani")]),
         (17, [("The Most Wanted Intense", "Azzaro"), ("Stronger With You Intensely", "Emporio Armani")]),
+        (18, [("Stronger With You Intensely", "Emporio Armani"), ("Born In Roma Intense", "Valentino")]),
     ],
 ]
 
