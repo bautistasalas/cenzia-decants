@@ -180,7 +180,16 @@ vía API con el scope actual del token — falta `write_scripts`).
   El 2026-12-10 le pidió a Tienda Nube por WhatsApp que bajen las tasas de
   Pago Nube, usando como referencia la propuesta de Mercado Pago por
   exclusividad (procesamiento 5,00% a 0 días; cuotas: 2 x 2,00%, 3 x 3,50%,
-  6 x 7,20%, 9 x 10,60%, 12 x 13,70%; sin IVA, por 3 meses).
+  6 x 7,20%, 9 x 10,60%, 12 x 13,70%; sin IVA, por 3 meses). Esa propuesta
+  era de otra persona: con su propia cuenta de Mercado Pago pagaba 4,07% +
+  7,50% en 3 cuotas, más que con Pago Nube. Oferta final de Tienda Nube (mismo
+  día): 3 cuotas de 6,20% a 6,00%, el resto igual (2 x 4,40%, 6 x 10,30%,
+  9 x 15,30%, 12 x 19,50%); no bonifican el plan ni dan tasas de Escala sin
+  cambiar de plan. Plan actual: Impulso. Escala cuesta $250.000 por mes y baja
+  0,30 puntos el procesamiento (0,20 a 30 días): no conviene por debajo de
+  unos $70-80 millones por mes. Del 20/11 al 10/12, 3 cuotas fue la forma de
+  pago más usada desde el mínimo de $160.000 para 6 cuotas (33% de lo
+  cobrado); 2 cuotas, 2%.
 - **Carteles de pago de la ficha (2026-11-29):** Bautista puso un widget de
   medios de pago con los logos (lo inyecta una app, no está en el HTML ni en
   las descripciones) y pidió sacar los dos carteles que hacía el CSS:
