@@ -535,6 +535,10 @@ resolver luz/sombra/realismo final.
 - Piezas hechas: `gracias-preventa/` (eligió el estilo A, dos stickers por
   etiqueta), `gracias-compra/` (el mismo diseño con mensaje general, para
   cualquier compra) y `logos/` (hoja de 4 logos para recortar).
+- `cajas/` (2026-12-10): etiquetas para las cajas de stock de Cenzia Privé
+  del depósito. Cada etiqueta de 10 x 15 se parte al medio: una mitad por caja,
+  con "CAJA n" y la lista de perfumes con su marca. Las cajas se cargan en
+  `ETIQUETAS` de `cajas/build.py` (dos por etiqueta); salen `etiqueta-{n}.html`.
 - Los dos stickers de gracias imprimen el cupón `5OFFVIRTUAL` (5% en la
   próxima compra). Al 2026-11-22 no existía; al 2026-12-10 ya está creado
   (lo creó Bautista): 5%, sin vencimiento, sin mínimo, sin límite por
