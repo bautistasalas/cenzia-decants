@@ -29,6 +29,11 @@ ETIQUETAS = [
         (5, [("Arabians Tonka", "Montale")]),
         (6, [("Arabians Tonka", "Montale")]),
     ],
+    [
+        (7, [("Arabians Tonka", "Montale")]),
+        (8, [("Arabians Tonka", "Montale"), ("Power Of You", "Emporio Armani"), ("Donna Born In Roma Intense", "Valentino")]),
+        (9, [("Eclaire", "Lattafa"), ("Arabians Tonka", "Montale"), ("Erba Pura", "Xerjoff")]),
+    ],
 ]
 
 CUT = ('<div class="cut"><svg viewBox="0 0 24 24"><circle cx="6.5" cy="6.5" r="3.2" fill="none" stroke="#000" stroke-width="2.2"/>'
