@@ -140,8 +140,8 @@ COMBOS = [
         "price": 114900,
         "cards": [
             # Hasta el 2026-12-11 la primera era My Way (Giorgio Armani); el laboratorio no la tiene y Bautista
-            # la cambió por Donna Born In Roma Intense.
-            {"brand": "Valentino", "name": "Donna Born In Roma Intense", "blurb": "Floral ambarado y sensual, cálido y envolvente: ideal para la noche.", "salida": "Vainilla bourbon, Ámbar", "corazon": "Jazmín", "fondo": "Benjuí"},
+            # la cambió por Donna Born In Roma (la común, no la Intense: aclarado el mismo día).
+            {"brand": "Valentino", "name": "Donna Born In Roma", "blurb": "Floral y dulce, con jazmín y vainilla sobre un fondo amaderado: femenino y fácil de usar todo el año.", "salida": "Grosella negra, Pimienta rosa, Bergamota", "corazon": "Jazmín sambac, Té de jazmín", "fondo": "Vainilla bourbon, Cashmeran, Guayaco"},
             {"brand": "Kenzo", "name": "Flower", "blurb": "Un floral clásico de rosa y violeta, dulce pero no empalagoso, con un fondo suave de vainilla e incienso.", "salida": "Rosa búlgara, Espino, Grosella negra, Mandarina", "corazon": "Violeta de Parma, Rosa, Opopónax, Jazmín", "fondo": "Almizcle blanco, Vainilla, Incienso"},
             {"brand": "Carolina Herrera", "name": "Good Girl", "blurb": "Floral dulce con un fondo gourmand de cacao y café. Femenino, reconocible, con mucha proyección.", "salida": "Almendra, Bergamota, Limón", "corazon": "Jazmín sambac, Tuberosa", "fondo": "Haba tonka, Cacao, Café, Vainilla"},
             {"brand": "Lancôme", "name": "La Vida Es Bella", "blurb": "Una nube dulce de praliné y vainilla, elevada por un iris floral brillante. Icónico y reconocible al instante.", "salida": "Grosella negra, Pera", "corazon": "Iris, Jazmín, Flor de azahar", "fondo": "Praliné, Vainilla, Pachulí, Haba tonka"},

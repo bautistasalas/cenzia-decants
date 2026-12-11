@@ -88,7 +88,8 @@ def main():
     if "--solo-individuales" not in args:
         targets += [(c["id"], "Combo " + c["name"], cards_of(c)) for c in COMBOS]
     if "--solo-combos" not in args:
-        targets += [(c["product_id"], c["name"], [c]) for c in CARDS]
+        # las placas sin Esencia Privé suelta (Aventus, Donna Born In Roma) van solo en sus combos
+        targets += [(c["product_id"], c["name"], [c]) for c in CARDS if c.get("product_id")]
     total = 0
     for pid, label, cards in targets:
         if only and pid not in only:

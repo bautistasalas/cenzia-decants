@@ -635,6 +635,36 @@
     "scene_bg": "white"
   },
   {
+    "slug": "donna-born-in-roma",
+    "product_id": null,
+    "name": "Donna Born In Roma",
+    "brand": "Valentino",
+    "reco": "Uso diario y salidas, todo el año. Es floral y dulce, femenina sin ser pesada.",
+    "salida": "Grosella negra · Pimienta rosa · Bergamota",
+    "salida_txt": "Frutal y fresca, con un toque picante.",
+    "corazon": "Jazmín sambac · Té de jazmín",
+    "corazon_txt": "Floral, luminoso y femenino.",
+    "fondo": "Vainilla bourbon · Cashmeran · Guayaco",
+    "fondo_txt": "Dulce, cremosa y amaderada.",
+    "familia": "Floral · Amaderada",
+    "intensidad": "Media-alta · buena duración",
+    "materias": [
+      {
+        "nombre": "Jazmín",
+        "detalle": "flores",
+        "en": "white jasmine flowers"
+      },
+      {
+        "nombre": "Vainilla",
+        "detalle": "vainas",
+        "en": "dark vanilla pods"
+      }
+    ],
+    "bottle": "src/donna-born-in-roma.jpg",
+    "scene": "scenes/donna-born-in-roma.jpg",
+    "scene_bg": "white"
+  },
+  {
     "slug": "club-de-nuit-intense-man",
     "product_id": 379371173,
     "name": "Club de Nuit Intense Man",

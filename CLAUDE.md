@@ -121,8 +121,13 @@ Patrón de nombre de producto:
   que sus tarjetas en `combo_notes.py` van escritas a mano y `ventas-prive.py`
   lo cuenta por el nombre. La foto que mandó Bautista decía "EXTRACTO" en la
   pastilla: se cambió por "CENZIA PRIVÉ" antes de subirla.
-- **Combo Femme** desde el 2026-12-11: Donna Born In Roma Intense en lugar de
-  My Way (el laboratorio no la tiene), en la descripción, el SEO y la galería.
+- **Combo Femme** desde el 2026-12-11: Donna Born In Roma (la común, frasco
+  rosa; **no** la Intense, Bautista lo aclaró) en lugar de My Way (el
+  laboratorio no la tiene), en la descripción, el SEO y la galería. Su placa
+  (`donna-born-in-roma`, sin producto suelto) usa la foto de la Intense con el
+  frasco cambiado por el común (`placas/swap_donna.py`), y el ámbar de esa foto
+  quedó aunque no es nota del común. La foto principal es la que mandó él, con
+  la pastilla "EXTRACTO" cambiada por "CENZIA PRIVÉ".
 
 En los 33 productos Privé el campo `brand` es "Cenzia Privé" (no la marca
 original) y el título SEO sigue el formato
