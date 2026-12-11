@@ -139,11 +139,25 @@ COMBOS = [
         "name": "Femme",
         "price": 114900,
         "cards": [
-            {"brand": "Giorgio Armani", "name": "My Way", "blurb": "Nardo y azahar sobre una base cálida de cedro y vainilla — fresco al principio, envolvente con el correr de las horas.", "salida": "Bergamota, Flor de azahar", "corazon": "Nardo, Jazmín", "fondo": "Cedro, Vainilla"},
+            # Hasta el 2026-12-11 la primera era My Way (Giorgio Armani); el laboratorio no la tiene y Bautista
+            # la cambió por Donna Born In Roma Intense.
+            {"brand": "Valentino", "name": "Donna Born In Roma Intense", "blurb": "Floral ambarado y sensual, cálido y envolvente: ideal para la noche.", "salida": "Vainilla bourbon, Ámbar", "corazon": "Jazmín", "fondo": "Benjuí"},
             {"brand": "Kenzo", "name": "Flower", "blurb": "Un floral clásico de rosa y violeta, dulce pero no empalagoso, con un fondo suave de vainilla e incienso.", "salida": "Rosa búlgara, Espino, Grosella negra, Mandarina", "corazon": "Violeta de Parma, Rosa, Opopónax, Jazmín", "fondo": "Almizcle blanco, Vainilla, Incienso"},
             {"brand": "Carolina Herrera", "name": "Good Girl", "blurb": "Floral dulce con un fondo gourmand de cacao y café. Femenino, reconocible, con mucha proyección.", "salida": "Almendra, Bergamota, Limón", "corazon": "Jazmín sambac, Tuberosa", "fondo": "Haba tonka, Cacao, Café, Vainilla"},
             {"brand": "Lancôme", "name": "La Vida Es Bella", "blurb": "Una nube dulce de praliné y vainilla, elevada por un iris floral brillante. Icónico y reconocible al instante.", "salida": "Grosella negra, Pera", "corazon": "Iris, Jazmín, Flor de azahar", "fondo": "Praliné, Vainilla, Pachulí, Haba tonka"},
             {"brand": "Carolina Herrera", "name": "La Bomba", "blurb": "Fresco y jugoso de entrada, con un corazón floral tropical que se asienta en una base cálida de vainilla.", "salida": "Pitahaya (fruta del dragón)", "corazon": "Peonía cereza, Frangipani rojo", "fondo": "Vainilla, Pachulí"},
+        ],
+    },
+    {
+        "id": 387582256,  # creado el 2026-12-11
+        "slug": "verano",
+        "name": "Verano",
+        "price": 84900,
+        # Aventus todavía no tiene Esencia Privé suelta en la tienda: por eso las tarjetas van escritas a mano.
+        "cards": [
+            {"brand": "Creed", "name": "Aventus", "blurb": "Frutal y ahumada, con la piña como sello: elegante y con mucha presencia, de día o de noche.", "salida": "Bergamota de Calabria, Limón de Sicilia, Hoja de grosella negra", "corazon": "Piña, Pimienta rosa, Jazmín", "fondo": "Abedul, Pachulí, Almizcle"},
+            {"brand": "Dior", "name": "Sauvage Eau de Parfum", "blurb": "Fresca y versátil, el clásico infalible para cualquier ocasión.", "salida": "Bergamota de Calabria", "corazon": "Pimienta de Sichuan, Lavanda, Anís estrellado", "fondo": "Ambroxan, Vainilla"},
+            {"brand": "Yves Saint Laurent", "name": "Y", "blurb": "Fresca y prolija, de manzana y salvia: para la oficina y el día a día, y también rinde de noche.", "salida": "Bergamota, Manzana, Jengibre", "corazon": "Salvia, Bayas de enebro, Geranio", "fondo": "Madera de ámbar, Haba tonka, Cedro"},
         ],
     },
 ]

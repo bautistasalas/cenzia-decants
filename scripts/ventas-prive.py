@@ -71,8 +71,9 @@ def main():
 
     def por_nombre(n):
         m = [pid for pid, x in indiv.items() if x.lower().startswith(n.lower() + " de") or x.lower() == n.lower()]
-        assert len(m) == 1, (n, m)
-        return m[0]
+        assert len(m) <= 1, (n, m)
+        # Sin Esencia Privé suelta en la tienda (Aventus, en el Combo Verano): se cuenta por el nombre.
+        return m[0] if m else n
     contenido = {c["id"]: (list(c["frags"]) if "frags" in c else [por_nombre(k["name"]) for k in c["cards"]]) for c in COMBOS}
 
     ords = paginas("/orders?status=any&per_page=200&created_at_min=%sT00:00:00-03:00"
@@ -95,7 +96,7 @@ def main():
             else:
                 continue
             for fid in frags:
-                n = indiv[fid]
+                n = indiv.get(fid, fid)
                 if o.get("payment_status") == "paid":
                     vend[n] = vend.get(n, 0) + q
                     dias.add(creado.date())

@@ -908,5 +908,45 @@
     "bottle": "src/bleu-de-chanel.webp",
     "scene": "scenes/bleu-de-chanel.jpg",
     "scene_bg": "white"
+  },
+  {
+    "slug": "aventus",
+    "product_id": null,
+    "name": "Aventus",
+    "brand": "Creed",
+    "reco": "Todo el año, de día o de noche. Frutal y ahumada: elegante y con mucha presencia.",
+    "salida": "Bergamota de Calabria · Limón de Sicilia · Hoja de grosella negra",
+    "salida_txt": "Cítrica, verde y frutal.",
+    "corazon": "Piña · Pimienta rosa · Jazmín",
+    "corazon_txt": "Piña jugosa: es su sello.",
+    "fondo": "Abedul · Pachulí · Almizcle",
+    "fondo_txt": "Ahumado, amaderado y elegante.",
+    "familia": "Chipre · Frutal",
+    "intensidad": "Alta · gran proyección",
+    "materias": [
+      {
+        "nombre": "Piña",
+        "detalle": "en trozos",
+        "en": "fresh pineapple wedges"
+      },
+      {
+        "nombre": "Bergamota",
+        "detalle": "en mitades",
+        "en": "a halved green bergamot"
+      },
+      {
+        "nombre": "Grosella negra",
+        "detalle": "racimo",
+        "en": "a small cluster of blackcurrants"
+      },
+      {
+        "nombre": "Abedul",
+        "detalle": "corteza",
+        "en": "a few curls of white birch bark"
+      }
+    ],
+    "bottle": "src/aventus.webp",
+    "scene": "scenes/aventus.jpg",
+    "scene_bg": "white"
   }
 ]
