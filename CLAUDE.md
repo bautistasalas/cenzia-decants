@@ -55,14 +55,6 @@ categoría, anuncio ni pieza. Textos para Instagram y regla de anuncios en
 `redes/instagram-y-anuncios.md`; memoria del chatbot en
 `chatbot/memoria-ia.txt` (Bautista la pega a mano en el bot).
 
-**Foco de anuncios (desde 2026-12-11):** el volumen va a Cenzia Privé, que es
-lo que Bautista puede facturar; los decants quedan con poco presupuesto.
-Campaña vigente en `redes/campana-prive-diciembre.md` (y su .docx): 6
-anuncios nuevos de Cenzia Privé + 3 de decants que se quedaron de la campaña
-de decants. Lo que vendió hasta ahora: pregunta con número y el producto en la
-mesa ("¿Cuánto te duran estos 5 frascos?"), respuesta a un comentario real y
-problema-espejo; la urgencia ("último día") va al cierre, nunca en el gancho.
-
 ## Colores (extraídos del tema en vivo)
 
 | Uso | Color |
