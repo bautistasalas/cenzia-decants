@@ -257,7 +257,10 @@ vía API con el scope actual del token — falta `write_scripts`).
   `scripts/data/pedido_laboratorio.py`: la lista que pasó el 2026-12-05
   ("todos estos son los que yo pedí"), 667 frascos de 21 fragancias. No
   incluye Donna Born In Roma Intense ni Club de Nuit Intense Man. Si encarga
-  otra tanda, se suma ahí como una tanda nueva.
+  otra tanda, se suma ahí como una tanda nueva. El 2026-12-13 se sumó la
+  segunda: la lista final de 1.145 frascos que se armó con él (la que llegó en
+  las cajas del 10/12). Con las dos, al 13/12 no falta stock para ningún pedido
+  pagado.
 - `python3 scripts/ventas-prive.py` compara lo encargado con lo vendido
   (pedidos pagados desde el 2026-11-04, combos abiertos en sus fragancias, con
   la composición vieja de Caballero e Intenso para los pedidos de antes del
