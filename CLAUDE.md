@@ -170,6 +170,11 @@ que pegarlo manualmente ahí cada vez que cambia (no hay forma de automatizarlo
 vía API con el scope actual del token — falta `write_scripts`).
 
 - El archivo que Bautista pega entero es `styles/theme-custom-css-full.css`.
+  **Va solo en ASCII** (desde el 2026-12-13): pegado en el panel, las tildes
+  salieron como "PRIVÃ©" y el "−10%" como "â^'10%". Cada carácter no ASCII de
+  un `content` va como escape de 6 dígitos (`Priv\0000E9`) y, si lo sigue un
+  espacio, se agrega otro, porque el CSS se come el primero; los comentarios
+  van sin tildes.
   Antes de pasarle una versión nueva, correr
   `python3 scripts/compare-theme-css.py`: baja una página pública, saca el CSS
   personalizado que está en vivo y lo compara regla por regla con el archivo.

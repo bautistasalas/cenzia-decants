@@ -1,11 +1,11 @@
 /**
- * Cenzia Decants — CSS personalizado completo del tema (recife)
- * Pegar ESTE archivo entero en Diseño > Personalizar tema > CSS personalizado,
- * reemplazando todo lo que haya ahí. Es la unión de:
- *  1) El CSS base de precios/cuotas/tarjetas de producto (ya existía).
+ * Cenzia Decants - CSS personalizado completo del tema (recife)
+ * Pegar ESTE archivo entero en Diseno > Personalizar tema > CSS personalizado,
+ * reemplazando todo lo que haya ahi. Es la union de:
+ *  1) El CSS base de precios/cuotas/tarjetas de producto (ya existia).
  *  2) El descuento por transferencia, al 10% OFF.
- *  3) El sistema de badges "Original" / "60ML Esencia Privé".
- *  4) El fix del botón "Comprar" directo (productos de una sola variante).
+ *  3) El sistema de badges "Original" / "60ML Esencia Prive".
+ *  4) El fix del boton "Comprar" directo (productos de una sola variante).
  */
 
 [data-store^="product-price-"] {
@@ -50,7 +50,7 @@
 }
 
 [data-store^="product-price-"] .payment-discount-price-product-container::before {
-	content: "−10% OFF";
+	content: "\00221210% OFF";
 	background: #0d161f;
 	color: #fff;
 	font-size: .72rem;
@@ -187,7 +187,7 @@
 	letter-spacing: -.01em;
 }
 
-/* Descuento por transferencia: 10% OFF (versión grilla/listado). */
+/* Descuento por transferencia: 10% OFF (version grilla/listado). */
 .js-item-product .payment-discount-price-product-container {
 	align-items: center !important;
 	flex-wrap: wrap !important;
@@ -200,7 +200,7 @@
 }
 
 .js-item-product .payment-discount-price-product-container::before {
-	content: "−10%";
+	content: "\00221210%";
 	background: #0d161f;
 	color: #fff;
 	font-size: .55rem;
@@ -264,10 +264,10 @@
 	}
 }
 
-/* DESACTIVADO 2026-11-13 — prueba: este bloque fuerza a 0 la altura de
+/* DESACTIVADO 2026-11-13 - prueba: este bloque fuerza a 0 la altura de
    cualquier iframe del slot superior de apps (edge_top_center) que no traiga
    alto inline, y esto puede estar tapando la barra contadora de la app nueva.
-   Si al sacarlo reaparece algún problema viejo (un widget que ocupaba toda
+   Si al sacarlo reaparece algun problema viejo (un widget que ocupaba toda
    la pantalla), avisale a Claude para volver a activarlo o acotarlo a ese
    widget puntual en vez de a todo el slot.
 
@@ -297,7 +297,7 @@
 }
 */
 
-/* ===== Badge "Original" / "60ML Esencia Privé" ===== */
+/* ===== Badge "Original" / "60ML Esencia Prive" ===== */
 
 .js-item-product .item-image {
 	position: relative;
@@ -431,7 +431,7 @@
 .row[data-store="product-image-387865057"]::after,
 .row[data-store="product-image-387865074"]::after,
 .row[data-store="product-image-380478136"]::after {
-	content: "60ML Esencia Privé";
+	content: "60ML Esencia Priv\0000E9";
 }
 
 .js-item-product[data-product-id="379559574"] .item-image::after,
@@ -456,10 +456,10 @@
 .row[data-store="product-image-380863743"]::after,
 .row[data-store="product-image-380863745"]::after,
 .row[data-store="product-image-387582256"]::after {
-	/* Sin badge: la propia foto del combo ya lleva el nombre de la línea
-	   ("Cenzia Privé") en el diseño, y la pill tapaba el nombre del combo
+	/* Sin badge: la propia foto del combo ya lleva el nombre de la linea
+	   ("Cenzia Prive") en el diseno, y la pill tapaba el nombre del combo
 	   en las tarjetas chicas. Las fotos de los 10 combos se reemplazaron
-	   por el diseño nuevo el 2026-11-16. */
+	   por el diseno nuevo el 2026-11-16. */
 	display: none !important;
 }
 
@@ -473,7 +473,7 @@
 	}
 }
 
-/* ===== Botón "Comprar" directo (productos de una sola variante, ej. Esencia Privé) ===== */
+/* ===== Boton "Comprar" directo (productos de una sola variante, ej. Esencia Prive) ===== */
 
 .js-item-product .js-addtocart.btn-primary {
 	background: #0d161f !important;
@@ -507,7 +507,7 @@
 	margin-bottom: 2px !important;
 }
 
-/* Saca el título "Descripción" que Tienda Nube pone arriba de la descripción */
+/* Saca el titulo "Descripcion" que Tienda Nube pone arriba de la descripcion */
 [data-store^="product-description-"] > h6.font-body {
 	display: none !important;
 }
@@ -526,10 +526,10 @@
 }
 
 /* En las tarjetas chicas (home/listados) este badge sale "-0%OFF" porque los
-   productos tienen compare_at_price = price. Se oculta ahí. En la ficha de
-   producto SÍ aparece — para los combos se reemplaza su texto por el ahorro
-   en $ (ver bloque "Ahorro en $ por llevar el combo" más abajo). Para los
-   Esencias Privé individuales no hay ahorro que mostrar, así que se saca directo. */
+   productos tienen compare_at_price = price. Se oculta ahi. En la ficha de
+   producto SI aparece - para los combos se reemplaza su texto por el ahorro
+   en $ (ver bloque "Ahorro en $ por llevar el combo" mas abajo). Para los
+   Esencias Prive individuales no hay ahorro que mostrar, asi que se saca directo. */
 .js-item-product .js-offer-label {
 	display: none !important;
 }
@@ -584,9 +584,9 @@ input.btn-add-to-cart.btn.btn-primary.btn-big {
 	letter-spacing: .01em;
 }
 
-/* "O en 6 cuotas sin interés" como chip — SOLO en la ficha de producto.
+/* "O en 6 cuotas sin interes" como chip - SOLO en la ficha de producto.
    En las tarjetas chicas (home/listados) se queda como texto simple,
-   la caja quedaba muy pesada ahí. */
+   la caja quedaba muy pesada ahi. */
 [data-store^="product-price-"] .js-max-installments-container {
 	background: #F6F7F8;
 	border-radius: 12px;
@@ -603,13 +603,13 @@ input.btn-add-to-cart.btn.btn-primary.btn-big {
 	font-weight: 600;
 }
 
-/* Acá iban dos carteles hechos con CSS: "Trabajamos con Pago Nube — pago 100% seguro" (debajo de
-   las cuotas) y "Visa · Mastercard · American Express · Pago Nube" (debajo del botón de comprar).
+/* Aca iban dos carteles hechos con CSS: "Trabajamos con Pago Nube - pago 100% seguro" (debajo de
+   las cuotas) y "Visa - Mastercard - American Express - Pago Nube" (debajo del boton de comprar).
    Se sacaron el 2026-11-29: Bautista puso en la ficha un widget de medios de pago con los logos,
    que dice lo mismo. No volver a agregarlos. */
 
-/* Oculta el selector de cantidad (columna entera, no solo los íconos) y
-   expande el botón "Agregar al carrito" a todo el ancho de la fila */
+/* Oculta el selector de cantidad (columna entera, no solo los iconos) y
+   expande el boton "Agregar al carrito" a todo el ancho de la fila */
 .row.no-gutters.mb-4 > .col-4.col-md-3.mx-neg-1 {
 	display: none !important;
 }
@@ -618,7 +618,7 @@ input.btn-add-to-cart.btn.btn-primary.btn-big {
 	max-width: 100% !important;
 }
 
-/* Sacar el botón "Compartir" debajo de la descripción */
+/* Sacar el boton "Compartir" debajo de la descripcion */
 .social-share {
 	display: none !important;
 }
@@ -629,7 +629,7 @@ input.btn-add-to-cart.btn.btn-primary.btn-big {
 	overflow: hidden !important;
 }
 
-/* "Ver más detalles" (medios de pago) como chip redondeado */
+/* "Ver mas detalles" (medios de pago) como chip redondeado */
 #btn-installments {
 	display: inline-flex !important;
 	align-items: center;
@@ -644,9 +644,9 @@ input.btn-add-to-cart.btn.btn-primary.btn-big {
 	text-decoration: none !important;
 }
 
-/* Calificación y beneficios — SOLO Esencia Privé (categoría "Extractos de Perfume"). El precio con
-   transferencia ya no va acá: lo calcula en vivo scripts/transfer-discount.js
-   (instalado vía Scripts API), que funciona para cualquier precio real,
+/* Calificacion y beneficios - SOLO Esencia Prive (categoria "Extractos de Perfume"). El precio con
+   transferencia ya no va aca: lo calcula en vivo scripts/transfer-discount.js
+   (instalado via Scripts API), que funciona para cualquier precio real,
    incluidos combos futuros. */
 [data-store="product-name-378156477"]::after,
 [data-store="product-name-378156482"]::after,
@@ -678,7 +678,7 @@ input.btn-add-to-cart.btn.btn-primary.btn-big {
 [data-store="product-name-379562938"]::after,
 [data-store="product-name-379562943"]::after,
 [data-store="product-name-379562948"]::after {
-	content: "★★★★★  4.8 (47 reseñas)  ·  +2000 pedidos enviados";
+	content: "\002605\002605\002605\002605\002605   4.8 (47 rese\0000F1as)  \0000B7   +2000 pedidos enviados";
 	display: block;
 	font-size: 12.5px;
 	font-weight: 700;
@@ -726,7 +726,7 @@ input.btn-add-to-cart.btn.btn-primary.btn-big {
 [data-store="product-price-387865057"]::before,
 [data-store="product-price-387865074"]::before,
 [data-store="product-price-380478136"]::before {
-	content: "● Inspirada en el perfume original\A ● 8 a 10 horas de duración\A ● Envío a todo el país";
+	content: "\0025CF  Inspirada en el perfume original\A \0025CF  8 a 10 horas de duraci\0000F3n\A \0025CF  Env\0000EDo a todo el pa\0000EDs";
 	display: block;
 	white-space: pre-line;
 	font-size: 13.5px;
@@ -746,7 +746,7 @@ input.btn-add-to-cart.btn.btn-primary.btn-big {
 [data-store="product-price-380863743"]::before,
 [data-store="product-price-380863745"]::before,
 [data-store="product-price-387582256"]::before {
-	content: "● Inspiradas en los perfumes originales\A ● 8 a 10 horas de duración\A ● Envío gratis siempre";
+	content: "\0025CF  Inspiradas en los perfumes originales\A \0025CF  8 a 10 horas de duraci\0000F3n\A \0025CF  Env\0000EDo gratis siempre";
 	display: block;
 	white-space: pre-line;
 	font-size: 13.5px;
@@ -756,16 +756,16 @@ input.btn-add-to-cart.btn.btn-primary.btn-big {
 	margin: 6px 0 10px;
 }
 
-/* Ahorro en $ por llevar el combo vs. comprar cada Esencia Privé suelta a $35.000.
+/* Ahorro en $ por llevar el combo vs. comprar cada Esencia Prive suelta a $35.000.
    Reemplaza el texto nativo del chip ("-29% OFF") por el ahorro en pesos: se
    achica el texto nativo a 0 y se inyecta el contenido nuevo con ::after,
    manteniendo el fondo/forma del chip original.
-   OJO: los montos están escritos a mano. Ahorro = precio tachado (cantidad ×
-   $35.000) − precio promocional. Si cambia un precio en el panel, hay que
-   actualizar el número acá y volver a pegar el CSS; si no, el cartel miente.
-   Escalera vigente desde 2026-11-16: 2→$59.900 (Intenso), 3→$84.900 (Bestia,
-   Ella, Verano), 4→$99.900 (Caballero, Seductor, Nocturno, Icónico), 5→$114.900
-   (Los Más Buscados, Femme), 6→$124.900 (Black). */
+   OJO: los montos estan escritos a mano. Ahorro = precio tachado (cantidad x
+   $35.000)  precio promocional. Si cambia un precio en el panel, hay que
+   actualizar el numero aca y volver a pegar el CSS; si no, el cartel miente.
+   Escalera vigente desde 2026-11-16: 2->$59.900 (Intenso), 3->$84.900 (Bestia,
+   Ella, Verano), 4->$99.900 (Caballero, Seductor, Nocturno, Iconico), 5->$114.900
+   (Los Mas Buscados, Femme), 6->$124.900 (Black). */
 [data-store="product-price-379559574"] .js-offer-label,
 [data-store="product-price-379559578"] .js-offer-label,
 [data-store="product-price-379559585"] .js-offer-label,
@@ -795,37 +795,37 @@ input.btn-add-to-cart.btn.btn-primary.btn-big {
 	letter-spacing: .02em;
 }
 [data-store="product-price-379559574"] .js-offer-label::after {
-	content: "Ahorrás $60.100";
+	content: "Ahorr\0000E1s $60.100";
 }
 [data-store="product-price-379559578"] .js-offer-label::after {
-	content: "Ahorrás $40.100";
+	content: "Ahorr\0000E1s $40.100";
 }
 [data-store="product-price-379559585"] .js-offer-label::after {
-	content: "Ahorrás $40.100";
+	content: "Ahorr\0000E1s $40.100";
 }
 [data-store="product-price-379559587"] .js-offer-label::after {
-	content: "Ahorrás $40.100";
+	content: "Ahorr\0000E1s $40.100";
 }
 [data-store="product-price-379562938"] .js-offer-label::after {
-	content: "Ahorrás $85.100";
+	content: "Ahorr\0000E1s $85.100";
 }
 [data-store="product-price-379562943"] .js-offer-label::after {
-	content: "Ahorrás $10.100";
+	content: "Ahorr\0000E1s $10.100";
 }
 [data-store="product-price-379562948"] .js-offer-label::after {
-	content: "Ahorrás $20.100";
+	content: "Ahorr\0000E1s $20.100";
 }
 [data-store="product-price-380863710"] .js-offer-label::after {
-	content: "Ahorrás $20.100";
+	content: "Ahorr\0000E1s $20.100";
 }
 [data-store="product-price-380863743"] .js-offer-label::after {
-	content: "Ahorrás $40.100";
+	content: "Ahorr\0000E1s $40.100";
 }
 [data-store="product-price-380863745"] .js-offer-label::after {
-	content: "Ahorrás $60.100";
+	content: "Ahorr\0000E1s $60.100";
 }
 [data-store="product-price-387582256"] .js-offer-label::after {
-	content: "Ahorrás $20.100";
+	content: "Ahorr\0000E1s $20.100";
 }
 
 /* ============================================================
@@ -834,5 +834,5 @@ input.btn-add-to-cart.btn.btn-primary.btn-big {
    El cuadro lo pone la app Wigy; lo correcto es sacar el logo desde la app,
    esto lo esconde mientras tanto.
    ============================================================ */
-/* Wigy le pone a sus imágenes "display:block !important" con el id del lugar; el id repetido le gana. */
+/* Wigy le pone a sus imagenes "display:block !important" con el id del lugar; el id repetido le gana. */
 #nube-sdk-slot-after_product_detail_shipping_options#nube-sdk-slot-after_product_detail_shipping_options#nube-sdk-slot-after_product_detail_shipping_options .nube-box:has(> img[alt="Mercado Pago"]) { display: none !important; }
