@@ -104,7 +104,7 @@ sitio para inferir esto, hay que definirlo con Bautista.
 | Combos | visible | bundles de varios decants (hija de Decants Originales; los combos Privé NO van acá) |
 | Cenzia Privé | visible | la línea Privé completa. URL `/extracto/` (el handle no se cambió para no romper links) |
 | ↳ Combos Cenzia Privé | visible | los 11 combos Privé, con subcategorías Masculino / Femenino. URL `/extracto/combos-extracto/` |
-| ↳ Esencias Privé | visible | las 23 individuales, con subcategorías Masculino / Femenino. URL `/extracto/extractos-individuales/` |
+| ↳ Esencias Privé | visible | las 37 individuales (23 + 14 cargadas el 2026-12-13), con subcategorías Masculino / Femenino. URL `/extracto/extractos-individuales/` |
 | Extractos de Perfume | oculta, destacada en el home | productos de 60ML Esencia Privé — nombre de categoría interno, el cliente ve "Esencia Privé" (creada 2026-10-31) |
 
 Patrón de nombre de producto:
@@ -129,7 +129,7 @@ Patrón de nombre de producto:
   quedó aunque no es nota del común. La foto principal es la que mandó él, con
   la pastilla "EXTRACTO" cambiada por "CENZIA PRIVÉ".
 
-En los 33 productos Privé el campo `brand` es "Cenzia Privé" (no la marca
+En los productos Privé el campo `brand` es "Cenzia Privé" (no la marca
 original) y el título SEO sigue el formato
 `Inspirado en {Perfume} de {Marca} | Cenzia Privé 60 ml`.
 
@@ -212,7 +212,7 @@ vía API con el scope actual del token — falta `write_scripts`).
 
 ## Descripciones de producto Cenzia Privé
 
-- Plantillas: `product-descriptions/extractos.html` (23 individuales) y
+- Plantillas: `product-descriptions/extractos.html` (37 individuales) y
   `product-descriptions/combos.html` (10 combos). Datos por producto en
   `scripts/data/olfactory-notes.py` y `scripts/data/combo_notes.py`.
 - Generadores: `scripts/push-olfactory-notes.py` y
@@ -232,6 +232,19 @@ vía API con el scope actual del token — falta `write_scripts`).
   verificadas ni llevar el "4.8 (47 reseñas)" a productos nuevos por
   iniciativa propia. Dos de esas reseñas mencionan la demora "por la
   preventa"; al sacar el cartel no se tocaron.
+
+- **Esencias nuevas del 2026-12-13** (stock de las cajas, fotos que mandó
+  Bautista: su frasco de marca al lado de nuestro envase individual): Aventus,
+  Man In Black, Eros Eau de Parfum, Liquid Brun, Odyssey Mandarin Sky, The Most
+  Wanted Intense, 212 VIP Black, 9PM Night Out, Naxos, Baccarat Rouge 540,
+  Fame, 212 VIP Rosé, L'Interdit y Libre, a $35.000 ("cargándolas con el
+  precio regular en 35k"). En `olfactory-notes.py` llevan `"resenas": False`:
+  `push-olfactory-notes.py` les saca el bloque de las 47 reseñas, y en el CSS
+  tampoco tienen el "4.8 (47 reseñas)". Las notas son las de las placas de sus
+  decants; las de 212 VIP Black, Baccarat Rouge 540 (la foto es el Extrait:
+  notas del Extrait) y L'Interdit (EDP 2018), de la pirámide publicada.
+  Faltan Armani Code y Asad Elixir: las fotos llegaron solo para ver, no como
+  archivo.
 
 ## Stock y reposición de Cenzia Privé
 
@@ -262,7 +275,8 @@ vía API con el scope actual del token — falta `write_scripts`).
   recortado, referencia para generar la foto), `add_scene.py` (suma una foto
   nueva) y `FUENTES.md` (origen de cada imagen y cómo se bajan del Canva de
   Bautista en tamaño completo).
-- Hay 23 placas con foto final, una por cada Esencia Privé del catálogo.
+- Hay placa con foto final para cada Esencia Privé salvo 212 VIP Black,
+  Baccarat Rouge 540 y L'Interdit (cargadas el 2026-12-13 sin foto de escena).
   Aprobó el diseño sobre la de Born In Roma Intense ("tenés que hacerlas
   así", 2026-11-20).
 - **Formato que pide Bautista para toda foto de la tienda: 1:1 y fondo blanco

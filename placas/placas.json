@@ -941,7 +941,7 @@
   },
   {
     "slug": "aventus",
-    "product_id": null,
+    "product_id": 387864146,
     "name": "Aventus",
     "brand": "Creed",
     "reco": "Todo el año, de día o de noche. Frutal y ahumada: elegante y con mucha presencia.",
@@ -977,6 +977,396 @@
     ],
     "bottle": "src/aventus.webp",
     "scene": "scenes/aventus.jpg",
+    "scene_bg": "white"
+  },
+  {
+    "slug": "man-in-black",
+    "product_id": 387864156,
+    "name": "Man In Black",
+    "brand": "Bvlgari",
+    "reco": "Noches, eventos y días de frío. Intensa y elegante, con carácter.",
+    "salida": "Especias · Ron · Tabaco",
+    "salida_txt": "Especiada, cálida y con un toque de ron.",
+    "corazon": "Cuero · Iris · Tuberosa",
+    "corazon_txt": "Cuero suave con flores.",
+    "fondo": "Haba tonka · Madera de guayaco · Benjuí",
+    "fondo_txt": "Resinoso, dulce y amaderado.",
+    "familia": "Ambarada · Floral",
+    "intensidad": "Alta · muy duradero",
+    "materias": [
+      {
+        "nombre": "Tabaco",
+        "detalle": "hojas",
+        "en": "dried tobacco leaves"
+      },
+      {
+        "nombre": "Especias",
+        "detalle": "canela y clavo",
+        "en": "cinnamon sticks and whole cloves"
+      },
+      {
+        "nombre": "Haba tonka",
+        "detalle": "habas",
+        "en": "dark tonka beans"
+      },
+      {
+        "nombre": "Cuero",
+        "detalle": "tira",
+        "en": "a small rolled strip of dark brown leather"
+      }
+    ],
+    "bottle": "src/man-in-black.webp",
+    "scene": "scenes/man-in-black.jpg",
+    "scene_bg": "white"
+  },
+  {
+    "slug": "eros-eau-de-parfum",
+    "product_id": 387864161,
+    "name": "Eros Eau de Parfum",
+    "brand": "Versace",
+    "reco": "Salidas de noche y citas. Fresca al principio, dulce y magnética después.",
+    "salida": "Menta · Manzana acaramelada · Limón · Mandarina",
+    "salida_txt": "Fresca, mentolada y frutal.",
+    "corazon": "Geranio · Salvia esclarea · Ambroxan",
+    "corazon_txt": "Aromático y limpio.",
+    "fondo": "Vainilla · Cedro · Sándalo · Pachulí",
+    "fondo_txt": "Avainillado y amaderado.",
+    "familia": "Ambarada · Amaderada",
+    "intensidad": "Alta · gran proyección",
+    "materias": [
+      {
+        "nombre": "Menta",
+        "detalle": "hojas",
+        "en": "fresh mint leaves"
+      },
+      {
+        "nombre": "Manzana verde",
+        "detalle": "en mitades",
+        "en": "a halved green apple"
+      },
+      {
+        "nombre": "Limón",
+        "detalle": "en gajos",
+        "en": "a lemon wedge"
+      },
+      {
+        "nombre": "Vainilla",
+        "detalle": "vainas",
+        "en": "dark vanilla pods"
+      }
+    ],
+    "bottle": "src/eros-eau-de-parfum.webp",
+    "scene": "scenes/eros-eau-de-parfum.jpg",
+    "scene_bg": "white"
+  },
+  {
+    "slug": "liquid-brun",
+    "product_id": 387864171,
+    "name": "Liquid Brun",
+    "brand": "French Avenue",
+    "reco": "Noches y días de frío. Vainilla especiada, cálida y elegante.",
+    "salida": "Canela · Bergamota · Cardamomo · Flor de azahar",
+    "salida_txt": "Especiada y luminosa.",
+    "corazon": "Vainilla bourbon · Elemí",
+    "corazon_txt": "Vainilla cremosa y resinosa.",
+    "fondo": "Praliné · Almizcle · Ambroxan · Madera de guayaco",
+    "fondo_txt": "Dulce, amaderado y envolvente.",
+    "familia": "Amaderada · Especiada",
+    "intensidad": "Alta · buena proyección",
+    "materias": [
+      {
+        "nombre": "Canela",
+        "detalle": "ramas",
+        "en": "cinnamon sticks"
+      },
+      {
+        "nombre": "Vainilla",
+        "detalle": "vainas",
+        "en": "dark vanilla pods"
+      },
+      {
+        "nombre": "Cardamomo",
+        "detalle": "vainas",
+        "en": "green cardamom pods"
+      },
+      {
+        "nombre": "Praliné",
+        "detalle": "almendras",
+        "en": "a few caramelized praline almonds"
+      }
+    ],
+    "bottle": "src/liquid-brun.webp",
+    "scene": "scenes/liquid-brun.jpg",
+    "scene_bg": "white"
+  },
+  {
+    "slug": "odyssey-mandarin-sky",
+    "product_id": 387864180,
+    "name": "Odyssey Mandarin Sky",
+    "brand": "Armaf",
+    "reco": "Salidas y uso diario. Mandarina dulce, moderna y llamativa.",
+    "salida": "Mandarina · Naranja · Salvia · Azafrán",
+    "salida_txt": "Cítrica y chispeante.",
+    "corazon": "Caramelo · Haba tonka · Tagete",
+    "corazon_txt": "Dulce y cálido.",
+    "fondo": "Ambroxan · Vetiver · Cedro",
+    "fondo_txt": "Amaderado y limpio.",
+    "familia": "Cítrica · Gourmand",
+    "intensidad": "Alta · gran proyección",
+    "materias": [
+      {
+        "nombre": "Mandarina",
+        "detalle": "en gajos",
+        "en": "a peeled mandarin with a few loose segments"
+      },
+      {
+        "nombre": "Caramelo",
+        "detalle": "trozos",
+        "en": "a few pieces of soft golden caramel"
+      },
+      {
+        "nombre": "Haba tonka",
+        "detalle": "habas",
+        "en": "dark tonka beans"
+      },
+      {
+        "nombre": "Salvia",
+        "detalle": "hojas",
+        "en": "fresh sage leaves"
+      }
+    ],
+    "bottle": "src/odyssey-mandarin-sky.webp",
+    "scene": "scenes/odyssey-mandarin-sky.jpg",
+    "scene_bg": "white"
+  },
+  {
+    "slug": "the-most-wanted-intense",
+    "product_id": 387864189,
+    "name": "The Most Wanted Intense",
+    "brand": "Azzaro",
+    "reco": "Noches, citas y días de frío. Dulce, especiada y adictiva.",
+    "salida": "Cardamomo",
+    "salida_txt": "Especiada y vibrante.",
+    "corazon": "Toffee",
+    "corazon_txt": "Caramelo cremoso: es lo que más se siente.",
+    "fondo": "Madera de ámbar",
+    "fondo_txt": "Amaderado, cálido y profundo.",
+    "familia": "Ambarada · Especiada",
+    "intensidad": "Alta · muy duradero",
+    "materias": [
+      {
+        "nombre": "Cardamomo",
+        "detalle": "vainas",
+        "en": "green cardamom pods"
+      },
+      {
+        "nombre": "Toffee",
+        "detalle": "trozos",
+        "en": "a few pieces of toffee caramel"
+      },
+      {
+        "nombre": "Madera",
+        "detalle": "trozos",
+        "en": "small pieces of dark wood"
+      }
+    ],
+    "bottle": "src/the-most-wanted-intense.webp",
+    "scene": "scenes/the-most-wanted-intense.jpg",
+    "scene_bg": "white"
+  },
+  {
+    "slug": "9pm-night-out",
+    "product_id": 387864208,
+    "name": "9PM Night Out",
+    "brand": "Afnan",
+    "reco": "Salidas de noche y días de frío. Frutal, dulce y especiada: se hace notar.",
+    "salida": "Pitahaya · Bergamota · Coñac · Lavanda · Manzana",
+    "salida_txt": "Frutal, licorosa y aromática.",
+    "corazon": "Cardamomo · Mahonial · Gamuza · Toffee · Cedro",
+    "corazon_txt": "Especiado y goloso, con un toque de gamuza.",
+    "fondo": "Haba tonka · Akigalawood · Ambrofix · Pachulí",
+    "fondo_txt": "Amaderado, dulce y moderno.",
+    "familia": "Amaderada · Frutal",
+    "intensidad": "Muy alta · estela fuerte",
+    "materias": [
+      {
+        "nombre": "Pitahaya",
+        "detalle": "en mitades",
+        "en": "a halved pink dragon fruit"
+      },
+      {
+        "nombre": "Manzana roja",
+        "detalle": "en mitades",
+        "en": "a red apple, one half cut"
+      },
+      {
+        "nombre": "Cardamomo",
+        "detalle": "vainas",
+        "en": "green cardamom pods"
+      },
+      {
+        "nombre": "Toffee",
+        "detalle": "trozos",
+        "en": "a few pieces of toffee caramel"
+      }
+    ],
+    "bottle": "src/9pm-night-out.webp",
+    "scene": "scenes/9pm-night-out.jpg",
+    "scene_bg": "white"
+  },
+  {
+    "slug": "naxos",
+    "product_id": 387864220,
+    "name": "Naxos",
+    "brand": "Xerjoff",
+    "reco": "Noches, días de frío y ocasiones especiales. Miel, tabaco y vainilla.",
+    "salida": "Lavanda · Bergamota · Limón",
+    "salida_txt": "Aromática y cítrica.",
+    "corazon": "Miel · Canela · Jazmín sambac · Cachemira",
+    "corazon_txt": "Miel especiada, cálida y suave.",
+    "fondo": "Tabaco · Vainilla · Haba tonka",
+    "fondo_txt": "Tabaco dulce: es lo que queda en la piel.",
+    "familia": "Ambarada · Gourmand",
+    "intensidad": "Muy alta · muy duradero",
+    "materias": [
+      {
+        "nombre": "Lavanda",
+        "detalle": "ramitos",
+        "en": "fresh lavender sprigs"
+      },
+      {
+        "nombre": "Miel",
+        "detalle": "panal",
+        "en": "a piece of golden honeycomb"
+      },
+      {
+        "nombre": "Canela",
+        "detalle": "ramas",
+        "en": "cinnamon sticks"
+      },
+      {
+        "nombre": "Tabaco",
+        "detalle": "hojas",
+        "en": "dried tobacco leaves"
+      }
+    ],
+    "bottle": "src/naxos.webp",
+    "scene": "scenes/naxos.jpg",
+    "scene_bg": "white"
+  },
+  {
+    "slug": "fame",
+    "product_id": 387864235,
+    "name": "Fame",
+    "brand": "Rabanne",
+    "reco": "De día o de noche. Alegre, dulce y moderna.",
+    "salida": "Mango · Bergamota",
+    "salida_txt": "Frutal, jugosa y luminosa.",
+    "corazon": "Jazmín · Incienso",
+    "corazon_txt": "Jazmín cremoso con un toque de incienso.",
+    "fondo": "Vainilla · Sándalo",
+    "fondo_txt": "Suave, cremoso y avainillado.",
+    "familia": "Floral · Frutal",
+    "intensidad": "Alta · buena duración",
+    "materias": [
+      {
+        "nombre": "Mango",
+        "detalle": "en mitades",
+        "en": "a ripe mango cut in half"
+      },
+      {
+        "nombre": "Jazmín",
+        "detalle": "flores",
+        "en": "white jasmine flowers"
+      },
+      {
+        "nombre": "Vainilla",
+        "detalle": "vainas",
+        "en": "dark vanilla pods"
+      },
+      {
+        "nombre": "Sándalo",
+        "detalle": "madera",
+        "en": "small pieces of sandalwood"
+      }
+    ],
+    "bottle": "src/fame.webp",
+    "scene": "scenes/fame.jpg",
+    "scene_bg": "white"
+  },
+  {
+    "slug": "212-vip-rose",
+    "product_id": 387864243,
+    "name": "212 VIP Rosé",
+    "brand": "Carolina Herrera",
+    "reco": "Salidas, fiestas y ocasiones especiales. Chispeante, floral y muy femenina.",
+    "salida": "Champagne rosé · Pimienta rosa",
+    "salida_txt": "Chispeante y festiva.",
+    "corazon": "Flor de durazno · Rosa",
+    "corazon_txt": "Floral, frutal y femenino.",
+    "fondo": "Queenwood · Almizcle",
+    "fondo_txt": "Amaderado suave y almizclado.",
+    "familia": "Floral · Frutal",
+    "intensidad": "Media-alta · buena duración",
+    "materias": [
+      {
+        "nombre": "Rosa",
+        "detalle": "flor y pétalos",
+        "en": "a pink rose with a few loose petals"
+      },
+      {
+        "nombre": "Flor de durazno",
+        "detalle": "rama",
+        "en": "a small branch of pink peach blossoms"
+      },
+      {
+        "nombre": "Pimienta rosa",
+        "detalle": "granos",
+        "en": "a small pile of pink peppercorns"
+      }
+    ],
+    "bottle": "src/212-vip-rose.webp",
+    "scene": "scenes/212-vip-rose.jpg",
+    "scene_bg": "white"
+  },
+  {
+    "slug": "libre",
+    "product_id": 387864260,
+    "name": "Libre",
+    "brand": "Yves Saint Laurent",
+    "reco": "De día o de noche, todo el año. Elegante, floral y con carácter.",
+    "salida": "Lavanda · Mandarina · Grosella negra · Petitgrain",
+    "salida_txt": "Aromática y cítrica.",
+    "corazon": "Flor de azahar · Jazmín · Lavanda",
+    "corazon_txt": "Flores blancas con lavanda.",
+    "fondo": "Vainilla de Madagascar · Almizcle · Cedro · Ámbar gris",
+    "fondo_txt": "Vainilla cálida y envolvente.",
+    "familia": "Ambarada · Fougère",
+    "intensidad": "Alta · gran proyección",
+    "materias": [
+      {
+        "nombre": "Lavanda",
+        "detalle": "ramitos",
+        "en": "fresh lavender sprigs"
+      },
+      {
+        "nombre": "Flor de azahar",
+        "detalle": "flores",
+        "en": "white orange blossom flowers"
+      },
+      {
+        "nombre": "Mandarina",
+        "detalle": "en gajos",
+        "en": "a peeled mandarin with a few loose segments"
+      },
+      {
+        "nombre": "Vainilla",
+        "detalle": "vainas",
+        "en": "dark vanilla pods"
+      }
+    ],
+    "bottle": "src/libre.webp",
+    "scene": "scenes/libre.jpg",
     "scene_bg": "white"
   }
 ]

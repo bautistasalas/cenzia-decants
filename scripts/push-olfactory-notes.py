@@ -49,8 +49,19 @@ PLACEHOLDERS = {
 }
 
 
+RV_INI = "<!-- ======= RESEÑAS GENERALES (AL FINAL) + CTA ======= -->"
+RV_FIN = '  <div class="cta-final">'
+
+
+def sin_resenas(html):
+    """Saca las 47 reseñas y el formulario y deja el cierre (CTA). Para los productos cargados
+    después del 2026-11-16: el "4.8 (47 reseñas)" no se lleva a productos nuevos."""
+    i, j = html.index(RV_INI), html.index(RV_FIN)
+    return html[:i] + '<!-- ======= CTA ======= -->\n<div class="sec center">\n' + html[j:]
+
+
 def build(p):
-    html = base
+    html = base if p.get("resenas", True) else sin_resenas(base)
     for ph, key in PLACEHOLDERS.items():
         html = html.replace(ph, p[key])
     assert "{{" not in html, "quedó un placeholder sin completar"
