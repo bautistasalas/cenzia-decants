@@ -265,7 +265,10 @@ vía API con el scope actual del token — falta `write_scripts`).
   otra tanda, se suma ahí como una tanda nueva. El 2026-12-13 se sumó la
   segunda: la lista final de 1.145 frascos que se armó con él (la que llegó en
   las cajas del 10/12). Con las dos, al 13/12 no falta stock para ningún pedido
-  pagado.
+  pagado. My Way (8 del primer pedido) no llegó nunca: va en 0, y My Way y el
+  Combo Ella están sin stock en la tienda. Club de Nuit Intense Man no estaba en
+  el primer pedido: sus 25 llegaron en el segundo (los 2 vendidos antes salieron
+  de otro lado).
 - `python3 scripts/ventas-prive.py` compara lo encargado con lo vendido
   (pedidos pagados desde el 2026-11-04, combos abiertos en sus fragancias, con
   la composición vieja de Caballero e Intenso para los pedidos de antes del

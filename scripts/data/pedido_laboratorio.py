@@ -20,7 +20,7 @@ TANDAS = [
         "Y de Yves Saint Laurent": 16,
         "Eclaire de Lattafa": 8,
         "Flower de Kenzo": 8,
-        "My Way de Giorgio Armani": 8,
+        "My Way de Giorgio Armani": 0,  # encargó 8 y no llegó nunca (Bautista, 2026-12-13)
         "Power Of You de Emporio Armani": 10,
         "Althaïr de Parfums de Marly": 10,
         "Tobacco Vanille de Tom Ford": 10,
