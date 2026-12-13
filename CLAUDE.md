@@ -103,7 +103,7 @@ sitio para inferir esto, hay que definirlo con Bautista.
 | Ofertas | oculta | liquidación |
 | Combos | visible | bundles de varios decants (hija de Decants Originales; los combos Privé NO van acá) |
 | Cenzia Privé | visible | la línea Privé completa. URL `/extracto/` (el handle no se cambió para no romper links) |
-| ↳ Combos Cenzia Privé | visible | los 11 combos Privé, con subcategorías Masculino / Femenino. URL `/extracto/combos-extracto/` |
+| ↳ Combos Cenzia Privé | visible | los 12 combos Privé, con subcategorías Masculino / Femenino. URL `/extracto/combos-extracto/` |
 | ↳ Esencias Privé | visible | las 40 individuales (23 + 17 cargadas el 2026-12-13), con subcategorías Masculino / Femenino. URL `/extracto/extractos-individuales/` |
 | Extractos de Perfume | oculta, destacada en el home | productos de 60ML Esencia Privé — nombre de categoría interno, el cliente ve "Esencia Privé" (creada 2026-10-31) |
 
@@ -121,6 +121,14 @@ Patrón de nombre de producto:
   que sus tarjetas en `combo_notes.py` van escritas a mano y `ventas-prive.py`
   lo cuenta por el nombre. La foto que mandó Bautista decía "EXTRACTO" en la
   pastilla: se cambió por "CENZIA PRIVÉ" antes de subirla.
+- **Combo Prestige** (creado el 2026-12-14, id 387934045): Aventus, Baccarat
+  Rouge 540, Naxos, Erba Pura, Arabians Tonka y Born In Roma Intense, a
+  $124.900 (mismo precio que el Black, para testear dos combos de 6 con Los Más
+  Buscados de precio medio). Stock 15 (lo limita Aventus). La foto principal la
+  armamos nosotros (`combos-fotos/prestige/`: `grupo.py` compone los frascos y
+  el envase individual, `foto.html` los textos con el diseño de sus combos,
+  `combos-fotos/render.js` la saca). Sin las 47 reseñas: `"resenas": False` en
+  `combo_notes.py`, que `push-combo-descriptions.py` respeta.
 - **Combo Femme** desde el 2026-12-11: Donna Born In Roma (la común, frasco
   rosa; **no** la Intense, Bautista lo aclaró) en lugar de My Way (el
   laboratorio no la tiene), en la descripción, el SEO y la galería. Su placa
@@ -160,7 +168,7 @@ la imagen) sobre cada producto:
   tarjetas). El texto visible dice "Esencia Privé", nunca "Extracto".
 - Exclusiones (ej. futuras esencias no originales) se agregan por ID de
   producto en el mismo archivo.
-- Los 11 combos Privé no llevan pill (la foto ya dice "Cenzia Privé") y en su
+- Los 12 combos Privé no llevan pill (la foto ya dice "Cenzia Privé") y en su
   ficha el chip de descuento se reemplaza por "Ahorrás $X", con el monto
   escrito a mano por ID de producto (tachado − precio promocional).
 

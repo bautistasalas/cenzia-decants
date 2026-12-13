@@ -444,6 +444,7 @@
 .js-item-product[data-product-id="380863710"] .item-image::after,
 .js-item-product[data-product-id="380863743"] .item-image::after,
 .js-item-product[data-product-id="380863745"] .item-image::after,
+.js-item-product[data-product-id="387934045"] .item-image::after,
 .js-item-product[data-product-id="387582256"] .item-image::after,
 .row[data-store="product-image-379559574"]::after,
 .row[data-store="product-image-379559578"]::after,
@@ -455,6 +456,7 @@
 .row[data-store="product-image-380863710"]::after,
 .row[data-store="product-image-380863743"]::after,
 .row[data-store="product-image-380863745"]::after,
+.row[data-store="product-image-387934045"]::after,
 .row[data-store="product-image-387582256"]::after {
 	/* Sin badge: la propia foto del combo ya lleva el nombre de la linea
 	   ("Cenzia Prive") en el diseno, y la pill tapaba el nombre del combo
@@ -745,6 +747,7 @@ input.btn-add-to-cart.btn.btn-primary.btn-big {
 [data-store="product-price-380863710"]::before,
 [data-store="product-price-380863743"]::before,
 [data-store="product-price-380863745"]::before,
+[data-store="product-price-387934045"]::before,
 [data-store="product-price-387582256"]::before {
 	content: "\0025CF  Inspiradas en los perfumes originales\A \0025CF  8 a 10 horas de duraci\0000F3n\A \0025CF  Env\0000EDo gratis siempre";
 	display: block;
@@ -776,6 +779,7 @@ input.btn-add-to-cart.btn.btn-primary.btn-big {
 [data-store="product-price-380863710"] .js-offer-label,
 [data-store="product-price-380863743"] .js-offer-label,
 [data-store="product-price-380863745"] .js-offer-label,
+[data-store="product-price-387934045"] .js-offer-label,
 [data-store="product-price-387582256"] .js-offer-label {
 	font-size: 0 !important;
 }
@@ -789,6 +793,7 @@ input.btn-add-to-cart.btn.btn-primary.btn-big {
 [data-store="product-price-380863710"] .js-offer-label::after,
 [data-store="product-price-380863743"] .js-offer-label::after,
 [data-store="product-price-380863745"] .js-offer-label::after,
+[data-store="product-price-387934045"] .js-offer-label::after,
 [data-store="product-price-387582256"] .js-offer-label::after {
 	font-size: 11px;
 	font-weight: 800;
@@ -826,6 +831,9 @@ input.btn-add-to-cart.btn.btn-primary.btn-big {
 }
 [data-store="product-price-387582256"] .js-offer-label::after {
 	content: "Ahorr\0000E1s $20.100";
+}
+[data-store="product-price-387934045"] .js-offer-label::after {
+	content: "Ahorr\0000E1s $85.100";
 }
 
 /* ============================================================

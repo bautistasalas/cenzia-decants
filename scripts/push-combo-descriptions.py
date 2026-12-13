@@ -71,6 +71,12 @@ def build(combo):
     unit_price_txt = f"Desde {fmt_price(unit_price)} c/u"
 
     html = base
+    if not combo.get("resenas", True):
+        # Combos cargados después del 2026-11-16: sin las 47 reseñas ni el formulario (no se llevan
+        # a productos nuevos); queda el cierre (CTA).
+        i = html.index("<!-- ======= RESEÑAS GENERALES (AL FINAL) + CTA ======= -->")
+        j = html.index('  <div class="cta-final">')
+        html = html[:i] + '<!-- ======= CTA ======= -->\n<div class="sec center">\n' + html[j:]
     html = html.replace("{{OLF_TRACK}}", track_html)
     html = html.replace("{{OLF_DOTS}}", dots_html)
     html = html.replace("{{COMBO_QTY_TXT}}", NUM_WORDS.get(qty, str(qty)))

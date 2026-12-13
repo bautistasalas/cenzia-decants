@@ -59,9 +59,10 @@ def api(method, path, body=None, _try=0):
 
 def cards_of(combo):
     """Placas del combo, en el orden de su descripción."""
+    # las fragancias sin placa (ej. Baccarat Rouge 540, sin foto de escena) se saltean
     if "frags" in combo:
-        return [BY_ID[fid] for fid in combo["frags"]]
-    return [BY_NAME[c["name"]] for c in combo["cards"]]
+        return [BY_ID[fid] for fid in combo["frags"] if fid in BY_ID]
+    return [BY_NAME[c["name"]] for c in combo["cards"] if c["name"] in BY_NAME]
 
 
 def gallery(pid):

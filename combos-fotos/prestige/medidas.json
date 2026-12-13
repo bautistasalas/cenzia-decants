@@ -1,0 +1,50 @@
+{
+ "aventus": {
+  "base": 812,
+  "left": 16,
+  "right": 467,
+  "top": 24,
+  "H": 842,
+  "W": 482
+ },
+ "naxos": {
+  "base": 824,
+  "left": 22,
+  "right": 379,
+  "top": 23,
+  "H": 854,
+  "W": 402
+ },
+ "born-in-roma-intense": {
+  "base": 1658,
+  "left": 0,
+  "right": 922,
+  "top": 40,
+  "H": 1753,
+  "W": 923
+ },
+ "arabians-tonka": {
+  "base": 1728,
+  "left": 0,
+  "right": 629,
+  "top": 39,
+  "H": 1786,
+  "W": 674
+ },
+ "erba-pura": {
+  "base": 1692,
+  "left": 39,
+  "right": 764,
+  "top": 40,
+  "H": 1739,
+  "W": 809
+ },
+ "baccarat-rouge-540": {
+  "base": 1486,
+  "left": 10,
+  "right": 809,
+  "top": 48,
+  "H": 1670,
+  "W": 810
+ }
+}

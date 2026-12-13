@@ -20,6 +20,9 @@ DISPLAY = {
     379371172: ("Ombré Leather", "Tom Ford"),
     379371171: ("Good Girl", "Carolina Herrera"),
     379371165: ("Donna Born In Roma Intense", "Valentino"),
+    387864146: ("Aventus", "Creed"),
+    387864229: ("Baccarat Rouge 540", "Maison Francis Kurkdjian"),
+    387864220: ("Naxos", "Xerjoff"),
 }
 
 # reseña breve en tono humano (mood/ocasión), no la "tag" técnica de olf_data
@@ -33,6 +36,9 @@ BLURB = {
     379371172: "Cuero floral elegante y distinto, para looks sofisticados.",
     379371171: "Dulce y gourmand, femenina y con muchísima proyección.",
     379371165: "Floral ambarado y sensual, ideal para la noche.",
+    387864146: "Frutal y ahumada, elegante y con mucha presencia: el clásico del nicho.",
+    387864229: "Ambarada y luminosa, con una estela inconfundible: la más buscada del nicho.",
+    387864220: "Miel, tabaco y vainilla: cálida, elegante y de larga duración.",
 }
 
 def notes_for(pid):
@@ -159,5 +165,15 @@ COMBOS = [
             {"brand": "Dior", "name": "Sauvage Eau de Parfum", "blurb": "Fresca y versátil, el clásico infalible para cualquier ocasión.", "salida": "Bergamota de Calabria", "corazon": "Pimienta de Sichuan, Lavanda, Anís estrellado", "fondo": "Ambroxan, Vainilla"},
             {"brand": "Yves Saint Laurent", "name": "Y", "blurb": "Fresca y prolija, de manzana y salvia: para la oficina y el día a día, y también rinde de noche.", "salida": "Bergamota, Manzana, Jengibre", "corazon": "Salvia, Bayas de enebro, Geranio", "fondo": "Madera de ámbar, Haba tonka, Cedro"},
         ],
+    },
+    {
+        # Creado el 2026-12-14 (pedido de Bautista: Aventus, Baccarat Rouge 540 y Naxos "van 100%", más
+        # Born In Roma Intense, Arabians Tonka y Erba Pura). Mismo precio que el Black, para testear.
+        "id": 387934045,
+        "slug": "prestige",
+        "name": "Prestige",
+        "price": 124900,
+        "frags": [387864146, 387864229, 387864220, 378156477, 378156488, 378156482],
+        "resenas": False,
     },
 ]
