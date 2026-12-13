@@ -636,7 +636,7 @@
   },
   {
     "slug": "donna-born-in-roma",
-    "product_id": null,
+    "product_id": 387865074,
     "name": "Donna Born In Roma",
     "brand": "Valentino",
     "reco": "Uso diario y salidas, todo el año. Es floral y dulce, femenina sin ser pesada.",
@@ -1367,6 +1367,41 @@
     ],
     "bottle": "src/libre.webp",
     "scene": "scenes/libre.jpg",
+    "scene_bg": "white"
+  },
+  {
+    "slug": "armani-code-eau-de-parfum",
+    "product_id": 387865057,
+    "name": "Armani Code",
+    "brand": "Giorgio Armani",
+    "reco": "Citas, oficina y salidas. Elegante y versátil, dulce sin exagerar.",
+    "salida": "Mandarina verde",
+    "salida_txt": "Cítrica y chispeante.",
+    "corazon": "Nuez moscada",
+    "corazon_txt": "Especiado y cálido.",
+    "fondo": "Haba tonka",
+    "fondo_txt": "Dulce, cremoso y envolvente.",
+    "familia": "Aromática · Fougère",
+    "intensidad": "Alta · buena duración",
+    "materias": [
+      {
+        "nombre": "Mandarina verde",
+        "detalle": "enteras",
+        "en": "green mandarins, one peeled"
+      },
+      {
+        "nombre": "Nuez moscada",
+        "detalle": "enteras",
+        "en": "whole nutmegs, one cut in half"
+      },
+      {
+        "nombre": "Haba tonka",
+        "detalle": "habas",
+        "en": "dark tonka beans"
+      }
+    ],
+    "bottle": "src/armani-code-eau-de-parfum.webp",
+    "scene": "scenes/armani-code-eau-de-parfum.jpg",
     "scene_bg": "white"
   }
 ]

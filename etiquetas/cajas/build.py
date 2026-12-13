@@ -31,7 +31,7 @@ ETIQUETAS = [
     ],
     [
         (7, [("Arabians Tonka", "Montale")]),
-        (8, [("Arabians Tonka", "Montale"), ("Power Of You", "Emporio Armani"), ("Donna Born In Roma Intense", "Valentino")]),
+        (8, [("Arabians Tonka", "Montale"), ("Power Of You", "Emporio Armani"), ("Donna Born In Roma", "Valentino")]),
         (9, [("Eclaire", "Lattafa"), ("Arabians Tonka", "Montale"), ("Erba Pura", "Xerjoff")]),
     ],
     [

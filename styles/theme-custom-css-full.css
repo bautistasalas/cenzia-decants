@@ -387,6 +387,9 @@
 .js-item-product[data-product-id="387864243"] .item-image::after,
 .js-item-product[data-product-id="387864254"] .item-image::after,
 .js-item-product[data-product-id="387864260"] .item-image::after,
+.js-item-product[data-product-id="387865037"] .item-image::after,
+.js-item-product[data-product-id="387865057"] .item-image::after,
+.js-item-product[data-product-id="387865074"] .item-image::after,
 .js-item-product[data-product-id="380478136"] .item-image::after,
 .row[data-store="product-image-378156477"]::after,
 .row[data-store="product-image-378156482"]::after,
@@ -424,6 +427,9 @@
 .row[data-store="product-image-387864243"]::after,
 .row[data-store="product-image-387864254"]::after,
 .row[data-store="product-image-387864260"]::after,
+.row[data-store="product-image-387865037"]::after,
+.row[data-store="product-image-387865057"]::after,
+.row[data-store="product-image-387865074"]::after,
 .row[data-store="product-image-380478136"]::after {
 	content: "60ML Esencia Privé";
 }
@@ -564,6 +570,9 @@
 [data-store="product-price-387864243"] .js-offer-label,
 [data-store="product-price-387864254"] .js-offer-label,
 [data-store="product-price-387864260"] .js-offer-label,
+[data-store="product-price-387865037"] .js-offer-label,
+[data-store="product-price-387865057"] .js-offer-label,
+[data-store="product-price-387865074"] .js-offer-label,
 [data-store="product-price-380478136"] .js-offer-label {
 	display: none !important;
 }
@@ -713,6 +722,9 @@ input.btn-add-to-cart.btn.btn-primary.btn-big {
 [data-store="product-price-387864243"]::before,
 [data-store="product-price-387864254"]::before,
 [data-store="product-price-387864260"]::before,
+[data-store="product-price-387865037"]::before,
+[data-store="product-price-387865057"]::before,
+[data-store="product-price-387865074"]::before,
 [data-store="product-price-380478136"]::before {
 	content: "● Inspirada en el perfume original\A ● 8 a 10 horas de duración\A ● Envío a todo el país";
 	display: block;

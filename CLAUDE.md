@@ -104,7 +104,7 @@ sitio para inferir esto, hay que definirlo con Bautista.
 | Combos | visible | bundles de varios decants (hija de Decants Originales; los combos Privé NO van acá) |
 | Cenzia Privé | visible | la línea Privé completa. URL `/extracto/` (el handle no se cambió para no romper links) |
 | ↳ Combos Cenzia Privé | visible | los 11 combos Privé, con subcategorías Masculino / Femenino. URL `/extracto/combos-extracto/` |
-| ↳ Esencias Privé | visible | las 37 individuales (23 + 14 cargadas el 2026-12-13), con subcategorías Masculino / Femenino. URL `/extracto/extractos-individuales/` |
+| ↳ Esencias Privé | visible | las 40 individuales (23 + 17 cargadas el 2026-12-13), con subcategorías Masculino / Femenino. URL `/extracto/extractos-individuales/` |
 | Extractos de Perfume | oculta, destacada en el home | productos de 60ML Esencia Privé — nombre de categoría interno, el cliente ve "Esencia Privé" (creada 2026-10-31) |
 
 Patrón de nombre de producto:
@@ -212,7 +212,7 @@ vía API con el scope actual del token — falta `write_scripts`).
 
 ## Descripciones de producto Cenzia Privé
 
-- Plantillas: `product-descriptions/extractos.html` (37 individuales) y
+- Plantillas: `product-descriptions/extractos.html` (40 individuales) y
   `product-descriptions/combos.html` (10 combos). Datos por producto en
   `scripts/data/olfactory-notes.py` y `scripts/data/combo_notes.py`.
 - Generadores: `scripts/push-olfactory-notes.py` y
@@ -237,14 +237,19 @@ vía API con el scope actual del token — falta `write_scripts`).
   Bautista: su frasco de marca al lado de nuestro envase individual): Aventus,
   Man In Black, Eros Eau de Parfum, Liquid Brun, Odyssey Mandarin Sky, The Most
   Wanted Intense, 212 VIP Black, 9PM Night Out, Naxos, Baccarat Rouge 540,
-  Fame, 212 VIP Rosé, L'Interdit y Libre, a $35.000 ("cargándolas con el
+  Fame, 212 VIP Rosé, L'Interdit, Libre, Asad Elixir, Armani Code Eau de
+  Parfum y Donna Born In Roma (la común), a $35.000 ("cargándolas con el
   precio regular en 35k"). En `olfactory-notes.py` llevan `"resenas": False`:
   `push-olfactory-notes.py` les saca el bloque de las 47 reseñas, y en el CSS
   tampoco tienen el "4.8 (47 reseñas)". Las notas son las de las placas de sus
   decants; las de 212 VIP Black, Baccarat Rouge 540 (la foto es el Extrait:
   notas del Extrait) y L'Interdit (EDP 2018), de la pirámide publicada.
-  Faltan Armani Code y Asad Elixir: las fotos llegaron solo para ver, no como
-  archivo.
+  Las notas de Asad Elixir son las que publica Lattafa (Scento, Notino).
+- **Donna Born In Roma:** a Bautista le llegó la común, no la Intense ("me
+  llegó el donna no el intense", 2026-12-13). La caja 8 decía Intense y se
+  corrigió en `etiquetas/cajas/build.py` (la etiqueta impresa sigue diciendo
+  Intense). La Esencia "Donna Born In Roma Intense" (379371165) sigue
+  publicada aunque no figura en ningún pedido al laboratorio.
 
 ## Stock y reposición de Cenzia Privé
 
@@ -276,7 +281,8 @@ vía API con el scope actual del token — falta `write_scripts`).
   nueva) y `FUENTES.md` (origen de cada imagen y cómo se bajan del Canva de
   Bautista en tamaño completo).
 - Hay placa con foto final para cada Esencia Privé salvo 212 VIP Black,
-  Baccarat Rouge 540 y L'Interdit (cargadas el 2026-12-13 sin foto de escena).
+  Baccarat Rouge 540, L'Interdit y Asad Elixir (cargadas el 2026-12-13 sin
+  foto de escena).
   Aprobó el diseño sobre la de Born In Roma Intense ("tenés que hacerlas
   así", 2026-11-20).
 - **Formato que pide Bautista para toda foto de la tienda: 1:1 y fondo blanco
