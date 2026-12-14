@@ -1,0 +1,15 @@
+# Campaña de las fiestas 2026 — instrucciones para armar los envíos en Perfit
+
+Tres campañas, a la lista de **todos los clientes** de la tienda (la que se sincroniza desde Tienda Nube).
+Cada una lleva el HTML de esta carpeta tal cual (editor de código / "pegar HTML"). No cambiar textos ni precios.
+Perfit agrega solo el link para darse de baja: dejarlo.
+
+| # | Archivo | Envío | Asunto | Preheader (texto de vista previa) |
+|---|---|---|---|---|
+| 1 | 1-novedades.html | Lunes 15/12, 10:00 (hora Argentina) | Llegaron 17 fragancias nuevas a Cenzia Privé | Aventus, Baccarat Rouge 540, Naxos y 14 más. Pedí antes del martes 16 para tenerlo en las fiestas. |
+| 2 | 2-regalos.html | Jueves 18/12, 10:00 | Regalá 6 perfumes por lo que sale uno | Combos de 6 Esencias de 60 ml desde $124.900. Si pedís antes del lunes 22, llega para Año Nuevo. |
+| 3 | 3-vacaciones.html | Sábado 27/12, 10:00 | Tu perfume para las vacaciones | Fragancias frescas en frascos de 60 ml que entran en el equipaje de mano. |
+
+- Remitente: Cenzia (cenziadecants@gmail.com, o el remitente verificado que ya use la cuenta).
+- Los links ya llevan `utm_campaign=fiestas-2026-1`, `-2` y `-3` para medir cada envío.
+- Antes de programar, mandar una prueba a la casilla de Bautista y revisar que se vean las fotos.

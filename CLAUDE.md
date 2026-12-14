@@ -507,6 +507,13 @@ vía API con el scope actual del token — falta `write_scripts`).
   `status=open`, `payment_status=paid`, `shipping_status` `unpacked` o
   `unshipped`, email y primer nombre) y no se versionan.
 
+- `emails/perfit/fiestas.py` (2026-12-14): campaña de las fiestas para todos los
+  clientes, solo Cenzia Privé. Tres mails: novedades + Combo Prestige (lunes
+  15/12), regalos de fin de año con combos para él y para ella (jueves 18/12) y
+  vacaciones con el Combo Verano (sábado 27/12), a las 10 h. Asuntos, preheaders
+  y horarios en `fiestas/PARA-PERFIT.md`. Fotos y links salen de la tienda al
+  14/12 (algunas son .webp: no se ven en Outlook de escritorio).
+
 ## Lista de precios de perfumes enteros (propuesta, sin cargar)
 
 - Bautista compró 38 frascos (12 perfumes, US$ 3.335,50) y pidió una lista de
