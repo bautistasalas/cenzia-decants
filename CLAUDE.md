@@ -57,6 +57,13 @@ categoría, anuncio ni pieza. Textos para Instagram y regla de anuncios en
 Notas de la llamada con su mentor de e-commerce (2026-12-16: renovar más
 creativos con un banco de crudos, placas de oferta diarias, campañas Bid Cap,
 pop-up de mails, ordenar lo fiscal) en `redes/mentoria-2026-12-16.md`.
+Las placas de anuncios las hace Gemini (decisión del 2026-12-16), con el brief
+"Brief de placas para Gemini — Cenzia" (Claude Docs:
+https://claude.ai/artifact/D6xg4AvdVCKxHPSueapNF5): qué vendemos, nombres,
+precios de combos al 16/12, reglas de Meta, cómo adaptar referencias de otros
+rubros, 10 placas por día y una memoria de aprendizaje. Si cambian precios o
+condiciones, actualizarlo ahí. Guiones, edición y placas van en otros chats;
+acá, la lista de crudos (`redes/banco-de-crudos.md`) y las tareas.
 
 ## Colores (extraídos del tema en vivo)
 
