@@ -59,7 +59,9 @@ creativos con un banco de crudos, placas de oferta diarias, campañas Bid Cap,
 pop-up de mails, ordenar lo fiscal) en `redes/mentoria-2026-12-16.md`.
 Las placas de anuncios las hace Gemini (decisión del 2026-12-16), con el brief
 "Brief de placas para Gemini — Cenzia" (Claude Docs:
-https://claude.ai/artifact/D6xg4AvdVCKxHPSueapNF5): qué vendemos, nombres,
+https://claude.ai/artifact/D6xg4AvdVCKxHPSueapNF5; copia en su Google Drive como
+Google Doc, id 1AE_SGDeL5a_M5NNzSY7GfN3h2gueVFtJ_sifDqAbKQQ, para dárselo a
+Gemini): qué vendemos, nombres,
 precios de combos al 16/12, reglas de Meta, cómo adaptar referencias de otros
 rubros, 10 placas por día y una memoria de aprendizaje. Si cambian precios o
 condiciones, actualizarlo ahí. Guiones, edición y placas van en otros chats;
