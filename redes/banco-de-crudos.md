@@ -18,6 +18,19 @@ ahora).
   en cuadro** (Meta ya rechazó un anuncio por "Falsificaciones"). Decants y
   Privé en carpetas separadas: no van en el mismo video.
 
+## Primera tanda: Cenzia Privé, 7 carpetas (pedido de Bautista, 2026-12-16)
+
+Arranca solo con Privé y en 7 carpetas; el resto de la lista de abajo queda
+para más adelante.
+
+1. `1-unboxing`
+2. `2-combos`
+3. `3-spray`
+4. `4-liquido`
+5. `5-aplicacion-y-duracion`
+6. `6-reacciones`
+7. `7-pedidos-y-stock`
+
 ## Carpetas
 
 ### Ganchos (los primeros 2 segundos)
