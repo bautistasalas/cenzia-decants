@@ -512,7 +512,12 @@ vía API con el scope actual del token — falta `write_scripts`).
   15/12), regalos de fin de año con combos para él y para ella (jueves 18/12) y
   vacaciones con el Combo Verano (sábado 27/12), a las 10 h. Asuntos, preheaders
   y horarios en `fiestas/PARA-PERFIT.md`. Fotos y links salen de la tienda al
-  14/12 (algunas son .webp: no se ven en Outlook de escritorio).
+  14/12 (algunas son .webp: no se ven en Outlook de escritorio). El mail 1 trajo
+  un solo pedido por su link (sin pagar), así que el 2 se rehízo el 16/12 con el
+  cupón **NAVIDAD10** (id 80710530, creado por API con el OK de Bautista): 10% en
+  la categoría Cenzia Privé (combos incluidos), del 18/12 00:00 al 24/12 23:59,
+  sin combinarse con otros cupones, sin mínimo. Se suma al 10% por
+  transferencia (~19% en total).
 
 ## Lista de precios de perfumes enteros (propuesta, sin cargar)
 

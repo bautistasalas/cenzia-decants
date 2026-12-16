@@ -7,7 +7,7 @@ Perfit agrega solo el link para darse de baja: dejarlo.
 | # | Archivo | Envío | Asunto | Preheader (texto de vista previa) |
 |---|---|---|---|---|
 | 1 | 1-novedades.html | Lunes 15/12, 10:00 (hora Argentina) | Llegaron 17 fragancias nuevas a Cenzia Privé | Aventus, Baccarat Rouge 540, Naxos y 14 más. Pedí antes del martes 16 para tenerlo en las fiestas. |
-| 2 | 2-regalos.html | Jueves 18/12, 10:00 | Regalá 6 perfumes por lo que sale uno | Combos de 6 Esencias de 60 ml desde $124.900. Si pedís antes del lunes 22, llega para Año Nuevo. |
+| 2 | 2-regalos.html | Jueves 18/12, 10:00 | Tu regalo de Navidad: 10% OFF hasta el 24 | Con el código NAVIDAD10 tenés 10% en toda la línea Cenzia Privé, combos incluidos. Válido hasta el 24/12. |
 | 3 | 3-vacaciones.html | Sábado 27/12, 10:00 | Tu perfume para las vacaciones | Fragancias frescas en frascos de 60 ml que entran en el equipaje de mano. |
 
 - Remitente: Cenzia (cenziadecants@gmail.com, o el remitente verificado que ya use la cuenta).

@@ -73,10 +73,12 @@ MAILS = {
     ),
     '2-regalos': dict(
         n=2,
-        asunto='Regalá 6 perfumes por lo que sale uno',
-        preheader='Combos de 6 Esencias de 60 ml desde $124.900. Si pedís antes del lunes 22, llega para Año Nuevo.',
+        asunto='Tu regalo de Navidad: 10% OFF hasta el 24',
+        preheader='Con el código NAVIDAD10 tenés 10% en toda la línea Cenzia Privé, combos incluidos. Válido hasta el 24/12.',
         etiqueta='REGALOS DE FIN DE AÑO',
         h1='Regalá 6 perfumes por lo que sale uno',
+        cupon=('NAVIDAD10', '10% OFF en toda la línea Cenzia Privé, combos incluidos',
+               'Válido hasta el miércoles 24/12. Ingresalo al finalizar la compra.'),
         intro=['Un perfume de diseñador sale entre $300.000 y $1.000.000. Con un combo de Cenzia Privé regalás seis '
                'Esencias de 60 ml, una para cada ocasión, por mucho menos.'],
         destacado=None,
@@ -174,6 +176,17 @@ def destacado(d, n):
                  precio(tachado, final), boton('Quiero el ' + nombre, href))
 
 
+def cupon(c):
+    codigo, arriba, abajo = c
+    return ('<tr><td class="pad" style="background-color:#ffffff; padding:4px 40px 18px;">'
+            '<table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%%" '
+            'style="border:2px dashed #0d161f; border-radius:14px;"><tr><td align="center" style="padding:20px 16px 22px;">'
+            '<div style="%s font-size:14px; line-height:1.5; color:#4f5a66;">%s</div>'
+            '<div style="%s font-size:34px; font-weight:700; letter-spacing:3px; color:#0d161f; margin:8px 0 6px;">%s</div>'
+            '<div style="%s font-size:12px; line-height:1.5; color:#7a8694;">%s</div>'
+            '</td></tr></table></td></tr>') % (F_TXT, arriba, F_TIT, codigo, F_TXT, abajo)
+
+
 PLANTILLA = '''<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
 <html xmlns="https://www.w3.org/1999/xhtml" lang="es">
 <head>
@@ -218,7 +231,7 @@ PLANTILLA = '''<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "h
       {intro}
     </td>
   </tr>
-{destacado}{grilla}{grilla2}{lista}
+{cupon}{destacado}{grilla}{grilla2}{lista}
   <tr>
     <td class="pad" style="background-color:#ffffff; padding:14px 40px 22px;">
       <table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%">
@@ -278,6 +291,7 @@ def armar(m):
     return PLANTILLA.format(
         asunto=m['asunto'], preheader=m['preheader'], logo=LOGO, wa=WA, f_txt=F_TXT, f_tit=F_TIT,
         etiqueta=m['etiqueta'], h1=m['h1'], intro='\n      '.join(P % t for t in m['intro']),
+        cupon=cupon(m['cupon']) if m.get('cupon') else '',
         destacado=destacado(m['destacado'], n) if m.get('destacado') else '',
         grilla=grilla(m['grilla_titulo'], m['grilla'], n),
         grilla2=grilla(m['grilla2_titulo'], m['grilla2'], n) if m.get('grilla2') else '',
