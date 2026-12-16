@@ -1,6 +1,6 @@
 # Campaña de las fiestas 2026 — instrucciones para armar los envíos en Perfit
 
-Tres campañas, a la lista de **todos los clientes** de la tienda (la que se sincroniza desde Tienda Nube).
+Tres campañas (al 16/12 solo la 1 está enviada; la 2 y la 3 están para cargar), a la lista de **todos los clientes** de la tienda (la que se sincroniza desde Tienda Nube).
 Cada una lleva el HTML de esta carpeta tal cual (editor de código / "pegar HTML"). No cambiar textos ni precios.
 Perfit agrega solo el link para darse de baja: dejarlo.
 

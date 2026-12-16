@@ -510,7 +510,8 @@ vía API con el scope actual del token — falta `write_scripts`).
 - `emails/perfit/fiestas.py` (2026-12-14): campaña de las fiestas para todos los
   clientes, solo Cenzia Privé. Tres mails: novedades + Combo Prestige (lunes
   15/12), regalos de fin de año con combos para él y para ella (jueves 18/12) y
-  vacaciones con el Combo Verano (sábado 27/12), a las 10 h. Asuntos, preheaders
+  vacaciones con el Combo Verano (sábado 27/12), a las 10 h. Solo el 1 se subió
+  a Perfit (el 2 y el 3 no están cargados ni programados: los sube Bautista). Asuntos, preheaders
   y horarios en `fiestas/PARA-PERFIT.md`. Fotos y links salen de la tienda al
   14/12 (algunas son .webp: no se ven en Outlook de escritorio). El mail 1 trajo
   un solo pedido por su link (sin pagar), así que el 2 se rehízo el 16/12 con el
