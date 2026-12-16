@@ -54,6 +54,9 @@ descripciones. No prometer "stock permanente" salvo que él lo pida.
 categoría, anuncio ni pieza. Textos para Instagram y regla de anuncios en
 `redes/instagram-y-anuncios.md`; memoria del chatbot en
 `chatbot/memoria-ia.txt` (Bautista la pega a mano en el bot).
+Notas de la llamada con su mentor de e-commerce (2026-12-16: renovar más
+creativos con un banco de crudos, placas de oferta diarias, campañas Bid Cap,
+pop-up de mails, ordenar lo fiscal) en `redes/mentoria-2026-12-16.md`.
 
 ## Colores (extraídos del tema en vivo)
 
