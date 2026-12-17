@@ -178,6 +178,21 @@ Patrón de nombre de producto:
   `combos-fotos/signature/referencia-frascos.jpg`. Cuando se publique, ocultar
   el Black (antes, cambiar sus anuncios).
 
+- **Combos nuevos de hombre (2026-12-17, sin publicar hasta tener foto
+  principal, que hace Bautista con IA):** con perfumes que no estaban en ningún
+  combo, para que no se parezcan a los de siempre (pedido de él). Fiesta
+  389073846 (212 VIP Black, Armani Code EDP, Man In Black; $84.900, stock 7),
+  Nicho 389073847 (Baccarat Rouge 540, Althaïr, Tobacco Vanille; $84.900,
+  stock 5), Árabe 389073850 (Liquid Brun, Bharara King, 9PM Night Out, Asad
+  Elixir; $99.900, stock 5) e Impacto 389073856 (Sauvage Elixir, The Most
+  Wanted Intense, Scandal Pour Homme, Man In Black; $99.900, stock 8; se llama
+  así porque "Intenso" ya existe). Man In Black se repite en Fiesta e Impacto
+  a propósito ("meté alguno repetido"). Stock del combo limitado por la Esencia
+  con menos frascos. Descripción, SEO, CSS y placas listos; faltan las placas de
+  212 VIP Black, Baccarat Rouge 540 y Asad Elixir (sin foto de escena). Un combo
+  "Fresh" (Bleu de Chanel, Club de Nuit, Odyssey, Eros EDP) se propuso y él lo
+  descartó.
+
 En los productos Privé el campo `brand` es "Cenzia Privé" (no la marca
 original) y el título SEO sigue el formato
 `Inspirado en {Perfume} de {Marca} | Cenzia Privé 60 ml`.

@@ -24,6 +24,18 @@ DISPLAY = {
     389053115: ("Le Male Elixir Absolu", "JPG"),
     387864229: ("Baccarat Rouge 540", "Maison Francis Kurkdjian"),
     387864220: ("Naxos", "Xerjoff"),
+    387864201: ("212 VIP Black", "Carolina Herrera"),
+    387865057: ("Armani Code Eau de Parfum", "Giorgio Armani"),
+    387864156: ("Man In Black", "Bvlgari"),
+    380476586: ("Althaïr", "Parfums de Marly"),
+    380476591: ("Tobacco Vanille", "Tom Ford"),
+    387864171: ("Liquid Brun", "French Avenue"),
+    380474214: ("Bharara King", "Bharara"),
+    387864208: ("9PM Night Out", "Afnan"),
+    387865037: ("Asad Elixir", "Lattafa"),
+    380478134: ("Sauvage Elixir", "Dior"),
+    387864189: ("The Most Wanted Intense", "Azzaro"),
+    380474223: ("Scandal Pour Homme", "Jean Paul Gaultier"),
 }
 
 # reseña breve en tono humano (mood/ocasión), no la "tag" técnica de olf_data
@@ -41,6 +53,18 @@ BLURB = {
     387864146: "Frutal y ahumada, elegante y con mucha presencia: el clásico del nicho.",
     387864229: "Ambarada y luminosa, con una estela inconfundible: la más buscada del nicho.",
     387864220: "Miel, tabaco y vainilla: cálida, elegante y de larga duración.",
+    387864201: "Aromática y con vainilla negra: el clásico de las salidas de noche.",
+    387865057: "Elegante y versátil, con tonka y nuez moscada: va del día a la noche.",
+    387864156: "Ron, especias y cuero: cálida, intensa y con mucha presencia.",
+    380476586: "Cítrica y especiada sobre vainilla y praliné: refinada y muy envolvente.",
+    380476591: "Tabaco dulce y especiado: densa, cálida y de lujo.",
+    387864171: "Vainilla especiada con canela y praliné: golosa y muy duradera.",
+    380474214: "Cítricos dulces sobre ámbar y vainilla: la árabe más buscada.",
+    387864208: "Pitahaya, coñac y toffee: frutal, dulce y para la noche.",
+    387865037: "Pimienta, tabaco y vainilla con incienso: potente y con mucha estela.",
+    380478134: "Especiada e intensa, con fondo de regaliz y maderas: pura presencia.",
+    387864189: "Cardamomo y toffee sobre madera de ámbar: dulce, intensa y seductora.",
+    380474223: "Dulce y amaderada, con un giro gourmand: ideal para la noche.",
 }
 
 def notes_for(pid):
@@ -185,6 +209,42 @@ COMBOS = [
         "name": "Prestige",
         "price": 124900,
         "frags": [387864146, 387864229, 387864220, 378156477, 378156488, 378156482],
+        "resenas": False,
+    },
+    {
+        # 2026-12-17: combos nuevos de hombre, con perfumes que no estaban en ningún combo
+        "id": 389073846,
+        "slug": "fiesta",
+        "name": "Fiesta",
+        "price": 84900,
+        "frags": [387864201, 387865057, 387864156],
+        "resenas": False,
+    },
+    {
+        # 2026-12-17: combos nuevos de hombre, con perfumes que no estaban en ningún combo
+        "id": 389073847,
+        "slug": "nicho",
+        "name": "Nicho",
+        "price": 84900,
+        "frags": [387864229, 380476586, 380476591],
+        "resenas": False,
+    },
+    {
+        # 2026-12-17: combos nuevos de hombre, con perfumes que no estaban en ningún combo
+        "id": 389073850,
+        "slug": "arabe",
+        "name": "Árabe",
+        "price": 99900,
+        "frags": [387864171, 380474214, 387864208, 387865037],
+        "resenas": False,
+    },
+    {
+        # 2026-12-17: combos nuevos de hombre, con perfumes que no estaban en ningún combo
+        "id": 389073856,
+        "slug": "impacto",
+        "name": "Impacto",
+        "price": 99900,
+        "frags": [380478134, 387864189, 380474223, 387864156],
         "resenas": False,
     },
 ]
