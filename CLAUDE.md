@@ -172,7 +172,9 @@ Patrón de nombre de producto:
   fragancia quede debajo de $19.000). Referencia de la competencia: Aura
   Fragancias vende un combo de 8 a $160.000, pero pauta en TikTok, no en Meta.
   Ya tiene descripción (sin reseñas), SEO, las 8 placas y el CSS ("Ahorrás
-  $110.100"). La foto la hace Bautista con IA; la referencia de frascos está en
+  $110.100"). La foto la hizo Bautista con IA (Runway) y la lista "Inspirados en" se la puso
+  `combos-fotos/signature/foto.html` sobre `base.webp`; ya es la foto principal.
+  Referencia de frascos en
   `combos-fotos/signature/referencia-frascos.jpg`. Cuando se publique, ocultar
   el Black (antes, cambiar sus anuncios).
 
