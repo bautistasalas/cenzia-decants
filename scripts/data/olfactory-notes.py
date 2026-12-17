@@ -544,4 +544,18 @@ PRODUCTS = [
         "intensidad": "Media-alta · buena duración",
         "resenas": False,
     },
+    {
+        "id": 389053115,
+        "insp": "Le Male Elixir Absolu de JPG",
+        "tag": "Ciruela y canela con lavanda sobre un fondo de tonka y resinas",
+        "salida": "Ciruela · Canela · Cardamomo · Bergamota",
+        "corazon": "Lavanda · Davana · Artemisa",
+        "fondo": "Haba tonka · Benjuí · Pachulí · Labdanum",
+        "desc": "La versión más intensa de la familia: arranca frutal y especiada, con ciruela y canela, pasa por la lavanda de siempre y termina en un fondo dulce y resinoso de tonka y benjuí. Para la noche y los días de frío.",
+        "genero": "Masculino",
+        "familia": "Amaderada · Aromática",
+        "ideal": "Otoño-invierno, noche",
+        "intensidad": "Muy alta · estela fuerte",
+        "resenas": False,
+    },
 ]

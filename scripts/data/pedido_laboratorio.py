@@ -56,6 +56,10 @@ TANDAS = [
         "9PM Night Out de Afnan": 10,
         "Asad Elixir de Lattafa": 5,
     }),
+    ("2026-12-17 (tercera tanda, parcial: Le Male Elixir Absolu, que reemplaza a Le Male Elixir"
+     " en los combos porque la proveedora no tiene; el resto del pedido falta confirmarlo)", {
+        "Le Male Elixir Absolu de JPG": 150,
+    }),
 ]
 
 

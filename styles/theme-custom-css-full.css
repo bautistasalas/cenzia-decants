@@ -390,6 +390,7 @@
 .js-item-product[data-product-id="387865037"] .item-image::after,
 .js-item-product[data-product-id="387865057"] .item-image::after,
 .js-item-product[data-product-id="387865074"] .item-image::after,
+.js-item-product[data-product-id="389053115"] .item-image::after,
 .js-item-product[data-product-id="380478136"] .item-image::after,
 .row[data-store="product-image-378156477"]::after,
 .row[data-store="product-image-378156482"]::after,
@@ -430,6 +431,7 @@
 .row[data-store="product-image-387865037"]::after,
 .row[data-store="product-image-387865057"]::after,
 .row[data-store="product-image-387865074"]::after,
+.row[data-store="product-image-389053115"]::after,
 .row[data-store="product-image-380478136"]::after {
 	content: "60ML Esencia Priv\0000E9";
 }
@@ -575,6 +577,7 @@
 [data-store="product-price-387865037"] .js-offer-label,
 [data-store="product-price-387865057"] .js-offer-label,
 [data-store="product-price-387865074"] .js-offer-label,
+[data-store="product-price-389053115"] .js-offer-label,
 [data-store="product-price-380478136"] .js-offer-label {
 	display: none !important;
 }
@@ -727,6 +730,7 @@ input.btn-add-to-cart.btn.btn-primary.btn-big {
 [data-store="product-price-387865037"]::before,
 [data-store="product-price-387865057"]::before,
 [data-store="product-price-387865074"]::before,
+[data-store="product-price-389053115"]::before,
 [data-store="product-price-380478136"]::before {
 	content: "\0025CF  Inspirada en el perfume original\A \0025CF  8 a 10 horas de duraci\0000F3n\A \0025CF  Env\0000EDo a todo el pa\0000EDs";
 	display: block;

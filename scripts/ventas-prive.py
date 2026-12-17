@@ -30,6 +30,15 @@ UA = "CenziaDecants (contactoandiva@gmail.com)"
 CAMBIO_COMBOS = datetime.datetime(2026, 11, 16, 11, 35, 9, tzinfo=datetime.timezone.utc)
 ANTES = {379559578: [378156488, 379371166, 378156482],    # Caballero: tenía 3, sin Le Male Elixir
          379562943: [378156485, 378156488, 378156482]}    # Intenso: tenía 3
+# 2026-12-17: la proveedora se quedó sin Le Male Elixir y se reemplazó por Le Male
+# Elixir Absolu (389053115) en los cinco combos que lo llevaban. Los pedidos de antes
+# del cambio se abren con la composición vieja.
+CAMBIO_ABSOLU = datetime.datetime(2026, 12, 17, 21, 46, tzinfo=datetime.timezone.utc)
+ANTES_ABSOLU = {379559578: [378156488, 379371166, 378156482, 378156485],                       # Caballero
+                379559585: [378156485, 378156477, 378156482, 379371166],                       # Seductor
+                379559587: [378156485, 378156488, 378156482, 379371172],                       # Nocturno
+                379562938: [378156485, 378156488, 379371172, 378156482, 379371166, 378156477],  # Black
+                379562948: [378156485, 378156488, 378156477]}                                  # Bestia
 DESPACHADO = ("shipped", "delivered", "fulfilled")
 
 
@@ -92,7 +101,12 @@ def main():
             if pid in indiv:
                 frags = [pid]
             elif pid in combos:
-                frags = ANTES[pid] if (pid in ANTES and creado < CAMBIO_COMBOS) else contenido[pid]
+                if pid in ANTES and creado < CAMBIO_COMBOS:
+                    frags = ANTES[pid]
+                elif pid in ANTES_ABSOLU and creado < CAMBIO_ABSOLU:
+                    frags = ANTES_ABSOLU[pid]
+                else:
+                    frags = contenido[pid]
             else:
                 continue
             for fid in frags:

@@ -149,6 +149,20 @@ Patrón de nombre de producto:
   quedó aunque no es nota del común. La foto principal es la que mandó él, con
   la pastilla "EXTRACTO" cambiada por "CENZIA PRIVÉ".
 
+- **Le Male Elixir Absolu en lugar de Le Male Elixir (2026-12-17):** la
+  proveedora se quedó sin Le Male Elixir (tampoco tiene Y EDP, Naxos ni Flower;
+  Born In Roma Intense lo resolvió Bautista por su lado) y tiene 150 Absolu.
+  Se reemplazó en los cinco combos que lo llevaban (Black, Bestia, Caballero,
+  Seductor, Nocturno): descripción, SEO, placa de galería en el mismo lugar y
+  el texto de la foto principal ("LE MALE ELIXIR ABSOLU", en Montserrat 600
+  como el resto; el frasco de la foto quedó el de siempre). Originales en
+  `combos-fotos/absolu/originales/`. La Esencia nueva es el producto
+  389053115, **sin publicar** hasta que Bautista mande la foto principal (su
+  frasco al lado de nuestro envase); ya tiene descripción, placa y CSS.
+  `ventas-prive.py` abre los pedidos de antes del cambio con Le Male Elixir
+  (`ANTES_ABSOLU`) y `pedido_laboratorio.py` tiene una tercera tanda parcial
+  con las 150.
+
 En los productos Privé el campo `brand` es "Cenzia Privé" (no la marca
 original) y el título SEO sigue el formato
 `Inspirado en {Perfume} de {Marca} | Cenzia Privé 60 ml`.

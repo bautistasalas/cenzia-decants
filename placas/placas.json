@@ -195,6 +195,46 @@
     "scene_bg": "white"
   },
   {
+    "slug": "le-male-elixir-absolu",
+    "product_id": 389053115,
+    "name": "Le Male Elixir Absolu",
+    "brand": "Jean Paul Gaultier",
+    "reco": "Salidas de noche y días de frío. Es intensa, dulce y magnética, con mucha estela.",
+    "salida": "Ciruela · Canela · Cardamomo · Bergamota",
+    "salida_txt": "Frutal y especiada.",
+    "corazon": "Lavanda · Davana · Artemisa",
+    "corazon_txt": "Aromático, con la lavanda de siempre.",
+    "fondo": "Haba tonka · Benjuí · Pachulí · Labdanum",
+    "fondo_txt": "Dulce, resinoso y profundo.",
+    "familia": "Amaderada · Aromática",
+    "intensidad": "Muy alta · estela fuerte",
+    "materias": [
+      {
+        "nombre": "Ciruela",
+        "detalle": "madura",
+        "en": "a ripe purple plum"
+      },
+      {
+        "nombre": "Lavanda",
+        "detalle": "ramitos",
+        "en": "fresh lavender sprigs"
+      },
+      {
+        "nombre": "Canela",
+        "detalle": "ramas",
+        "en": "cinnamon sticks"
+      },
+      {
+        "nombre": "Haba tonka",
+        "detalle": "habas",
+        "en": "dark tonka beans"
+      }
+    ],
+    "bottle": "src/le-male-elixir-absolu.webp",
+    "scene": "scenes/le-male-elixir-absolu.jpg",
+    "scene_bg": "white"
+  },
+  {
     "slug": "sauvage-eau-de-parfum",
     "product_id": 378156494,
     "name": "Sauvage Eau de Parfum",
