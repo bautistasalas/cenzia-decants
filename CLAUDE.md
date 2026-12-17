@@ -165,8 +165,8 @@ Patrón de nombre de producto:
 
 - **Mismo día, más tarde:** Bautista decidió sacar Bestia y Nocturno (quedaron
   sin publicar) y dejar Caballero y Seductor con stock 0; el Black se va a
-  reemplazar por el **Combo Signature** (id 389065783, creado ese día, sin
-  publicar hasta tener foto principal): 8 fragancias (las 6 del Black + Aventus
+  reemplazar por el **Combo Signature** (id 389065783, creado y publicado el 2026-12-17,
+  URL `/productos/combo-signature-cenzia-prive-yf02s/`): 8 fragancias (las 6 del Black + Aventus
   + Sauvage EDP), $169.900 con tachado $280.000, pensado para 6 cuotas sin
   interés de $28.317 (Bautista: "mi costo es muy alto"; pidió que ninguna
   fragancia quede debajo de $19.000). Referencia de la competencia: Aura
