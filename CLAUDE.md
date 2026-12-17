@@ -163,6 +163,11 @@ Patrón de nombre de producto:
   (`ANTES_ABSOLU`) y `pedido_laboratorio.py` tiene una tercera tanda parcial
   con las 150.
 
+- **Mismo día, más tarde:** Bautista decidió sacar Bestia y Nocturno (quedaron
+  sin publicar) y dejar Caballero y Seductor con stock 0; el Black se va a
+  reemplazar por un combo nuevo de 9 fragancias de estilos distintos
+  (composición y precio a definir con él).
+
 En los productos Privé el campo `brand` es "Cenzia Privé" (no la marca
 original) y el título SEO sigue el formato
 `Inspirado en {Perfume} de {Marca} | Cenzia Privé 60 ml`.
