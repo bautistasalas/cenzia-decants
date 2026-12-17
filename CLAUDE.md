@@ -165,8 +165,16 @@ Patrón de nombre de producto:
 
 - **Mismo día, más tarde:** Bautista decidió sacar Bestia y Nocturno (quedaron
   sin publicar) y dejar Caballero y Seductor con stock 0; el Black se va a
-  reemplazar por un combo nuevo de 9 fragancias de estilos distintos
-  (composición y precio a definir con él).
+  reemplazar por el **Combo Signature** (id 389065783, creado ese día, sin
+  publicar hasta tener foto principal): 8 fragancias (las 6 del Black + Aventus
+  + Sauvage EDP), $169.900 con tachado $280.000, pensado para 6 cuotas sin
+  interés de $28.317 (Bautista: "mi costo es muy alto"; pidió que ninguna
+  fragancia quede debajo de $19.000). Referencia de la competencia: Aura
+  Fragancias vende un combo de 8 a $160.000, pero pauta en TikTok, no en Meta.
+  Ya tiene descripción (sin reseñas), SEO, las 8 placas y el CSS ("Ahorrás
+  $110.100"). La foto la hace Bautista con IA; la referencia de frascos está en
+  `combos-fotos/signature/referencia-frascos.jpg`. Cuando se publique, ocultar
+  el Black (antes, cambiar sus anuncios).
 
 En los productos Privé el campo `brand` es "Cenzia Privé" (no la marca
 original) y el título SEO sigue el formato

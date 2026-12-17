@@ -105,6 +105,15 @@ COMBOS = [
         "frags": [389053115, 378156488, 379371172, 378156482, 379371166, 378156477],
     },
     {
+        # 2026-12-17: reemplaza al Black (8 fragancias, $169.900 con 6 cuotas sin interés)
+        "id": 389065783,
+        "slug": "signature",
+        "name": "Signature",
+        "price": 169900,
+        "frags": [389053115, 378156488, 379371172, 378156482, 379371166, 378156477, 387864146, 378156494],
+        "resenas": False,
+    },
+    {
         "id": 379562943,
         "slug": "intenso",
         "name": "Intenso",
