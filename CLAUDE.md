@@ -183,7 +183,7 @@ Patrón de nombre de producto:
   combo, para que no se parezcan a los de siempre (pedido de él). Fiesta
   389073846 (212 VIP Black, Armani Code EDP, Man In Black; $84.900, stock 7),
   Nicho 389073847 (Baccarat Rouge 540, Althaïr, Tobacco Vanille; $84.900,
-  stock 5), Árabe 389073850 (Liquid Brun, Bharara King, 9PM Night Out, Asad
+  stock 5; el 2026-12-18 pasó a llamarse **Combo Premium** y se publicó), Árabe 389073850 (Liquid Brun, Bharara King, 9PM Night Out, Asad
   Elixir; $99.900, stock 5) e Impacto 389073856 (Sauvage Elixir, The Most
   Wanted Intense, Scandal Pour Homme, Man In Black; $99.900, stock 8; se llama
   así porque "Intenso" ya existe). Man In Black se repite en Fiesta e Impacto
@@ -192,6 +192,13 @@ Patrón de nombre de producto:
   212 VIP Black, Baccarat Rouge 540 y Asad Elixir (sin foto de escena). Un combo
   "Fresh" (Bleu de Chanel, Club de Nuit, Odyssey, Eros EDP) se propuso y él lo
   descartó.
+
+- **Combo Ganador (2026-12-18, id 389114382, publicado):** Born In Roma
+  Intense, Arabians Tonka y Stronger With You Intensely, $84.900. Bautista lo
+  pidió junto con el Premium para sus guiones de anuncios (Premium: guiones 1 a
+  6; Ganador: 7 a 9). Las fotos principales de los dos las arma
+  `combos-fotos/trios.py` (frascos recortados + envase, como el Prestige) y
+  `combos-fotos/{premium,ganador}/foto.html` los textos.
 
 En los productos Privé el campo `brand` es "Cenzia Privé" (no la marca
 original) y el título SEO sigue el formato

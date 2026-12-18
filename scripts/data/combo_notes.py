@@ -223,8 +223,8 @@ COMBOS = [
     {
         # 2026-12-17: combos nuevos de hombre, con perfumes que no estaban en ningún combo
         "id": 389073847,
-        "slug": "nicho",
-        "name": "Nicho",
+        "slug": "premium",
+        "name": "Premium",
         "price": 84900,
         "frags": [387864229, 380476586, 380476591],
         "resenas": False,
@@ -245,6 +245,15 @@ COMBOS = [
         "name": "Impacto",
         "price": 99900,
         "frags": [380478134, 387864189, 380474223, 387864156],
+        "resenas": False,
+    },
+    {
+        # 2026-12-18: para los guiones 7 a 9 (el Premium es para los guiones 1 a 6)
+        "id": 389114382,
+        "slug": "ganador",
+        "name": "Ganador",
+        "price": 84900,
+        "frags": [378156482, 378156488, 379371166],
         "resenas": False,
     },
 ]
