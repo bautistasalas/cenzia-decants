@@ -199,8 +199,10 @@ Patrón de nombre de producto:
   6; Ganador: 7 a 9). Las fotos principales de los dos las arma
   `combos-fotos/trios.py` (frascos recortados + envase, como el Prestige) y
   `combos-fotos/{premium,ganador}/foto.html` los textos. El mismo día Bautista
-  mandó una foto del Ganador hecha con IA (`ganador/base.webp`): es la principal,
-  con la lista que le pone `ganador/foto-ia.html`.
+  mandó fotos del Ganador y del Premium hechas con IA (`{ganador,premium}/base.webp`):
+  son las principales, achicadas al 85% sobre blanco para que la lista "Inspirados
+  en" tenga lugar abajo a la derecha (`{ganador,premium}/foto-ia.html`; él pidió
+  "expandir la imagen" porque la lista quedaba muy abajo).
 
 En los productos Privé el campo `brand` es "Cenzia Privé" (no la marca
 original) y el título SEO sigue el formato

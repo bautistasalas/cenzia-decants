@@ -2,11 +2,15 @@
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-body{width:2000px;height:2000px;position:relative;background:#fff url(base.webp) 0 0/2000px 2000px no-repeat;font-family:Montserrat,sans-serif;color:rgb(24,28,45);overflow:hidden}
-.insp{position:absolute;left:1070px;top:1778px;font-weight:400;font-size:36px;letter-spacing:.24em}
-.raya{position:absolute;left:1070px;right:80px;top:1830px;height:3px;background:#cfd8ea}
-ul{position:absolute;left:1070px;top:1850px;list-style:none;font-weight:700;font-size:39px;line-height:1.1;text-transform:uppercase}
+body{width:2000px;height:2000px;position:relative;background:#fff;font-family:Montserrat,sans-serif;color:rgb(24,28,45);overflow:hidden}
+/* la foto de Bautista achicada al 85% para dejar lugar abajo; el borde inferior se funde en blanco */
+.foto{position:absolute;left:150px;top:30px;width:1700px;height:1700px;
+  -webkit-mask-image:linear-gradient(to bottom,#000 88%,transparent 100%);mask-image:linear-gradient(to bottom,#000 88%,transparent 100%)}
+.insp{position:absolute;left:1010px;top:1590px;font-weight:400;font-size:40px;letter-spacing:.24em}
+.raya{position:absolute;left:1010px;right:110px;top:1650px;height:3px;background:#cfd8ea}
+ul{position:absolute;left:1010px;top:1676px;list-style:none;font-weight:700;font-size:44px;line-height:1.18;text-transform:uppercase}
 </style></head><body>
+<img class="foto" src="base.webp">
 <div class="insp">INSPIRADOS EN</div><div class="raya"></div>
 <ul><li>Valentino Born In Roma Intense</li><li>Montale Arabians Tonka</li><li>Stronger With You Intensely</li></ul>
 </body></html>
