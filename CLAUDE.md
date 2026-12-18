@@ -198,7 +198,9 @@ Patrón de nombre de producto:
   pidió junto con el Premium para sus guiones de anuncios (Premium: guiones 1 a
   6; Ganador: 7 a 9). Las fotos principales de los dos las arma
   `combos-fotos/trios.py` (frascos recortados + envase, como el Prestige) y
-  `combos-fotos/{premium,ganador}/foto.html` los textos.
+  `combos-fotos/{premium,ganador}/foto.html` los textos. El mismo día Bautista
+  mandó una foto del Ganador hecha con IA (`ganador/base.webp`): es la principal,
+  con la lista que le pone `ganador/foto-ia.html`.
 
 En los productos Privé el campo `brand` es "Cenzia Privé" (no la marca
 original) y el título SEO sigue el formato
