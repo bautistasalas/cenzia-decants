@@ -192,6 +192,11 @@ Patrón de nombre de producto:
   212 VIP Black, Baccarat Rouge 540 y Asad Elixir (sin foto de escena). Un combo
   "Fresh" (Bleu de Chanel, Club de Nuit, Odyssey, Eros EDP) se propuso y él lo
   descartó.
+  Fiesta y Árabe se publicaron el 2026-12-18 con fotos de IA que mandó él y la
+  lista que pone `combos-fotos/{fiesta,arabe}/foto-ia.html` (a tamaño completo).
+  En la del Fiesta la IA le grabó "CAROLINA HERRERA" a nuestro envase: se borró
+  (`fiesta/base-limpia.png`). Revisar siempre que el envase no lleve marcas.
+  Impacto sigue sin publicar hasta tener foto.
 
 - **Combo Ganador (2026-12-18, id 389114382, publicado):** Born In Roma
   Intense, Arabians Tonka y Stronger With You Intensely, $84.900. Bautista lo
