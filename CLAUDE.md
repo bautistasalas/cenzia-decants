@@ -196,7 +196,8 @@ Patrón de nombre de producto:
   lista que pone `combos-fotos/{fiesta,arabe}/foto-ia.html` (a tamaño completo).
   En la del Fiesta la IA le grabó "CAROLINA HERRERA" a nuestro envase: se borró
   (`fiesta/base-limpia.png`). Revisar siempre que el envase no lleve marcas.
-  Impacto sigue sin publicar hasta tener foto.
+  Impacto se publicó el mismo día con su foto de IA (`impacto/foto-ia.html`;
+  Scandal va como "JPG Scandal Pour Homme" para que entre en un renglón).
 
 - **Combo Ganador (2026-12-18, id 389114382, publicado):** Born In Roma
   Intense, Arabians Tonka y Stronger With You Intensely, $84.900. Bautista lo
