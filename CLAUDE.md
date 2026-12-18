@@ -198,6 +198,10 @@ Patrón de nombre de producto:
   (`fiesta/base-limpia.png`). Revisar siempre que el envase no lleve marcas.
   Impacto se publicó el mismo día con su foto de IA (`impacto/foto-ia.html`;
   Scandal va como "JPG Scandal Pour Homme" para que entre en un renglón).
+  El mismo día Bautista mandó una foto nueva del **Black** hecha con IA, con el
+  frasco del Absolu (dorado) y el de Born In Roma Intense: es la principal, con la
+  lista que pone `combos-fotos/black/foto-ia.html`; la anterior (con el texto
+  corregido a mano) quedó en `combos-fotos/absolu/`.
 
 - **Combo Ganador (2026-12-18, id 389114382, publicado):** Born In Roma
   Intense, Arabians Tonka y Stronger With You Intensely, $84.900. Bautista lo
