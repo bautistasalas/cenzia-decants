@@ -200,9 +200,10 @@ Patrón de nombre de producto:
   `combos-fotos/trios.py` (frascos recortados + envase, como el Prestige) y
   `combos-fotos/{premium,ganador}/foto.html` los textos. El mismo día Bautista
   mandó fotos del Ganador y del Premium hechas con IA (`{ganador,premium}/base.webp`):
-  son las principales, achicadas al 85% sobre blanco para que la lista "Inspirados
-  en" tenga lugar abajo a la derecha (`{ganador,premium}/foto-ia.html`; él pidió
-  "expandir la imagen" porque la lista quedaba muy abajo).
+  son las principales, con la lista "Inspirados en" abajo a la derecha
+  (`{ganador,premium}/foto-ia.html`). La del Ganador va achicada al 85% sobre
+  blanco (él pidió "expandir la imagen" porque la lista quedaba muy abajo); la
+  del Premium a tamaño completo (al 85% "me hizo los perfumes chicos").
 
 En los productos Privé el campo `brand` es "Cenzia Privé" (no la marca
 original) y el título SEO sigue el formato
