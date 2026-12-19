@@ -166,7 +166,8 @@ Patrón de nombre de producto:
 - **Absolu cancelado (2026-12-19):** la proveedora consiguió Le Male Elixir
   (145) y Born In Roma Intense (130), que entran el lunes 22/12, y Bautista
   canceló las 150 Absolu. El **Black volvió a Le Male Elixir** (descripción,
-  SEO, placa y la lista de la foto de IA; el frasco dorado de la foto quedó).
+  SEO, placa y la lista de la foto de IA; en la foto, `black/frasco_comun.py` cambió
+  el frasco dorado por el de Le Male Elixir común → `black/base-comun.png`).
   Caballero, Seductor, Nocturno, Bestia y Signature siguen con el Absolu hasta
   que él rehaga sus fotos ("no cambies todavía"). La tercera tanda de
   `pedido_laboratorio.py` (150 Absolu) ya no corresponde.
