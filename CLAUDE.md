@@ -163,6 +163,14 @@ Patrón de nombre de producto:
   (`ANTES_ABSOLU`) y `pedido_laboratorio.py` tiene una tercera tanda parcial
   con las 150.
 
+- **Absolu cancelado (2026-12-19):** la proveedora consiguió Le Male Elixir
+  (145) y Born In Roma Intense (130), que entran el lunes 22/12, y Bautista
+  canceló las 150 Absolu. El **Black volvió a Le Male Elixir** (descripción,
+  SEO, placa y la lista de la foto de IA; el frasco dorado de la foto quedó).
+  Caballero, Seductor, Nocturno, Bestia y Signature siguen con el Absolu hasta
+  que él rehaga sus fotos ("no cambies todavía"). La tercera tanda de
+  `pedido_laboratorio.py` (150 Absolu) ya no corresponde.
+
 - **Mismo día, más tarde:** Bautista decidió sacar Bestia y Nocturno (quedaron
   sin publicar) y dejar Caballero y Seductor con stock 0; el Black se va a
   reemplazar por el **Combo Signature** (id 389065783, creado y publicado el 2026-12-17,
