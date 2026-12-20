@@ -4,7 +4,7 @@ diseño que la campaña de las fiestas (usa las funciones de fiestas.py).
 
     python3 fin-de-ano.py   -> fiestas/4-...html a fiestas/9-...html y fiestas/3-vacaciones.html
 
-Envíos a las 10 h: lun 22/12, mié 24/12, vie 26/12, sáb 27/12 (el 3), lun 29/12, mié 31/12, vie 2/1.
+Envíos a las 10 h: dom 20/12 (el 10, a la tarde), mar 22/12, jue 24/12, sáb 26/12, dom 27/12 (el 3), mar 29/12, jue 31/12, sáb 2/1.
 Cupón solo en el 4 y el 5 (NAVIDAD10, que ya existe); el resto promociona el 10% OFF por
 transferencia y las 3 cuotas sin interés (pedido de Bautista: "que no tengan todos el descuento").
 Solo Cenzia Privé. Fotos, links y precios de la tienda al 2026-12-20: si cambian, cambiarlos acá.
@@ -60,19 +60,35 @@ F.PROD.update({
 })
 
 NAVIDAD = ('NAVIDAD10', '10% OFF en toda la línea Cenzia Privé, combos incluidos',
-           'Válido hasta el miércoles 24/12 a las 23:59. Ingresalo al finalizar la compra.')
+           'Válido hasta el jueves 24/12 a las 23:59. Ingresalo al finalizar la compra.')
 PAGO = ('10% OFF', 'Pagando por transferencia',
         'O en hasta 3 cuotas sin interés con tarjeta (6 desde $160.000). Envío gratis en todos los combos.')
 ENVIO = ('Pagá como prefieras', '10% OFF por transferencia',
          'O hasta 3 cuotas sin interés con tarjeta. Envío gratis en todos los combos.')
 
 MAILS = {
+    '10-mas-vendidos': dict(
+        n=10, fecha='Domingo 20/12, 19:00',
+        asunto='Los 3 combos más vendidos de la semana',
+        preheader='El Black, Los Más Buscados y el Prestige. 10% OFF por transferencia y 3 cuotas sin interés.',
+        etiqueta='LO MÁS ELEGIDO',
+        h1='Los 3 combos más vendidos de la semana',
+        cupon=PAGO,
+        intro=['Esta semana tres combos de Cenzia Privé se llevaron más de la mitad de los pedidos. Si todavía no '
+               'elegiste el tuyo, empezá por los que más se están llevando.'],
+        destacado=('black', 'EL N.º 1', 'Seis Esencias de 60 ml inspiradas en Born In Roma Intense, Erba Pura, '
+                   'Stronger With You Intensely, Ombré Leather, Arabians Tonka y Le Male Elixir. Cada una te queda '
+                   '$20.800 en lugar de $35.000: te ahorrás $85.100 frente a comprarlas sueltas.'),
+        grilla_titulo='El 2.º y el 3.º', grilla=['buscados', 'prestige'],
+        grilla2_titulo='Y los nuevos que más se llevaron', grilla2=['ganador', 'impacto'],
+        caja=ENVIO, boton=('Ver todos los combos', '/extracto/combos-extracto/'),
+    ),
     '4-quedan-3-dias': dict(
-        n=4, fecha='Lunes 22/12, 10:00',
+        n=4, fecha='Martes 22/12, 10:00',
         asunto='Quedan 3 días de tu 10% OFF',
-        preheader='Tu código NAVIDAD10 vence el miércoles 24. Combos de 3 a 8 Esencias Privé con envío gratis.',
+        preheader='Tu código NAVIDAD10 vence el jueves 24. Combos de 3 a 8 Esencias Privé con envío gratis.',
         etiqueta='QUEDAN 3 DÍAS',
-        h1='Tu 10% OFF vence el miércoles',
+        h1='Tu 10% OFF vence el jueves',
         cupon=NAVIDAD,
         intro=['Con un combo pagás mucho menos que comprando cada Esencia suelta: en el Combo Black te llevás 6 por $124.900, $20.800 cada una, y te ahorrás $85.100.',
                'Todavía estás a tiempo de usar tu código de Navidad en cualquier Esencia o combo de Cenzia Privé. '
@@ -82,7 +98,7 @@ MAILS = {
         caja=ENVIO, boton=('Ver todos los combos', '/extracto/combos-extracto/'),
     ),
     '5-ultimo-dia': dict(
-        n=5, fecha='Miércoles 24/12, 10:00',
+        n=5, fecha='Jueves 24/12, 10:00',
         asunto='Último día: tu 10% OFF vence hoy',
         preheader='NAVIDAD10 vale hasta hoy a las 23:59 en toda la línea Cenzia Privé.',
         etiqueta='ÚLTIMO DÍA',
@@ -94,7 +110,7 @@ MAILS = {
         boton=('Usar mi 10% OFF', '/extracto/combos-extracto/'),
     ),
     '6-combos-nuevos': dict(
-        n=6, fecha='Viernes 26/12, 10:00',
+        n=6, fecha='Sábado 26/12, 10:00',
         asunto='¿No te regalaron perfume? Regalátelo vos',
         preheader='Cinco combos nuevos de Cenzia Privé, desde $84.900 con envío gratis.',
         etiqueta='NUEVOS COMBOS',
@@ -108,7 +124,7 @@ MAILS = {
         caja=ENVIO, boton=('Ver todos los combos', '/extracto/combos-extracto/'),
     ),
     '7-descuento-por-cantidad': dict(
-        n=7, fecha='Lunes 29/12, 10:00',
+        n=7, fecha='Martes 29/12, 10:00',
         asunto='Cuantas más llevás, menos pagás cada una',
         preheader='Hasta 38% OFF eligiendo tus Esencias Privé una por una. Sin código: se aplica solo en el carrito.',
         etiqueta='DESCUENTO POR CANTIDAD',
@@ -124,7 +140,7 @@ MAILS = {
         boton=('Elegir mis fragancias', '/extracto/extractos-individuales/'),
     ),
     '8-ano-nuevo': dict(
-        n=8, fecha='Miércoles 31/12, 10:00',
+        n=8, fecha='Jueves 31/12, 10:00',
         asunto='Arrancá el año con tu fragancia nueva',
         preheader='Combos de Cenzia Privé para salir esta noche y todo el verano. 10% OFF por transferencia.',
         etiqueta='AÑO NUEVO',
@@ -140,7 +156,7 @@ MAILS = {
         firma='¡Feliz año nuevo!',
     ),
     '9-para-descubrir': dict(
-        n=9, fecha='Viernes 2/1, 10:00',
+        n=9, fecha='Sábado 2/1, 10:00',
         asunto='Las fragancias que todavía no probaste',
         preheader='Joyas de Cenzia Privé que vale la pena conocer. 10% OFF por transferencia y 3 cuotas sin interés.',
         etiqueta='PARA DESCUBRIR',
@@ -161,7 +177,7 @@ MAILS['9-para-descubrir']['grilla2'] = ['vidabella', 'libre']
 
 # el 3 (vacaciones) ya estaba hecho: se le suma el recuadro de pago y sale el 27/12
 V = dict(F.MAILS['3-vacaciones'])
-V.update(fecha='Sábado 27/12, 10:00', cupon=PAGO,
+V.update(fecha='Domingo 27/12, 10:00', cupon=PAGO,
          preheader='Fragancias frescas en frascos de 60 ml que entran en el equipaje de mano. 10% OFF por transferencia.')
 MAILS['3-vacaciones'] = V
 
@@ -178,7 +194,7 @@ def armar(m):
 
 
 if __name__ == '__main__':
-    for nombre, m in sorted(MAILS.items(), key=lambda kv: kv[1]['n'] if kv[0][0] != '3' else 6.5):
+    for nombre, m in sorted(MAILS.items(), key=lambda kv: {3: 6.5, 10: 0}.get(kv[1]['n'], kv[1]['n'])):
         with open(os.path.join(F.SALIDA, nombre + '.html'), 'w', encoding='utf-8') as f:
             f.write(armar(m))
         print('|', m['fecha'], '|', nombre + '.html', '|', m['asunto'], '|', m['preheader'], '|')

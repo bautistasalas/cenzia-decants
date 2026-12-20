@@ -173,8 +173,9 @@ Patrón de nombre de producto:
   `pedido_laboratorio.py` (150 Absolu) ya no corresponde.
   El resto del pedido de 865 (Ombré Leather 110, Arabians Tonka 125, Stronger 100,
   Erba Pura 90, Sauvage 40, Aventus 30, La Bomba 20, Good Girl 15, Donna 10)
-  llega el miércoles 24/12, todo junto con Le Male Elixir y Born In Roma
-  Intense. Sin Y, Naxos ni Flower. Bautista pidió no frenar
+  llega "el miércoles" (23/12: el 20/12/2026 es domingo; varias notas de
+  diciembre tienen el día de la semana corrido, valen las fechas), todo junto
+  con Le Male Elixir y Born In Roma Intense. Sin Y, Naxos ni Flower. Bautista pidió no frenar
   ventas mientras tanto (2026-12-20). Cargarlo como tanda cuando llegue.
 
 - **Mismo día, más tarde:** Bautista decidió sacar Bestia y Nocturno (quedaron
