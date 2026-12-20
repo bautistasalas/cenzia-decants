@@ -164,7 +164,7 @@ Patrón de nombre de producto:
   con las 150.
 
 - **Absolu cancelado (2026-12-19):** la proveedora consiguió Le Male Elixir
-  (145) y Born In Roma Intense (130), que entran el lunes 22/12, y Bautista
+  (145) y Born In Roma Intense (130), y Bautista
   canceló las 150 Absolu. El **Black volvió a Le Male Elixir** (descripción,
   SEO, placa y la lista de la foto de IA; en la foto, `black/frasco_comun.py` cambió
   el frasco dorado por el de Le Male Elixir común → `black/base-comun.png`).
@@ -173,7 +173,8 @@ Patrón de nombre de producto:
   `pedido_laboratorio.py` (150 Absolu) ya no corresponde.
   El resto del pedido de 865 (Ombré Leather 110, Arabians Tonka 125, Stronger 100,
   Erba Pura 90, Sauvage 40, Aventus 30, La Bomba 20, Good Girl 15, Donna 10)
-  llega el miércoles 24/12. Sin Y, Naxos ni Flower. Bautista pidió no frenar
+  llega el miércoles 24/12, todo junto con Le Male Elixir y Born In Roma
+  Intense. Sin Y, Naxos ni Flower. Bautista pidió no frenar
   ventas mientras tanto (2026-12-20). Cargarlo como tanda cuando llegue.
 
 - **Mismo día, más tarde:** Bautista decidió sacar Bestia y Nocturno (quedaron
