@@ -13,3 +13,25 @@ Perfit agrega solo el link para darse de baja: dejarlo.
 - Remitente: Cenzia (cenziadecants@gmail.com, o el remitente verificado que ya use la cuenta).
 - Los links ya llevan `utm_campaign=fiestas-2026-1`, `-2` y `-3` para medir cada envío.
 - Antes de programar, mandar una prueba a la casilla de Bautista y revisar que se vean las fotos.
+
+## Segunda tanda: un mail cada 1 o 2 días (armada el 20/12)
+
+Sale de `fin-de-ano.py`. Cupón solo en el 4 y el 5 (NAVIDAD10, que ya existe y vence el 24/12 a las 23:59).
+El resto promociona el 10% OFF por transferencia y las 3 cuotas sin interés. El 3 (vacaciones) se rehízo con
+ese recuadro y sale el 27/12.
+
+| Envío (10:00) | Archivo | Asunto | Preheader |
+|---|---|---|---|
+| Lunes 22/12 | 4-quedan-3-dias.html | Quedan 3 días de tu 10% OFF | Tu código NAVIDAD10 vence el miércoles 24. Combos de 3 a 8 Esencias Privé con envío gratis. |
+| Miércoles 24/12 | 5-ultimo-dia.html | Último día: tu 10% OFF vence hoy | NAVIDAD10 vale hasta hoy a las 23:59 en toda la línea Cenzia Privé. |
+| Viernes 26/12 | 6-combos-nuevos.html | ¿No te regalaron perfume? Regalátelo vos | Cinco combos nuevos de Cenzia Privé, desde $84.900 con envío gratis. |
+| Sábado 27/12 | 3-vacaciones.html | Tu perfume para las vacaciones | Fragancias frescas en frascos de 60 ml que entran en el equipaje de mano. 10% OFF por transferencia. |
+| Lunes 29/12 | 7-descuento-por-cantidad.html | Cuantas más llevás, menos pagás cada una | Hasta 38% OFF eligiendo tus Esencias Privé una por una. Sin código: se aplica solo en el carrito. |
+| Miércoles 31/12 | 8-ano-nuevo.html | Arrancá el año con tu fragancia nueva | Combos de Cenzia Privé para salir esta noche y todo el verano. 10% OFF por transferencia. |
+| Viernes 2/1 | 9-para-descubrir.html | Las fragancias que todavía no probaste | Joyas de Cenzia Privé que vale la pena conocer. 10% OFF por transferencia y 3 cuotas sin interés. |
+
+- **El 7 necesita el descuento progresivo cargado en el panel** (Descuentos → Promociones → descuento
+  progresivo por cantidad: 2 = 10%, 3 = 15%, 4 = 22%, 5 = 31%, 6 o más = 38%, solo Esencias sueltas). Si no
+  está activo el 29, no mandarlo.
+- Excluir a los clientes con pedido pagado sin despachar (la lista se arma desde la tienda el día del envío).
+- Links con `utm_campaign=fiestas-2026-4` a `-9`.
