@@ -171,6 +171,10 @@ Patrón de nombre de producto:
   Caballero, Seductor, Nocturno, Bestia y Signature siguen con el Absolu hasta
   que él rehaga sus fotos ("no cambies todavía"). La tercera tanda de
   `pedido_laboratorio.py` (150 Absolu) ya no corresponde.
+  El resto del pedido de 865 (Ombré Leather 110, Arabians Tonka 125, Stronger 100,
+  Erba Pura 90, Sauvage 40, Aventus 30, La Bomba 20, Good Girl 15, Donna 10)
+  llega el miércoles 24/12. Sin Y, Naxos ni Flower. Bautista pidió no frenar
+  ventas mientras tanto (2026-12-20). Cargarlo como tanda cuando llegue.
 
 - **Mismo día, más tarde:** Bautista decidió sacar Bestia y Nocturno (quedaron
   sin publicar) y dejar Caballero y Seductor con stock 0; el Black se va a
