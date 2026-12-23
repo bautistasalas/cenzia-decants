@@ -454,6 +454,11 @@
 .js-item-product[data-product-id="389073856"] .item-image::after,
 .js-item-product[data-product-id="389114382"] .item-image::after,
 .js-item-product[data-product-id="387582256"] .item-image::after,
+.js-item-product[data-product-id="389814730"] .item-image::after,
+.js-item-product[data-product-id="390209388"] .item-image::after,
+.js-item-product[data-product-id="390209405"] .item-image::after,
+.js-item-product[data-product-id="390209412"] .item-image::after,
+.js-item-product[data-product-id="390209426"] .item-image::after,
 .row[data-store="product-image-379559574"]::after,
 .row[data-store="product-image-379559578"]::after,
 .row[data-store="product-image-379559585"]::after,
@@ -471,6 +476,11 @@
 .row[data-store="product-image-389073850"]::after,
 .row[data-store="product-image-389073856"]::after,
 .row[data-store="product-image-389114382"]::after,
+.row[data-store="product-image-389814730"]::after,
+.row[data-store="product-image-390209388"]::after,
+.row[data-store="product-image-390209405"]::after,
+.row[data-store="product-image-390209412"]::after,
+.row[data-store="product-image-390209426"]::after,
 .row[data-store="product-image-387582256"]::after {
 	/* Sin badge: la propia foto del combo ya lleva el nombre de la linea
 	   ("Cenzia Prive") en el diseno, y la pill tapaba el nombre del combo
@@ -590,6 +600,11 @@
 [data-store="product-price-387865057"] .js-offer-label,
 [data-store="product-price-387865074"] .js-offer-label,
 [data-store="product-price-389053115"] .js-offer-label,
+[data-store="product-price-389814730"] .js-offer-label,
+[data-store="product-price-390209388"] .js-offer-label,
+[data-store="product-price-390209405"] .js-offer-label,
+[data-store="product-price-390209412"] .js-offer-label,
+[data-store="product-price-390209426"] .js-offer-label,
 [data-store="product-price-380478136"] .js-offer-label {
 	display: none !important;
 }
