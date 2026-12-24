@@ -545,6 +545,35 @@ vía API con el scope actual del token — falta `write_scripts`).
   celular = los mismos más el viejo "Extractos Cenzia". El de la caja dice 3
   cuotas y la barra de arriba de la tienda dice 6.
 
+## Tema nuevo: Ipanema (borrador, sin publicar)
+
+- Tema 14927958, "Copia de Recife en Ipanema". Bautista pidió pasar la web a
+  Ipanema y dejarla en borrador (2026-12-23); **lo publica él**. Vista previa:
+  `https://www.cenziadecants.com/?theme_installation_id=14927958`. Se edita con
+  el conector de Tienda Nube de Cenzia (el otro conector es de otra tienda,
+  Andiva: no tocarla).
+- Rediseño del 2026-12-24, con twohip.store y ticaclub.com.ar de referencia
+  ("hacé algo parecido... siguiendo nuestro branding"): header blanco flotante,
+  barra de avisos navy, tarjetas sobre gris con las etiquetas en una franja
+  libre arriba y abajo (no pueden tapar la foto: lo pidió), accesos debajo del
+  banner, fotos fijas al bajar en computadora y barra "Agregar al carrito" fija
+  en el celular.
+- **Banners: los que él tiene cargados en la tienda** (pedido suyo del mismo
+  día), no los que se armaron en `ipanema/hero-*.jpg`, que quedaron sin usar.
+  No se pasó el viejo de celular "Extractos Cenzia · La Fórmula Más Fiel".
+- El estilo sale de `ipanema/`: `tarjetas.css` + `armar.py` →
+  `estilo.min.css`, que va en el CSS del tema (tope: 15.000 caracteres).
+  `barra.html` es la barra de compra (bloque de código de la ficha). Los IDs de
+  productos salen de `styles/theme-custom-css-full.css`: al sumar un producto,
+  agregarlo ahí, correr `armar.py` y volver a cargarlo; los "Ahorrás $X" y las
+  reseñas están en otro bloque de código de la ficha. `probar.js` muestra el
+  estilo sobre la vista previa sin subir nada.
+- El header usa el isotipo negro desde el CSS: si cambia el logo en el panel,
+  en este tema no se ve hasta cambiarlo ahí.
+- El CSS de Recife mostraba "-0% OFF" en las fichas de decants (forzaba un chip
+  que el tema oculta). Corregido en el archivo el 2026-12-24; falta que Bautista
+  lo pegue en el panel.
+
 ## Mails automáticos de Tienda Nube
 
 - Carpeta `emails/`: `confirmacion-compra.html` y `confirmacion-compra.txt`,

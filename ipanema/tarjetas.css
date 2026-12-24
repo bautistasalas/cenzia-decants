@@ -15,25 +15,27 @@
 .product-item .product-labels{position:absolute!important;top:auto!important;left:0!important;right:0!important;bottom:0!important;z-index:5;display:block;text-align:left;margin:0!important;padding:0 10px 8px!important;pointer-events:none}
 .product-item .product-labels .label{display:inline-block;margin:0!important;padding:0!important;background:none!important;border:0!important;color:#0d161f!important;font-size:10px!important;line-height:14px;font-weight:700;letter-spacing:.03em;text-transform:none;white-space:nowrap}
 .product-item .product-labels .label[style*='none']{display:none!important}
-.product-item .shipping-label,.product-item .shipping-label *{font-size:0!important}
+.product-item .product-labels .shipping-label{font-size:0!important}
 .product-item .shipping-label .label-icon{width:14px;height:14px;margin-right:5px;vertical-align:-3px}
 .product-item .shipping-label::after{content:'Env\0000EDo gratis';font-size:10px}
 /* Tarjeta: textos */
 .product-item-information{padding:10px 2px 0!important;text-align:left}
 .product-item-name{font-size:14px!important;font-weight:600;line-height:1.3;min-height:2.6em;margin:0 0 4px!important;color:#0d161f}
-.product-item-price-container{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:flex-start;margin:0!important;line-height:1.25}
+.product-item-price-container{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:flex-start;gap:0 6px;margin:0!important;line-height:1.25}
+.product-item-price-container>*{flex:0 0 auto!important;width:auto!important;margin:0!important}
 .product-item-price{font-size:18px!important;font-weight:800!important;color:#0d161f;letter-spacing:-.02em}
-.product-item-price-compare{order:2;margin:0 0 0 6px!important;font-size:12px!important;color:#8b95a0!important}
-.product-item-discount{margin-left:6px;font-size:12px!important;font-weight:700;color:#0d161f}
+.product-item-price-compare{order:2;font-size:12px!important;color:#8b95a0!important}
+.product-item-discount{font-size:12px!important;font-weight:700;color:#0d161f}
 .product-item .js-max-installments-container,.product-item .js-max-installments{order:0!important;margin:0!important;padding:0!important;background:none!important}
 .product-item .product-installments,.product-item .product-installments span{font-size:12px!important;font-weight:500!important;color:#66717d!important}
 .product-item .payment-discount-price-product-container{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 5px!important;margin:6px 0 0!important;padding:0!important;border:0!important;line-height:1.3}
 .product-item .payment-discount-price-product-container::before{content:'10% OFF con transferencia';width:100%;padding:0;background:none;color:#66717d;font-size:12px;font-weight:500}
 .product-item .js-payment-discount-price-product{font-size:15px!important;font-weight:800!important;color:#0d161f!important}
 .product-item .payment-discount-price-product-container>span:not(.js-payment-discount-price-product){display:none!important}
-.product-item .js-quickshop-modal-open,.product-item .js-addtocart{width:100%;margin-top:10px;border-radius:10px!important;font-size:13px!important;font-weight:700!important}
+.product-item .js-quickshop-modal-open,.product-item .js-addtocart{display:flex;align-items:center;justify-content:center;width:100%;min-height:40px;margin-top:4px;border-radius:10px!important;font-size:13px!important;font-weight:700!important}
 /* Banners y capturas de clientes */
 .media-content-floating .btn{border-radius:12px!important;font-weight:700}
+#ns-section-categories_7 .btn{background:#fff!important;border-color:#fff!important;color:#0d161f!important}
 .testimonial,.testimonial-header,.testimonial-avatar{width:100%!important;max-width:none}
 .testimonial-meta{display:none!important}
 .testimonial-avatar{border-radius:12px;overflow:hidden;background:#f1f2f4}
@@ -41,10 +43,18 @@
 #ns-section-testimonials_6 .testimonial-avatar img{display:block}
 #ns-section-testimonials_6 :has(>.testimonial){display:grid!important;grid-template-columns:repeat(4,1fr);gap:12px!important}
 #ns-section-testimonials_6 *{text-align:left}
-.section-slideshow .media-content-floating h1,.section-slideshow .media-content-floating h2,.section-slideshow .media-content-floating [style*='84px']{max-width:6.2em;line-height:1;letter-spacing:-.03em}
+.media-content-floating .heading-custom{max-width:6.2em;line-height:1;letter-spacing:-.03em}
 @media (max-width:767px){
 .product-item-promo-label span+span{display:none}
 #ns-section-testimonials_6 :has(>.testimonial){grid-template-columns:repeat(2,1fr)}
 .section-slideshow .media-content-floating{padding:20px!important;gap:8px!important}
 .cz-tabs a{padding:12px 4px;font-size:10px;letter-spacing:.02em;white-space:nowrap}
 }
+/* Gift cards: foto cuadrada, sin franjas */
+:is([data-store$='image-389814730'],[data-store$='image-390209388'],[data-store$='image-390209405'],[data-store$='image-390209412'],[data-store$='image-390209426'])>div[style*='padding-bottom']{padding-bottom:100%!important}
+:is([data-store$='image-389814730'],[data-store$='image-390209388'],[data-store$='image-390209405'],[data-store$='image-390209412'],[data-store$='image-390209426']) .product-item-image{top:0!important;height:100%!important;mix-blend-mode:normal!important}
+.section-slideshow .swiper-fractions,.section-slideshow .swiper-pagination-fraction{display:none!important}
+/* Ficha */
+.product-content .js-prod-submit-form{height:48px;border-radius:12px!important;font-weight:700}
+.product-content .form-quantity,.product-content .js-quantity{border-radius:12px}
+@media (min-width:768px){.product-images{position:sticky!important;top:96px;align-self:flex-start}}

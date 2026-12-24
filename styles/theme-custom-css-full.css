@@ -560,6 +560,10 @@
 	display: none !important;
 }
 
+/* El tema oculta este chip cuando el descuento es 0; la regla de arriba lo volvia a mostrar ("0% OFF"). */
+.js-offer-label[style*="none"] { display: none !important; }
+
+
 [data-store="product-price-378156477"] .js-offer-label,
 [data-store="product-price-378156482"] .js-offer-label,
 [data-store="product-price-378156485"] .js-offer-label,

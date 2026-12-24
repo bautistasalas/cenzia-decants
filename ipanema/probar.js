@@ -10,5 +10,5 @@ const ver=async(n,u,o)=>{const p=await b.newPage(o);await p.goto(B+u+'?'+T,{wait
  console.log(n,await p.evaluate(()=>'ancho '+document.documentElement.scrollWidth+'/'+innerWidth));
  await p.screenshot({path:`${out}/${n}.png`,fullPage:true});await p.evaluate(()=>scrollTo(0,900));await p.waitForTimeout(500);await p.screenshot({path:`${out}/${n}-scroll.png`});await p.close()};
 const d={viewport:{width:1440,height:900}},m={viewport:{width:390,height:844},isMobile:true,hasTouch:true};
-await Promise.all([ver('d-home','/',d),ver('m-home','/',m),ver('d-cat','/extracto/extractos-individuales/',d),ver('m-cat','/extracto/extractos-individuales/',m)]);
+await Promise.all([ver('d-home','/',d),ver('m-home','/',m),ver('d-prod','/productos/combo-black/',d),ver('m-prod','/productos/combo-black/',m),ver('d-cat','/decants-originales/',d),ver('m-cat','/extracto/extractos-individuales/',m)]);
 await b.close()})();

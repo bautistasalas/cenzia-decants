@@ -7,6 +7,7 @@ r = limpiar((aca.parent / "styles/theme-custom-css-full.css").read_text("ascii")
 ficha = r[:r.index(".js-item-product .item{")]
 cola = r[r.index(".breadcrumbs{"):]
 cola = cola[:cola.index(".js-item-product .js-offer-label{")]
+cola += ".js-offer-label[style*='none']{display:none!important}"
 def ids(marca):
     regla = next(m for m in re.findall(r"[^{}]+\{[^{}]*\}", r) if marca in m.split("{")[1] and "data-product-id='" in m and ".item-image::after" in m)
     return re.findall(r"data-product-id='(\d+)'", regla)
