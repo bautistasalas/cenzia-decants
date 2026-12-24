@@ -1,0 +1,11 @@
+<!doctype html><meta charset="utf-8"><style>
+*{margin:0;box-sizing:border-box}body{width:100vw;height:100vh;overflow:hidden;position:relative;
+background:radial-gradient(ellipse 55% 60% at var(--cx) 42%,#fff 0,#eef0f2 45%,#d9dde1 100%)}
+.piso{position:absolute;left:0;right:0;bottom:0;height:24%;background:linear-gradient(#cfd4d9,#e4e7ea);opacity:.55;-webkit-mask:linear-gradient(transparent,#000 45%)}
+img{position:absolute;mix-blend-mode:multiply}
+body.d{--cx:70%}body.m{--cx:50%}
+</style><div class="piso"></div><img id="g"><script>
+const q=new URLSearchParams(location.search),k=q.get('k'),f=q.get('f');document.body.className=f;
+const g=document.getElementById('g');g.src='../banners/assets/'+k+'-grupo.png';
+g.style.cssText={'d-prive':'height:92%;right:7%;top:7%','d-decants':'height:88%;right:6%;top:8%','m-prive':'width:104%;left:-1%;top:15%','m-decants':'width:94%;left:3%;top:15%'}[f+'-'+k];
+</script>
