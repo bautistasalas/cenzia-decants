@@ -14,6 +14,6 @@ def ids(marca):
 sel = lambda l: ":is(" + ",".join(f"[data-store$='image-{i}']" for i in l) + ").product-item-image-container::after"
 prive = ids("60ML"); sin = ids("display:none")
 css = ficha + limpiar((aca / "tarjetas.css").read_text("ascii")).replace(";}", "}") + cola
-css += sel(prive) + r"{content:'60 ml Esencia Priv\0000E9'}" + sel(sin) + "{content:none}"
+css += sel(prive) + r"{content:'60 ml Esencia Priv\0000E9'}" + sel(sin) + "{content:none}" + sel(sin).replace("::after", " .product-labels") + "{text-align:left}"
 assert len(css) < 15000, len(css)
 (aca / "estilo.min.css").write_text(css); print(len(css), len(prive), len(sin))

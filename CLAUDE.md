@@ -554,8 +554,9 @@ vía API con el scope actual del token — falta `write_scripts`).
   Andiva: no tocarla).
 - Rediseño del 2026-12-24, con twohip.store y ticaclub.com.ar de referencia
   ("hacé algo parecido... siguiendo nuestro branding"): header blanco flotante,
-  barra de avisos navy, tarjetas sobre gris con las etiquetas en una franja
-  libre arriba y abajo (no pueden tapar la foto: lo pidió), accesos debajo del
+  barra de avisos navy, tarjetas con la foto 1:1 sobre gris (lo pidió el
+  mismo día) y las etiquetas debajo de la foto (no pueden taparla: también lo
+  pidió), accesos debajo del
   banner, fotos fijas al bajar en computadora y barra "Agregar al carrito" fija
   en el celular.
 - **Banners: los que él tiene cargados en la tienda** (pedido suyo del mismo
