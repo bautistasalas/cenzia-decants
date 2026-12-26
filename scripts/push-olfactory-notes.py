@@ -49,15 +49,14 @@ PLACEHOLDERS = {
 }
 
 
-RV_INI = "<!-- ======= RESEÑAS GENERALES (AL FINAL) + CTA ======= -->"
-RV_FIN = '  <div class="cta-final">'
+RV_INI = "<!-- ======= RESEÑAS GENERALES ======= -->"
 
 
 def sin_resenas(html):
-    """Saca las 47 reseñas y el formulario y deja el cierre (CTA). Para los productos cargados
+    """Saca las 47 reseñas y el formulario. Para los productos cargados
     después del 2026-11-16: el "4.8 (47 reseñas)" no se lleva a productos nuevos."""
-    i, j = html.index(RV_INI), html.index(RV_FIN)
-    return html[:i] + '<!-- ======= CTA ======= -->\n<div class="sec center">\n' + html[j:]
+    i = html.index(RV_INI)
+    return html[:i] + html[html.index("<!-- ======= ", i + 5):]
 
 
 def build(p):
@@ -69,11 +68,16 @@ def build(p):
 
 
 def fetch_live(pid):
-    out = subprocess.run(
-        ["curl", "-sS", URL_TMPL.format(pid) + "?fields=id,description", "-H", f"User-Agent: {UA}"],
-        capture_output=True, text=True,
-    ).stdout
-    return json.loads(out)["description"]["es"]
+    for _ in range(6):
+        out = subprocess.run(
+            ["curl", "-sS", URL_TMPL.format(pid) + "?fields=id,description", "-H", f"User-Agent: {UA}"],
+            capture_output=True, text=True,
+        ).stdout
+        d = json.loads(out)["description"]
+        if isinstance(d, dict):
+            return d["es"]
+        time.sleep(2)  # 429: la API pide esperar
+    raise SystemExit(f"{pid}: {d}")
 
 
 def norm(html):

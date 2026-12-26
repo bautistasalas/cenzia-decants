@@ -321,6 +321,16 @@ vía API con el scope actual del token — falta `write_scripts`).
 - Plantillas: `product-descriptions/extractos.html` (40 individuales) y
   `product-descriptions/combos.html` (10 combos). Datos por producto en
   `scripts/data/olfactory-notes.py` y `scripts/data/combo_notes.py`.
+- **Orden de la ficha desde el 2026-12-26** (pedido de Bautista, con los datos de
+  Clarity: solo el 19% llegaba al recorrido olfativo): foto más chica, título y
+  estrellas, precio, botón, **recorrido olfativo compacto**, medios de pago y
+  aclaración, reseñas (3 a la vista), preguntas, y recién después características,
+  comparativa y los bloques de dolor y antes/después. El recorrido (`#cz-olf`)
+  está arriba de la descripción y un script lo muda debajo del botón; el tamaño de
+  la foto, las miniaturas y el título en el celular sale del `<style>` de la misma
+  descripción. Anda en Recife y en Ipanema sin pegar nada en el panel. En los
+  combos cada tarjeta lleva una nota por escalón y el "Ideal para" de la Esencia
+  suelta (`tres_notas` y `ocasion`); los `blurb` ya no se usan.
 - Generadores: `scripts/push-olfactory-notes.py` y
   `scripts/push-combo-descriptions.py`. Pisan la descripción entera, así que
   **siempre correr primero con `--diff`**, que compara contra la tienda sin

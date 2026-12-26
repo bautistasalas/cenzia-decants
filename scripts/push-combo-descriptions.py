@@ -14,6 +14,7 @@ ese cambio a combos.html.
 import difflib
 import json
 import os
+import re
 import subprocess
 import sys
 import time
@@ -30,9 +31,6 @@ with open(BASE_FILE, "r", encoding="utf-8") as f:
 UA = "CenziaDecants (contactoandiva@gmail.com)"
 URL_TMPL = "https://api.tiendanube.com/v1/6474513/products/{}"
 
-NUM_WORDS = {2: "los 2", 3: "los 3", 4: "los 4", 5: "los 5", 6: "los 6"}
-
-
 def fmt_price(n):
     return "${:,}".format(n).replace(",", ".")
 
@@ -48,24 +46,34 @@ def cards_data(combo):
     return out
 
 
+def tres_notas(c):
+    """Una nota de cada escalón (salida, corazón y fondo), sin paréntesis ni procedencia, para que entre en la tarjeta."""
+    sobra = r"\s*\(.*?\)| de (?:Madagascar|Calabria|Sichuan|Parma)| sicilian[oa]| esclarea"
+    return " · ".join(re.sub(sobra, "", c[k]).split(",")[0].strip() for k in ("salida", "corazon", "fondo"))
+
+
+def ocasion(nombre):
+    """Para qué va: el "Ideal para" de la Esencia suelta del mismo perfume."""
+    m = [p for p in BY_ID.values() if p["insp"] == nombre or p["insp"].startswith(nombre + " de ")
+         or p["insp"].startswith(nombre + " Eau de Parfum de ")]
+    assert len(m) == 1, (nombre, [p["insp"] for p in m])
+    return m[0]["ideal"]
+
+
 def build(combo):
     data = cards_data(combo)
     qty = len(data)
     cards = []
-    for i, c in enumerate(data, start=1):
+    for c in data:
         card = f'''    <div class="olf-mini">
-      <div class="n">{i} / {qty} — {c['brand']}</div>
+      <p class="n">Inspirada en</p>
       <h4>{c['name']}</h4>
-      <p class="blurb">{c['blurb']}</p>
-      <div class="pyramid">
-        <div><b>Salida</b><p>{c['salida']}</p></div>
-        <div><b>Corazón</b><p>{c['corazon']}</p></div>
-        <div><b>Fondo</b><p>{c['fondo']}</p></div>
-      </div>
+      <p class="m">{c['brand']}</p>
+      <p class="k">{tres_notas(c)}</p>
+      <p class="o">{ocasion(c['name'])}</p>
     </div>'''
         cards.append(card)
     track_html = "\n".join(cards)
-    dots_html = "".join("<span></span>" for _ in range(qty))
 
     unit_price = round(combo["price"] / qty / 100) * 100
     unit_price_txt = f"Desde {fmt_price(unit_price)} c/u"
@@ -73,13 +81,10 @@ def build(combo):
     html = base
     if not combo.get("resenas", True):
         # Combos cargados después del 2026-11-16: sin las 47 reseñas ni el formulario (no se llevan
-        # a productos nuevos); queda el cierre (CTA).
-        i = html.index("<!-- ======= RESEÑAS GENERALES (AL FINAL) + CTA ======= -->")
-        j = html.index('  <div class="cta-final">')
-        html = html[:i] + '<!-- ======= CTA ======= -->\n<div class="sec center">\n' + html[j:]
+        # a productos nuevos).
+        i = html.index("<!-- ======= RESEÑAS GENERALES ======= -->")
+        html = html[:i] + html[html.index("<!-- ======= ", i + 5):]
     html = html.replace("{{OLF_TRACK}}", track_html)
-    html = html.replace("{{OLF_DOTS}}", dots_html)
-    html = html.replace("{{COMBO_QTY_TXT}}", NUM_WORDS.get(qty, str(qty)))
     html = html.replace("{{COMBO_QTY}}", str(qty))
     html = html.replace("{{COMBO_UNIT_PRICE}}", unit_price_txt)
     assert "{{" not in html, "quedó un placeholder sin completar"
@@ -87,11 +92,16 @@ def build(combo):
 
 
 def fetch_live(pid):
-    out = subprocess.run(
-        ["curl", "-sS", URL_TMPL.format(pid) + "?fields=id,description", "-H", f"User-Agent: {UA}"],
-        capture_output=True, text=True,
-    ).stdout
-    return json.loads(out)["description"]["es"]
+    for _ in range(6):
+        out = subprocess.run(
+            ["curl", "-sS", URL_TMPL.format(pid) + "?fields=id,description", "-H", f"User-Agent: {UA}"],
+            capture_output=True, text=True,
+        ).stdout
+        d = json.loads(out)["description"]
+        if isinstance(d, dict):
+            return d["es"]
+        time.sleep(2)  # 429: la API pide esperar
+    raise SystemExit(f"{pid}: {d}")
 
 
 def norm(html):
