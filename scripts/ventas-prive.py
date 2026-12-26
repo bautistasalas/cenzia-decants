@@ -8,7 +8,8 @@ Uso:  python3 scripts/ventas-prive.py [--desde 2026-11-04] [--mes-tranquilo 300]
 - Los combos se abren con la composición de scripts/data/combo_notes.py. Caballero e Intenso cambiaron el 2026-11-16
   (commit eb171dd): los pedidos de antes se cuentan con la composición vieja.
 - Lo encargado sale de scripts/data/pedido_laboratorio.py.
-- "Faltan" = lo que no alcanza para empaquetar los pedidos ya pagados: (encargado - despachado) - pagado sin despachar.
+- "Quedan" = libres: el conteo físico de Bautista (scripts/data/conteo.py) menos lo vendido que faltaba empaquetar ese
+  día y lo vendido después. "Faltan" = lo que no alcanza para empaquetar los pedidos ya pagados.
 - "Pedir": para un mes al ritmo indicado, repartido según lo que vendió cada fragancia, menos lo que queda.
   Redondeado a 5. Es una sugerencia: el ritmo de ventas dependió mucho de las promociones.
 """
@@ -23,6 +24,7 @@ import sys
 AQUI = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(AQUI, "data"))
 from combo_notes import COMBOS  # noqa: E402
+from conteo import CONTEO, SALIDOS  # noqa: E402
 from pedido_laboratorio import encargado  # noqa: E402
 
 API = "https://api.tiendanube.com/v1/6474513"
@@ -132,7 +134,7 @@ def main():
     T = [0, 0, 0]
     for f in sorted(set(enc) | set(vend), key=lambda k: (-vend.get(k, 0), k)):
         e, v, de, se = enc.get(f, 0), vend.get(f, 0), desp.get(f, 0), sinemp.get(f, 0)
-        disp = max(0, e - de) - se
+        disp = CONTEO.get(f, 0) - (v - SALIDOS.get(f, 0))
         falta = max(0, -disp)
         sh = v / float(total) if total else 0
         tq, pr = r5(sh * a.mes_tranquilo - disp), r5(sh * a.mes_promo - disp)
