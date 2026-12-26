@@ -39,6 +39,8 @@ ANTES_ABSOLU = {379559578: [378156488, 379371166, 378156482, 378156485],        
                 379559587: [378156485, 378156488, 378156482, 379371172],                       # Nocturno
                 379562938: [378156485, 378156488, 379371172, 378156482, 379371166, 378156477],  # Black
                 379562948: [378156485, 378156488, 378156477]}                                  # Bestia
+# La Esencia de Sauvage EDP se llama "Sauvage Dior" en la tienda y "Sauvage Eau de Parfum" en la tarjeta del Verano.
+ALIAS = {"Sauvage Dior": "Sauvage Eau de Parfum de Dior", "Sauvage Eau de Parfum": "Sauvage Eau de Parfum de Dior"}
 DESPACHADO = ("shipped", "delivered", "fulfilled")
 
 
@@ -111,6 +113,7 @@ def main():
                 continue
             for fid in frags:
                 n = indiv.get(fid, fid)
+                n = ALIAS.get(n, n)
                 if o.get("payment_status") == "paid":
                     vend[n] = vend.get(n, 0) + q
                     dias.add(creado.date())

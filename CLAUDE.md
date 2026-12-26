@@ -370,6 +370,12 @@ vía API con el scope actual del token — falta `write_scripts`).
   Combo Ella están sin stock en la tienda. Club de Nuit Intense Man no estaba en
   el primer pedido: sus 25 llegaron en el segundo (los 2 vendidos antes salieron
   de otro lado).
+- Tercer pedido cargado el 2026-12-26: 1.240 frascos, de las notas del teléfono de
+  Bautista (reemplaza a la tanda de 150 Absolu, que se canceló; de Absolu vinieron
+  10). Con eso alcanza para todo lo pagado. Los que limitan: Ombré Leather (33
+  libres, traba el Black), Baccarat Rouge 540 (8, traba el Prestige), Le Male
+  Elixir Absolu (1, traba el Signature) e Y (2, sacado de stock junto con el
+  Combo Verano ese día, a pedido de él).
 - `python3 scripts/ventas-prive.py` compara lo encargado con lo vendido
   (pedidos pagados desde el 2026-11-04, combos abiertos en sus fragancias, con
   la composición vieja de Caballero e Intenso para los pedidos de antes del

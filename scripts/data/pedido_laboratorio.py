@@ -56,9 +56,27 @@ TANDAS = [
         "9PM Night Out de Afnan": 10,
         "Asad Elixir de Lattafa": 5,
     }),
-    ("2026-12-17 (tercera tanda, parcial: Le Male Elixir Absolu, que reemplaza a Le Male Elixir"
-     " en los combos porque la proveedora no tiene; el resto del pedido falta confirmarlo)", {
-        "Le Male Elixir Absolu de JPG": 150,
+    # Las 150 Le Male Elixir Absolu del 17/12 se cancelaron el 19/12.
+    # Notas del teléfono de Bautista, 2026-12-26 (dos listas; cada fragancia aparece en varios renglones).
+    ("Tercer pedido (1.240 frascos, notas de Bautista del 2026-12-26)", {
+        "Ombré Leather de Tom Ford": 40 + 70,
+        "Le Male Elixir de JPG": 40 + 80 + 20 + 40,
+        "Born In Roma Intense de Valentino": 40 + 80 + 40,
+        "La Bomba de Carolina Herrera": 25 + 25 + 20,
+        "Erba Pura de Xerjoff": 10 + 50 + 10 + 40 + 80,
+        "Power Of You de Emporio Armani": 5 + 6,
+        "Good Girl de Carolina Herrera": 25,
+        "Le Male Elixir Absolu de JPG": 10,
+        "Flower de Kenzo": 10,
+        "Scandal Pour Homme de JPG": 10,
+        "Althaïr de Parfums de Marly": 20,
+        "Naxos de Xerjoff": 10,
+        "Stronger With You Intensely de Emporio Armani": 184 + 5,
+        "Tobacco Vanille de Tom Ford": 25,
+        "Arabians Tonka de Montale": 60 + 80,
+        "Sauvage Eau de Parfum de Dior": 40,
+        "Aventus de Creed": 30,
+        "Donna Born In Roma de Valentino": 10,
     }),
 ]
 
