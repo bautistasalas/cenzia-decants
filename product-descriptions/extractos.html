@@ -174,8 +174,9 @@
 .cz-olf .olf-tag{margin:0 0 10px;font-size:13px;text-align:left}
 .cz-olf .olf-o{margin:0;font-size:12.5px;color:var(--ink)}
 .cz-desc .cta-final a{background:#fff;color:#0D161F}
-/* Logo de Mercado Pago del cuadro de Wigy: ya no se cobra por ahi (pedido de Bautista, 2026-12-26) */
-#nube-sdk-slot-after_product_detail_shipping_options .nube-box:has(> img[alt="Mercado Pago"]){display:none!important}
+/* Logo de Mercado Pago del cuadro de Wigy: ya no se cobra por ahi (pedido de Bautista, 2026-12-26).
+   El id va tres veces para ganarle al estilo de la app. */
+#nube-sdk-slot-after_product_detail_shipping_options#nube-sdk-slot-after_product_detail_shipping_options#nube-sdk-slot-after_product_detail_shipping_options .nube-box:has(> img[alt="Mercado Pago"]){display:none!important}
 @media(max-width:767px){
 .row[data-store^="product-image-"]{justify-content:center}
 .row[data-store^="product-image-"]>.col-md{flex:0 0 78%;max-width:78%}
