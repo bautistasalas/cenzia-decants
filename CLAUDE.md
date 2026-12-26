@@ -324,8 +324,10 @@ vía API con el scope actual del token — falta `write_scripts`).
 - **Orden de la ficha desde el 2026-12-26** (pedido de Bautista, con los datos de
   Clarity: solo el 19% llegaba al recorrido olfativo): foto más chica, título y
   estrellas, precio, botón, **recorrido olfativo compacto**, medios de pago y
-  aclaración, reseñas (3 a la vista), preguntas, y recién después características,
-  comparativa y los bloques de dolor y antes/después. El recorrido (`#cz-olf`)
+  aclaración, preguntas, características, comparativa, los bloques de dolor y
+  antes/después y, al final de todo, las reseñas (3 a la vista). **Las reseñas van
+  siempre abajo**: se subieron ese día y Bautista las hizo bajar ("no pueden estar
+  arriba"). El recorrido (`#cz-olf`)
   está arriba de la descripción y un script lo muda debajo del botón; el tamaño de
   la foto, las miniaturas y el título en el celular sale del `<style>` de la misma
   descripción. Anda en Recife y en Ipanema sin pegar nada en el panel. En los
