@@ -1,10 +1,10 @@
 # -*- coding: utf-8 -*-
-"""Arma los dos mails de aviso de demora (diciembre 2026) para mandar por Perfit, con el diseño del mail de
+"""Arma los mails de aviso de demora (diciembre 2026) para mandar por Perfit, con el diseño del mail de
 confirmación de compra (../confirmacion-compra.html): encabezado navy con el logo, Poppins y Manrope, tarjeta blanca.
 
-    python3 build.py   -> demora-por-empaquetar.html y demora-empaquetados.html
+    python3 build.py   -> demora-por-empaquetar.html, demora-empaquetados.html y demora-fin-de-ano.html
 
-Se mandan el martes 8 de diciembre: por eso el de los empaquetados dice "mañana, miércoles 9".
+Los dos primeros se mandaron el martes 8 de diciembre; el de fin de año es para el 27/12.
 No usan variables de Perfit (el saludo es "Hola," para todos)."""
 import os
 
@@ -41,6 +41,25 @@ MAILS = {
         caja_abajo='de diciembre',
         despues=['Cuando salga, te llega un email con el número de seguimiento para que lo sigas en la web del correo.',
                  'Gracias por la paciencia y por elegirnos.'],
+    ),
+    # Domingo 27/12: pedidos pagados del 17 al 23/12 sin despachar (sin empaquetar + empaquetados que Andreani no tomó).
+    'demora-fin-de-ano': dict(
+        titulo='Perdón por la demora con tu pedido',
+        preheader='Entre el lunes 28 y el martes 29 despachamos todos los pedidos pendientes, el tuyo incluido.',
+        etiqueta='AVISO SOBRE TU PEDIDO',
+        h1='Perdón por la demora',
+        antes=['Te escribimos para pedirte disculpas: tu pedido está tardando más de lo que esperabas y queremos '
+               'contarte por qué.',
+               'Primero, se nos atrasó un pedido mayorista por las fiestas, y eso nos frenó el armado de los envíos. '
+               'A eso se sumó que en estos días los correos están trabajando muy lento, y que Andreani no nos estuvo '
+               'tomando algunos de los paquetes que ya teníamos listos.'],
+        caja_arriba='Despachamos todos los pedidos pendientes',
+        caja_fecha='Entre el lunes 28 y el martes 29',
+        caja_abajo='de diciembre, el tuyo incluido',
+        despues=['Cuando salga, te llega un email con el número de seguimiento para que lo sigas en la web del correo. '
+                 'Por las fiestas, la entrega puede demorar unos días más de lo habitual.',
+                 'Sabemos que esperabas recibirlo antes y lamentamos no haber llegado a tiempo. Gracias por la '
+                 'paciencia y por confiar en nosotros.'],
     ),
 }
 

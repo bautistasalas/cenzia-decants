@@ -649,6 +649,11 @@ vía API con el scope actual del token — falta `write_scripts`).
   `status=open`, `payment_status=paid`, `shipping_status` `unpacked` o
   `unshipped`, email y primer nombre) y no se versionan.
 
+- `emails/perfit/demora-fin-de-ano.html` (2026-12-26, también de `build.py`): aviso
+  a los 102 pedidos pagados del 17 al 23/12 sin despachar (pedido mayorista
+  atrasado, correos lentos y Andreani que no tomaba paquetes); promete despacho
+  entre el lunes 28 y el martes 29/12. La lista de clientes no se versiona.
+
 - `emails/perfit/fiestas.py` (2026-12-14): campaña de las fiestas para todos los
   clientes, solo Cenzia Privé. Tres mails: novedades + Combo Prestige (lunes
   15/12), regalos de fin de año con combos para él y para ella (jueves 18/12) y
