@@ -230,17 +230,15 @@ Patrón de nombre de producto:
   blanco (él pidió "expandir la imagen" porque la lista quedaba muy abajo); la
   del Premium a tamaño completo (al 85% "me hizo los perfumes chicos").
 
-- **Combo Top Globales (2026-12-29, id 390967116, creado sin publicar hasta
-  tener la foto):** Born In Roma Intense, Arabians Tonka, Erba Pura, Stronger
+- **Combo Top Globales (2026-12-29, id 390967116, publicado ese día):** Born In Roma Intense, Arabians Tonka, Erba Pura, Stronger
   With You Intensely y Le Male Elixir (el común), $114.900, stock 50. El nombre
   lo eligió Bautista. Son los cinco más vendidos y con más stock: es el Black
   sin Ombré Leather, para seguir vendiendo cuando ese se corte; no pautar los
   dos a la vez. Descripción (sin reseñas), SEO, envío gratis y placas ya están.
   La foto principal es la que hizo él (`combos-fotos/top-globales/base.webp`), con
   dos cambios en la lista que hace `foto-ia.html`: "Valentino Born In Roma" sin
-  "Intense" (pedido suyo) y "Le Male Elixir" donde decía "Dior Sauvage". Ya está
-  subida. Falta que él pegue el CSS (si no, la tarjeta dice "Original"),
-  publicarlo y pasar `ipanema/estilo.min.css` al borrador.
+  "Intense" (pedido suyo) y "Le Male Elixir" donde decía "Dior Sauvage". Bautista
+  pegó el CSS ese mismo día. Falta pasar `ipanema/estilo.min.css` al borrador.
 
 En los productos Privé el campo `brand` es "Cenzia Privé" (no la marca
 original) y el título SEO sigue el formato
@@ -293,7 +291,10 @@ vía API con el scope actual del token — falta `write_scripts`).
   personalizado que está en vivo y lo compara regla por regla con el archivo.
   Así se ve si lo que hay en la tienda es otra versión (pasó: el parche del
   menú estaba en el repo y nunca estuvo en vivo) y, después de que él pegue,
-  si quedó aplicado.
+  si quedó aplicado. La portada queda en caché un rato: pasarle una URL con `?v=` y
+  un número cualquiera. Al 2026-12-29 está pegado todo menos la última regla (la
+  que esconde el logo de Mercado Pago, con `:has`): el panel no la guarda. En las
+  fichas Privé eso lo resuelve la descripción; en los decants hay que sacarlo de Wigy.
 - **Medios de pago (2026-12-10):** Bautista dejó de cobrar con Mercado Pago y
   volvió a Pago Nube. El cuadro "Medios de pago" de las fichas (logos de
   Visa, Mastercard, Amex, Mercado Pago, transferencia, Naranja X, Pago Nube y

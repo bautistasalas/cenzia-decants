@@ -29,6 +29,8 @@ def norm(v):
     v = re.sub(r"\s+", " ", v.strip())
     v = re.sub(r"\s*([,>+~])\s*", r"\1", v)
     v = re.sub(r"\s*!important", "!important", v)
+    # La tienda sirve los escapes de 6 digitos ya convertidos ("Priv\\0000E9" -> "Privé")
+    v = re.sub(r"\\([0-9a-fA-F]{6})", lambda m: chr(int(m.group(1), 16)), v)
     v = v.replace("'", '"').replace("\\A", "\\a")
     v = re.sub(r"#([0-9a-fA-F]{3,8})\b", lambda m: "#" + m.group(1).lower(), v)
     v = re.sub(r"(?<![\d.])0\.(\d)", r".\1", v)
