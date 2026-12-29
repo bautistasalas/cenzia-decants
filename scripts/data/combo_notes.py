@@ -256,4 +256,13 @@ COMBOS = [
         "frags": [378156482, 378156488, 379371166],
         "resenas": False,
     },
+    {
+        # 2026-12-29: los cinco más vendidos y con más stock, para seguir cuando se corte el Black (Ombré Leather)
+        "id": 390967116,
+        "slug": "top-globales",
+        "name": "Top Globales",
+        "price": 114900,
+        "frags": [378156482, 378156488, 378156477, 379371166, 378156485],
+        "resenas": False,
+    },
 ]
