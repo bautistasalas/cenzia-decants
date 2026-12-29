@@ -236,9 +236,11 @@ Patrón de nombre de producto:
   lo eligió Bautista. Son los cinco más vendidos y con más stock: es el Black
   sin Ombré Leather, para seguir vendiendo cuando ese se corte; no pautar los
   dos a la vez. Descripción (sin reseñas), SEO, envío gratis y placas ya están.
-  Falta: su foto de IA (`combos-fotos/top-globales/base.webp`; la lista la pone
-  `foto-ia.html`), que él pegue el CSS (si no, la tarjeta dice "Original") y
-  pasar `ipanema/estilo.min.css` al borrador.
+  La foto principal es la que hizo él (`combos-fotos/top-globales/base.webp`), con
+  dos cambios en la lista que hace `foto-ia.html`: "Valentino Born In Roma" sin
+  "Intense" (pedido suyo) y "Le Male Elixir" donde decía "Dior Sauvage". Ya está
+  subida. Falta que él pegue el CSS (si no, la tarjeta dice "Original"),
+  publicarlo y pasar `ipanema/estilo.min.css` al borrador.
 
 En los productos Privé el campo `brand` es "Cenzia Privé" (no la marca
 original) y el título SEO sigue el formato
