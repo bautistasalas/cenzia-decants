@@ -31,6 +31,9 @@ TMPDIR = "/tmp"
 
 with open(BASE_FILE, "r", encoding="utf-8") as f:
     base = f.read()
+with open(os.path.join(HERE, "..", "product-descriptions", "compra.html"), "r", encoding="utf-8") as f:
+    base = base.replace("{{COMPRA}}", f.read().replace(
+        "{{ACLARACION}}", "Es una inspiración propia de Cenzia, no el perfume original."))
 
 UA = "CenziaDecants (contactoandiva@gmail.com)"
 URL_TMPL = "https://api.tiendanube.com/v1/6474513/products/{}"

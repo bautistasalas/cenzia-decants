@@ -1,0 +1,53 @@
+<!-- Barra de compra fija (celular), cartel de cookies chico y aclaración junto al precio. 2027-01-02: en el celular el
+     botón quedaba una pantalla y media más abajo y el cartel tapaba el precio (Clarity, 26/12 al 1/1). -->
+<style>
+.cz-acl{margin:-4px 0 12px;font-size:13px;line-height:1.45;color:#5B6672}
+.cz-acl a{color:#0D161F;font-weight:700;text-decoration:underline;white-space:nowrap}
+.cz-compra{display:none}
+@media(max-width:767px){
+.cz-compra{position:fixed;left:0;right:0;bottom:0;z-index:95;display:flex;align-items:center;gap:12px;padding:9px 16px calc(9px + env(safe-area-inset-bottom));background:#fff;box-shadow:0 -4px 18px rgba(13,22,31,.14);transform:translateY(115%);visibility:hidden;transition:transform .2s,visibility .2s}
+.cz-compra.ver{transform:none;visibility:visible}
+.cz-compra div{flex:0 0 auto}
+.cz-compra strong{display:block;font:800 18px/1.15 "Manrope",sans-serif;color:#0D161F}
+.cz-compra s{font:500 12px/1.2 "Manrope",sans-serif;color:#7a8694}
+.cz-compra button{flex:1;height:46px;padding:0 14px;border:0;border-radius:10px;background:#0D161F;color:#fff;font:700 15px "Manrope",sans-serif}
+.js-notification-cookie-banner{left:10px!important;right:10px!important;bottom:10px!important;width:auto!important;max-width:none!important;margin:0!important;padding:6px 10px!important;font-size:11px!important;line-height:1.35!important;transition:bottom .2s}
+.js-notification-cookie-banner .btn-link{padding:0 0 0 4px!important;font-size:11px!important;line-height:1.35!important}
+body.cz-fija .js-notification-cookie-banner{bottom:calc(70px + env(safe-area-inset-bottom))!important}
+/* Aviso "Fulano compró…" de la app: sube para no tapar la barra */
+body.cz-fija :is(#nubesdk-runtime,.nubesdk-runtime)>div[style*="--nube-sdk-bar-bottom-sticky-height"]{bottom:calc(66px + env(safe-area-inset-bottom))!important}
+body.cz-fija .btn-whatsapp{bottom:calc(84px + env(safe-area-inset-bottom))!important}
+}
+</style>
+<script>
+document.addEventListener('DOMContentLoaded',function(){
+  var c=document.querySelector('#product_form .js-prod-submit-form'),p=document.querySelector('[data-store^="product-price-"]');
+  if(p){
+    var a=document.createElement('p');a.className='cz-acl';
+    a.innerHTML='{{ACLARACION}} <a href="#cz-original">¿Qué significa?</a>';
+    p.insertAdjacentElement('afterend',a);
+    a.querySelector('a').addEventListener('click',function(e){
+      var d=document.getElementById('cz-original');if(!d)return;
+      e.preventDefault();d.open=true;d.scrollIntoView({behavior:'smooth',block:'center'});
+    });
+  }
+  // El borrador Ipanema ya trae su propia barra (cz-barra). Sin stock no se muestra.
+  if(!c||document.getElementById('cz-barra'))return;
+  var b=document.createElement('div');b.className='cz-compra';
+  b.innerHTML='<div><strong></strong><s></s></div><button type="button">Agregar al carrito</button>';
+  document.body.appendChild(b);
+  var t=b.querySelector('button'),w=0;
+  function txt(id){var e=document.getElementById(id);return e&&e.style.display!=='none'?e.textContent.trim().replace(/,00$/,''):''}
+  function mirar(){
+    w=0;
+    var r=c.getBoundingClientRect(),si=!c.disabled&&!c.classList.contains('nostock')&&(r.bottom<0||r.top>innerHeight-10);
+    if(si){b.querySelector('strong').textContent=txt('price_display');b.querySelector('s').textContent=txt('compare_price_display')}
+    b.classList.toggle('ver',si);b.setAttribute('aria-hidden',si?'false':'true');t.tabIndex=si?0:-1;
+    document.body.classList.toggle('cz-fija',si);
+  }
+  function pedir(){w=w||requestAnimationFrame(mirar)}
+  addEventListener('scroll',pedir,{passive:true});addEventListener('resize',pedir);addEventListener('load',mirar);mirar();
+  t.addEventListener('click',function(){c.click()});
+});
+</script>
+
