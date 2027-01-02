@@ -576,6 +576,12 @@ vía API con el scope actual del token — falta `write_scripts`).
   ("10%OFF transferencia · 3 cuotas sin interés · Envío gratis +$100.000");
   celular = los mismos más el viejo "Extractos Cenzia". El de la caja dice 3
   cuotas y la barra de arriba de la tienda dice 6.
+- **Banner de verano (2027-01-02, en curso):** Bautista pidió uno de enero "más o
+  menos como el que está" (Cenzia Privé, que él había puesto navideño). La foto
+  la pasa por Gemini él (no hay conector): se le dio de referencia
+  `verano/referencia-gemini.jpg`, que arma `verano/grupo.py` con los frascos
+  reales. Después el texto lo pone el HTML, como en los otros. Ese día los
+  banners del carrusel no tenían link y en celular seguía "Extractos Cenzia".
 
 ## Tema nuevo: Ipanema (borrador, sin publicar)
 
