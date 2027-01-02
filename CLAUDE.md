@@ -346,6 +346,16 @@ vía API con el scope actual del token — falta `write_scripts`).
   descripción. Anda en Recife y en Ipanema sin pegar nada en el panel. En los
   combos cada tarjeta lleva una nota por escalón y el "Ideal para" de la Esencia
   suelta (`tres_notas` y `ocasion`); los `blurb` ya no se usan.
+- **Barra de compra fija (2027-01-02, pedido de Bautista a partir de un informe de
+  Clarity):** `product-descriptions/compra.html` se mete en las dos plantillas
+  (`{{COMPRA}}`). En celular muestra precio + "Agregar al carrito" mientras el
+  botón no está a la vista (no sale sin stock), achica el cartel de cookies, sube
+  el WhatsApp y el aviso "Fulano compró…" de la app, y pone junto al precio "Son
+  inspiraciones propias de Cenzia, no los perfumes originales" con link a la
+  pregunta. También quedó escrito en las preguntas 3 cuotas sin interés y 6 desde
+  $160.000. El informe proponía subir las reseñas: no, van abajo. Línea de base
+  para comparar: del 26/12 al 1/1, 4,9% de las visitas agregó al carrito y 55
+  pedidos pagados sobre 4.991 visitas (1,1%).
 - Generadores: `scripts/push-olfactory-notes.py` y
   `scripts/push-combo-descriptions.py`. Pisan la descripción entera, así que
   **siempre correr primero con `--diff`**, que compara contra la tienda sin
