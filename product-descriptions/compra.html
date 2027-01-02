@@ -11,9 +11,9 @@
 .cz-compra strong{display:block;font:800 18px/1.15 "Manrope",sans-serif;color:#0D161F}
 .cz-compra s{font:500 12px/1.2 "Manrope",sans-serif;color:#7a8694}
 .cz-compra button{flex:1;height:46px;padding:0 14px;border:0;border-radius:10px;background:#0D161F;color:#fff;font:700 15px "Manrope",sans-serif}
-.js-notification-cookie-banner{left:10px!important;right:10px!important;bottom:10px!important;width:auto!important;max-width:none!important;margin:0!important;padding:6px 10px!important;font-size:11px!important;line-height:1.35!important;transition:bottom .2s}
-.js-notification-cookie-banner .btn-link{padding:0 0 0 4px!important;font-size:11px!important;line-height:1.35!important}
-body.cz-fija .js-notification-cookie-banner{bottom:calc(70px + env(safe-area-inset-bottom))!important}
+.js-notification-cookie-banner{left:0!important;right:0!important;bottom:0!important;width:auto!important;max-width:none!important;margin:0!important;padding:5px 8px!important;border-width:1px 0 0!important;text-align:center!important;font-size:11px!important;line-height:16px!important;white-space:nowrap}
+.js-notification-cookie-banner .btn-link{padding:0 0 0 4px!important;font-size:11px!important;line-height:16px!important;vertical-align:baseline!important}
+body.cz-fija .js-notification-cookie-banner{bottom:calc(64px + env(safe-area-inset-bottom))!important}
 /* Aviso "Fulano compró…" de la app: sube para no tapar la barra */
 body.cz-fija :is(#nubesdk-runtime,.nubesdk-runtime)>div[style*="--nube-sdk-bar-bottom-sticky-height"]{bottom:calc(66px + env(safe-area-inset-bottom))!important}
 body.cz-fija .btn-whatsapp{bottom:calc(84px + env(safe-area-inset-bottom))!important}
@@ -31,6 +31,9 @@ document.addEventListener('DOMContentLoaded',function(){
       e.preventDefault();d.open=true;d.scrollIntoView({behavior:'smooth',block:'center'});
     });
   }
+  // Cookies en un renglón: "Al navegar por este sitio aceptás el uso de cookies. Entendido"
+  var k=document.querySelector('.js-notification-cookie-banner');
+  if(k&&innerWidth<768)k.childNodes.forEach(function(n){if(n.nodeType===3&&/agilizar/.test(n.textContent))n.textContent='. '});
   // El borrador Ipanema ya trae su propia barra (cz-barra). Sin stock no se muestra.
   if(!c||document.getElementById('cz-barra'))return;
   var b=document.createElement('div');b.className='cz-compra';

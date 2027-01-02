@@ -349,7 +349,7 @@ vía API con el scope actual del token — falta `write_scripts`).
 - **Barra de compra fija (2027-01-02, pedido de Bautista a partir de un informe de
   Clarity):** `product-descriptions/compra.html` se mete en las dos plantillas
   (`{{COMPRA}}`). En celular muestra precio + "Agregar al carrito" mientras el
-  botón no está a la vista (no sale sin stock), achica el cartel de cookies, sube
+  botón no está a la vista (no sale sin stock), deja el cartel de cookies en un renglón, sube
   el WhatsApp y el aviso "Fulano compró…" de la app, y pone junto al precio "Son
   inspiraciones propias de Cenzia, no los perfumes originales" con link a la
   pregunta. También quedó escrito en las preguntas 3 cuotas sin interés y 6 desde
